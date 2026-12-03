@@ -1,0 +1,442 @@
+<style>
+    /* Scoped styles for the Binance live stock chart sample. */
+    .binance-live-stock-page {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        width: 100%;
+        box-sizing: border-box;
+        font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    .binance-live-stock-page *,
+    .binance-live-stock-page *::before,
+    .binance-live-stock-page *::after {
+        box-sizing: border-box;
+    }
+
+    /* Header */
+    .binance-live-stock-page .app-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 4px 2px;
+        flex-wrap: wrap;
+    }
+
+    .binance-live-stock-page .app-header-content {
+        min-width: 0;
+    }
+
+    .binance-live-stock-page .app-title {
+        margin: 0;
+   
+        font-size: 22px;
+        font-weight: 600;
+        line-height: 1.35;
+    }
+
+    .binance-live-stock-page .app-subtitle {
+        display: block;
+        margin-top: 2px;
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    /* Connection status pill */
+    .binance-live-stock-page .connection-status {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        min-height: 30px;
+        padding: 5px 14px;
+        border-radius: 999px;
+        font-size: 12px;
+        font-weight: 500;
+        line-height: 1.3;
+        white-space: nowrap;
+    }
+
+    .binance-live-stock-page .connection-status::before {
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        content: "";
+        opacity: 0.75;
+    }
+
+    .binance-live-stock-page .connection-status.connecting {
+
+        color: #92400e;
+    }
+
+    .binance-live-stock-page .connection-status.connected {
+      
+
+    }
+
+    .binance-live-stock-page .connection-status.reconnecting {
+
+        color: #1e40af;
+    }
+
+    .binance-live-stock-page .connection-status.error {
+        color: #991b1b;
+    }
+
+    /* OHLCV information panel */
+    .binance-live-stock-page .info-panel {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 12px;
+        padding: 16px 18px;
+        border: 1px solid #e5e7eb;
+        border-radius: 8px;
+    }
+
+    .binance-live-stock-page .info-cell {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        min-width: 0;
+        padding: 2px 0;
+    }
+
+    .binance-live-stock-page .info-label {
+        font-size: 11px;
+        font-weight: 500;
+        letter-spacing: 0.5px;
+        line-height: 1.4;
+        text-transform: uppercase;
+    }
+
+    .binance-live-stock-page .info-value {
+        overflow: hidden;
+        font-size: 18px;
+        font-variant-numeric: tabular-nums;
+        font-weight: 600;
+        line-height: 1.4;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    /* Chart section */
+    .binance-live-stock-page .chart-shell {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        overflow: hidden;
+        border: 1px solid #dcdcdc;
+    }
+
+    .binance-live-stock-page .chart-container {
+        width: 100%;
+        min-height: 500px;
+        padding: 0 10px;
+    }
+
+    .binance-live-stock-page #stockChart {
+        width: 100%;
+        min-height: 500px;
+    }
+
+    /* Status row below chart */
+    .binance-live-stock-page .status-row {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        min-height: 36px;
+        padding: 8px 12px;
+        border-top: 1px solid #e5e7eb;
+        font-size: 12px;
+        line-height: 1.4;
+        flex-wrap: wrap;
+    }
+
+    .binance-live-stock-page .status-value {
+        font-weight: 500;
+    }
+
+    .binance-live-stock-page .status-divider {
+        color: #d1d5db;
+    }
+
+    /* Description code blocks */
+    #description .binance-code-example {
+        overflow-x: auto;
+        margin: 8px 0 12px;
+        padding: 10px 12px;
+        border: 1px solid #e5e7eb;
+        border-radius: 6px;
+     
+    }
+
+    #description .binance-code-example code {
+
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+    /* Tablet */
+    @media (max-width: 900px) {
+        .binance-live-stock-page .info-panel {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+    }
+
+    /* Mobile */
+    @media (max-width: 720px) {
+        .binance-live-stock-page .app-header {
+            align-items: flex-start;
+            flex-direction: column;
+        }
+
+        .binance-live-stock-page .app-title {
+            font-size: 20px;
+        }
+
+        .binance-live-stock-page .info-panel {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            padding: 12px 16px;
+        }
+
+        .binance-live-stock-page .info-value {
+            font-size: 16px;
+        }
+
+        .binance-live-stock-page .chart-container,
+        .binance-live-stock-page #stockChart {
+            min-height: 440px;
+        }
+    }
+
+    @media (max-width: 420px) {
+        .binance-live-stock-page .info-panel {
+            grid-template-columns: 1fr;
+        }
+
+        .binance-live-stock-page .status-divider {
+            display: none;
+        }
+
+        .binance-live-stock-page .status-row {
+            align-items: flex-start;
+            flex-direction: column;
+            gap: 3px;
+        }
+    }
+</style>
+
+<div class="control-section">
+    <div class="binance-live-stock-page">
+        <header class="app-header">
+            <div class="app-header-content">
+                <h1 class="app-title">
+                    BTCUSDT Live Cryptocurrency Chart
+                </h1>
+
+                <span class="app-subtitle">
+                    Syncfusion EJ2 StockChart &middot;
+                    Binance one-minute candles with live WebSocket updates
+                </span>
+            </div>
+
+            <span
+                id="connection-status"
+                class="connection-status connecting"
+                role="status"
+                aria-live="polite">
+                Connecting to Binance
+            </span>
+        </header>
+
+        <section
+            class="info-panel"
+            aria-label="Current BTCUSDT candlestick values">
+
+            <div class="info-cell">
+                <span class="info-label">Open</span>
+                <span
+                    id="open-value"
+                    class="info-value"
+                    aria-label="Current candle open value">
+                    &mdash;
+                </span>
+            </div>
+
+            <div class="info-cell">
+                <span class="info-label">High</span>
+                <span
+                    id="high-value"
+                    class="info-value"
+                    aria-label="Current candle high value">
+                    &mdash;
+                </span>
+            </div>
+
+            <div class="info-cell">
+                <span class="info-label">Low</span>
+                <span
+                    id="low-value"
+                    class="info-value"
+                    aria-label="Current candle low value">
+                    &mdash;
+                </span>
+            </div>
+
+            <div class="info-cell">
+                <span class="info-label">Close</span>
+                <span
+                    id="close-value"
+                    class="info-value"
+                    aria-label="Current candle close value">
+                    &mdash;
+                </span>
+            </div>
+
+            <div class="info-cell">
+                <span class="info-label">Volume</span>
+                <span
+                    id="volume-value"
+                    class="info-value"
+                    aria-label="Current candle volume">
+                    &mdash;
+                </span>
+            </div>
+        </section>
+
+        <section
+            class="chart-shell"
+            aria-label="BTCUSDT live market chart">
+
+            <div class="chart-container">
+                <div
+                    id="stockChart"
+                    role="img"
+                    aria-label="Real-time BTCUSDT candlestick chart using Binance market data">
+                </div>
+            </div>
+
+            <div class="status-row" aria-live="polite">
+                <span class="info-label">Candle time</span>
+
+                <span id="candle-time" class="status-value">
+                    &mdash;
+                </span>
+
+                <span
+                    class="status-divider"
+                    aria-hidden="true">
+                    |
+                </span>
+
+                <span class="info-label">Last candle status</span>
+
+                <span id="candle-status" class="status-value">
+                    Waiting for market data
+                </span>
+            </div>
+        </section>
+    </div>
+</div>
+
+<div id="action-description">
+    <p>
+        This
+        <a
+            href="https://www.syncfusion.com/javascript-ui-controls/js-stock-chart"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open the Syncfusion JavaScript Stock Chart product page">
+            JavaScript Stock Chart
+        </a>
+        example displays a real-time
+        <strong>BTCUSDT cryptocurrency candlestick chart</strong> using live
+        Binance market data. The chart loads the previous hour of one-minute
+        candles from the Binance public REST API and updates the active candle
+        using aggregate trades from the
+        <code>btcusdt@aggTrade</code> WebSocket stream.
+    </p>
+</div>
+
+<div id="description">
+    <p>
+        This real-time cryptocurrency chart uses two Binance data sources:
+    </p>
+
+    <ul>
+        <li>
+            <strong>Historical data through REST:</strong>
+            The Binance Kline endpoint loads the previous hour of one-minute
+            BTCUSDT candles and initializes the Stock Chart before the live
+            WebSocket connection begins.
+
+            <div class="binance-code-example">
+                <code>GET https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&amp;interval=1m&amp;startTime=...&amp;endTime=...&amp;limit=1000</code>
+            </div>
+        </li>
+
+        <li>
+            <strong>Live data through WebSocket:</strong>
+            The Binance aggregate-trade stream supplies real-time BTCUSDT
+            trades. Each incoming trade is assigned to the corresponding UTC
+            minute.
+
+            <div class="binance-code-example">
+                <code>wss://stream.binance.com:9443/ws/btcusdt@aggTrade</code>
+            </div>
+
+            <ul>
+                <li>
+                    A trade belonging to the current minute updates the active
+                    candlestick using
+                    <code>series.setData(candle, 300)</code>.
+                </li>
+
+                <li>
+                    A trade belonging to the next minute appends a new
+                    candlestick using
+                    <code>series.addPoint(candle, 300)</code>.
+                </li>
+            </ul>
+        </li>
+    </ul>
+
+    <p>
+        The Stock Chart period selector provides
+        <code>15 Min</code>, <code>30 Min</code>, and <code>1 Hr</code>
+        options. These options allow users to inspect the live cryptocurrency
+        data at different time ranges without making another REST request.
+        The same one-minute candlestick series is used for every period, while
+        only the visible chart range changes.
+    </p>
+
+    <p>
+        The information panel displays the current open, high, low, close,
+        and volume values. The candle time and update status below the chart
+        are refreshed whenever a Binance trade updates the active candle or
+        creates a new candle.
+    </p>
+
+    <p>
+        The connection-status indicator represents the Binance WebSocket
+        lifecycle. The status changes while the sample is connecting,
+        connected, reconnecting, or unavailable. If the connection closes
+        unexpectedly, the sample attempts to reconnect after a short delay.
+    </p>
+
+    <br>
+    <p>
+        More information about configuring the Stock Chart component is
+        available in the
+        <a
+            href="https://ej2.syncfusion.com/javascript/documentation/stock-chart/es5-getting-started"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open the JavaScript Stock Chart getting started documentation">
+            Stock Chart documentation
+        </a>.
+    </p>
+</div>
