@@ -1,0 +1,161 @@
+<style>
+    /* Scoped styles for the local-stock-data sample layout. */
+    .local-stock-page {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+    .local-stock-page .app-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 4px 2px;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+    .local-stock-page .app-title {
+        margin: 0;
+        font-size: 20px;
+        font-weight: 600;
+    }
+    .local-stock-page .app-subtitle {
+        display: block;
+        font-size: 12px;
+        color: #6b7280;
+        margin-top: 2px;
+    }
+    .local-stock-page .connection-status {
+        padding: 4px 12px;
+        border-radius: 14px;
+        font-size: 12px;
+        font-weight: 500;
+        white-space: nowrap;
+    }
+    .local-stock-page .connection-status.connecting {
+        background: #fef3c7;
+        color: #92400e;
+    }
+    .local-stock-page .connection-status.connected {
+        background: #d1fae5;
+        color: #065f46;
+    }
+    .local-stock-page .connection-status.error {
+        background: #fee2e2;
+        color: #991b1b;
+    }
+    .local-stock-page .info-panel {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 12px;
+        padding: 12px 16px;
+        border: 1px solid #e5e7eb;
+        border-radius: 8px;
+        background: #fafafa;
+    }
+    .local-stock-page .info-cell {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        min-width: 0;
+    }
+    .local-stock-page .info-label {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        color: #6b7280;
+    }
+    .local-stock-page .info-value {
+        font-size: 18px;
+        font-weight: 600;
+        color: #111827;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+    .local-stock-page .chart-shell {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+    }
+    .local-stock-page .status-row {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        font-size: 12px;
+        color: #4b5563;
+        padding: 0 2px;
+    }
+    @media (max-width: 720px) {
+        .local-stock-page .info-panel { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .local-stock-page .info-value { font-size: 16px; }
+    }
+</style>
+
+<div class="control-section">
+    <div class="local-stock-page">
+        <div class="app-header">
+            <div>
+                <h1 class="app-title">Local Dynamic Stock Chart</h1>
+                <span class="app-subtitle">Syncfusion EJ2 StockChart &middot; In-memory candle stream (simulating one-minute ticks)</span>
+            </div>
+            <span id="connection-status" class="connection-status connecting">Initializing</span>
+        </div>
+
+        <div class="info-panel">
+            <div class="info-cell">
+                <span class="info-label">Open</span>
+                <span class="info-value" id="open-value">&mdash;</span>
+            </div>
+            <div class="info-cell">
+                <span class="info-label">High</span>
+                <span class="info-value" id="high-value">&mdash;</span>
+            </div>
+            <div class="info-cell">
+                <span class="info-label">Low</span>
+                <span class="info-value" id="low-value">&mdash;</span>
+            </div>
+            <div class="info-cell">
+                <span class="info-label">Close</span>
+                <span class="info-value" id="close-value">&mdash;</span>
+            </div>
+            <div class="info-cell">
+                <span class="info-label">Volume</span>
+                <span class="info-value" id="volume-value">&mdash;</span>
+            </div>
+        </div>
+
+        <div class="chart-shell">
+            <div id="stockChart"></div>
+            <div class="status-row">
+                <span class="info-label">Last candle status</span>
+                <span id="candle-status">Initializing</span>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="action-description">
+    <p>This <a target="_blank" href="https://www.syncfusion.com/javascript-ui-controls/js-stock-chart" aria-label="TypeScript Stock Chart with Dynamic Local Data">TypeScript Stock Chart</a> example visualizes a live, locally generated stream of one-minute OHLCV candles. The chart is initially seeded with 120 historical candles, then a tick updates the current candle (or appends a new one) every fraction of a second using <code>series.setData()</code> and <code>series.addPoint()</code>.</p>
+</div>
+<div id="description">
+    <p>In this example, the data source is a plain in-memory array - no network call is made. The page simulates an "every-minute" feed by running a <code>setInterval</code> that performs one of two actions on the underlying Candle series:</p>
+    <ul>
+        <li>If the generated record has the <strong>same timestamp</strong> as the last candle, the candle is <strong>updated in place</strong> using <code>series.setData(candle, 0)</code>. Animation is disabled here because this path runs very frequently.</li>
+        <li>If the generated record has a <strong>newer timestamp</strong>, a new one-minute candle is <strong>appended</strong> using <code>series.addPoint(candle, 100)</code> with a short animation.</li>
+    </ul>
+    <p>Both call sites are clearly marked in the source with comment banners. Drop in your own array (or replace <code>createInitialLocalData()</code> with a fetch call) and the same update logic will drive the chart.</p>
+    <br>
+    <p style="font-weight: 500"><b>Injecting Module</b></p>
+    <p>
+        The Stock chart component features are segregated into individual feature-wise modules.
+        To use the date-time axis, inject the <code>DateTime</code> module using
+        <code>StockChart.Inject(DateTime)</code>. To use the candle series, inject the
+        <code>CandleSeries</code> module using <code>StockChart.Inject(CandleSeries)</code>.
+        To use the last-value label, inject the <code>LastValueLabel</code> module using
+        <code>StockChart.Inject(LastValueLabel)</code>.
+    </p>
+    <p>
+        More information about the stock chart can be found in this
+        <a target="_blank" href="https://ej2.syncfusion.com/documentation/stock-chart/getting-started/" aria-label="Navigate to the documentation for getting started with TypeScript Stock Chart control">documentation section</a>.
+    </p>
+</div>

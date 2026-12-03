@@ -1,0 +1,154 @@
+<link href="binance-live-candle.css" rel="stylesheet" />
+
+<div class="control-section">
+    <div class="page-container binance-live-candle-page">
+
+        <div class="app-header">
+            <div>
+                <h1 class="app-title">BTCUSDT Live Stock Chart</h1>
+                <span class="app-subtitle">Syncfusion EJ2 StockChart &middot; Binance 1-Min candles with live aggTrade updates</span>
+            </div>
+            <span id="connection-status" class="connection-status connecting">Initializing</span>
+        </div>
+<div
+    style="
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        border:1px solid #dcdcdc;
+        border-radius:8px;
+        padding:18px 20px;
+        margin:12px 0;
+        background:#ffffff;
+    ">
+
+    <div style="flex:1;">
+        <div style="
+            font-size:12px;
+            text-transform:uppercase;
+            color:#6b7280;
+            margin-bottom:8px;">
+            OPEN
+        </div>
+
+        <div
+            id="open-value"
+            style="font-size:18px;font-weight:600;">
+            —
+        </div>
+    </div>
+
+    <div style="flex:1;">
+        <div style="
+            font-size:12px;
+            text-transform:uppercase;
+            color:#6b7280;
+            margin-bottom:8px;">
+            HIGH
+        </div>
+
+        <div
+            id="high-value"
+            style="font-size:18px;font-weight:600;">
+            —
+        </div>
+    </div>
+
+    <div style="flex:1;">
+        <div style="
+            font-size:12px;
+            text-transform:uppercase;
+            color:#6b7280;
+            margin-bottom:8px;">
+            LOW
+        </div>
+
+        <div
+            id="low-value"
+            style="font-size:18px;font-weight:600;">
+            —
+        </div>
+    </div>
+
+    <div style="flex:1;">
+        <div style="
+            font-size:12px;
+            text-transform:uppercase;
+            color:#6b7280;
+            margin-bottom:8px;">
+            CLOSE
+        </div>
+
+        <div
+            id="close-value"
+            style="font-size:18px;font-weight:600;">
+            —
+        </div>
+    </div>
+
+    <div style="flex:1;">
+        <div style="
+            font-size:12px;
+            text-transform:uppercase;
+            color:#6b7280;
+            margin-bottom:8px;">
+            VOLUME
+        </div>
+
+        <div
+            id="volume-value"
+            style="font-size:18px;font-weight:600;">
+            —
+        </div>
+    </div>
+
+</div>
+        <div class="chart-shell">
+            <div id="stockChart"></div>
+            <div class="status-row">
+                <span class="info-label">Candle time</span>
+                <span id="candle-time">&mdash;</span>
+                <span class="info-label">Last candle status</span>
+                <span id="candle-status">Initializing</span>
+            </div>
+        </div>
+
+    </div>
+</div>
+<div id="action-description">
+    <p>This <a target="_blank" href="https://www.syncfusion.com/javascript-ui-controls/js-stock-chart" aria-label="TypeScript Stock Chart with Binance Live Candle">TypeScript Stock Chart</a> example loads the previous one hour of 1-minute <strong>BTCUSDT</strong> candles from the Binance public REST API and then keeps the active candle live by consuming aggregate trades from the <code>btcusdt@aggTrade</code> WebSocket. The chart never receives a full refresh &mdash; new trades trigger <code>series.setData()</code> for the current minute and <code>series.addPoint()</code> when the minute flips. A one-hour rolling window trims older candles automatically.</p>
+</div>
+<div id="description">
+    <p>Two sources drive the chart:</p>
+    <ul>
+        <li>
+            <strong>Historical (REST):</strong> <code>GET https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&amp;interval=1m&amp;startTime=...&amp;endTime=...&amp;limit=1000</code> &mdash; loads the previous one hour of one-minute candles and seeds the series before the live stream is connected.
+        </li>
+        <li>
+            <strong>Live (WebSocket):</strong> <code>wss://stream.binance.com:9443/ws/btcusdt@aggTrade</code> &mdash; every trade is bucketed to its UTC minute.
+            <ul>
+                <li>Same minute &rarr; update with <code>series.setData(candle, 300)</code></li>
+                <li>Next minute &rarr; append with <code>series.addPoint(candle, 300)</code></li>
+            </ul>
+        </li>
+    </ul>
+    <p>The stock-chart <strong>periods selector</strong> exposes <code>15 Min</code>, <code>30 Min</code> and <code>1 Hr</code> so the user can scan density at three zoom levels without re-fetching data. The same one-minute-resolution series serves every period &mdash; only the visible window changes.</p>
+    <p>The header panel shows the latest open, high, low, close and volume of the live candle plus a connection status pill that flips through <code>connecting</code> / <code>connected</code> / <code>error</code> as the WebSocket lifecycle progresses. Reconnection is automatic with a short delay if the socket drops.</p>
+    <br>
+    <p style="font-weight: 500"><b>Injecting Module</b></p>
+    <p>
+        The stock chart component features are segregated into individual feature-wise modules.
+        To use the date-time axis, inject the <code>DateTime</code> module using
+        <code>StockChart.Inject(DateTime)</code>. To use the candle series, inject the
+        <code>CandleSeries</code> module using <code>StockChart.Inject(CandleSeries)</code>.
+        To use the last-value label, inject the <code>LastValueLabel</code> module using
+        <code>StockChart.Inject(LastValueLabel)</code>. To use the export menu, inject the
+        <code>Export</code> module using <code>StockChart.Inject(Export)</code>. To use the
+        crosshair, inject the <code>Crosshair</code> module using
+        <code>StockChart.Inject(Crosshair)</code>.
+    </p>
+    <p>
+        More information about the stock chart can be found in this
+        <a target="_blank" href="https://ej2.syncfusion.com/documentation/stock-chart/getting-started/" aria-label="Navigate to the documentation for getting started with TypeScript Stock Chart control">documentation section</a>.
+    </p>
+</div>
