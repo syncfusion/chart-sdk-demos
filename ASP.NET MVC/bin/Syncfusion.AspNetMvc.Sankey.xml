@@ -1,0 +1,2140 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.AspNetMvc.Sankey</name>
+    </assembly>
+    <members>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyBorder.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyBorder.Color">
+            <summary>
+            Specifies the color of the border, accepting values in hex or RGBA as valid CSS color strings.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyBorder.DashArray">
+            <summary>
+            Sets the length of dashes in the stroke of border.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyBorder.Width">
+            <summary>
+            The width of the border in pixels.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyBorder.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyBorder.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyContainerPadding.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyContainerPadding.Bottom">
+            <summary>
+            Defines the bottom padding for the legend container in pixels.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyContainerPadding.Left">
+            <summary>
+            Defines the left padding for the legend container in pixels.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyContainerPadding.Right">
+            <summary>
+            Defines the right padding for the legend container in pixels.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyContainerPadding.Top">
+            <summary>
+            Defines the top padding for the legend container in pixels.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyContainerPadding.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyContainerPadding.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyFont.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyFont.Color">
+            <summary>
+            Specifies the color of the text.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyFont.FontFamily">
+            <summary>
+            Specifies the font family for the text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyFont.FontStyle">
+            <summary>
+            Specifies the style of the text.
+            </summary>
+            <value>
+            The default value is "Normal"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyFont.FontWeight">
+            <summary>
+            Specifies the font weight of the text.
+            </summary>
+            <value>
+            The default value is "Normal"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyFont.Opacity">
+            <summary>
+            Specifies the opacity level for the text.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyFont.Size">
+            <summary>
+            Specifies the size of the text.
+            </summary>
+            <value>
+            The default value is "16px"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyFont.TextAlignment">
+            <summary>
+            Specifies the alignment of the text.
+            </summary>
+            <value>
+            The default value is Alignment.Center
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyFont.TextOverflow">
+            <summary>
+            Specifies how the chart title text should handle overflow.
+            </summary>
+            <value>
+            The default value is TextOverflow.Wrap
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyFont.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyFont.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyLocation.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyLocation.X">
+            <summary>
+            Specifies the X coordinate position of the legend or tooltip in pixels.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyLocation.Y">
+            <summary>
+            Specifies the Y coordinate position of the legend or tooltip in pixels.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyLocation.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyLocation.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyMargin.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyMargin.Bottom">
+            <summary>
+            The bottom margin of the chart, specified in pixels.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyMargin.Left">
+            <summary>
+            The left margin of the chart, specified in pixels.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyMargin.Right">
+            <summary>
+            The right margin of the chart, specified in pixels.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyMargin.Top">
+            <summary>
+            The top margin of the chart, specified in pixels.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyMargin.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyMargin.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.Accessibility">
+            <summary>
+            Accessibility options for the component.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.AllowExport">
+            <summary>
+            Enables export in specific scenarios.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.Animation">
+            <summary>
+            Options for customizing the animation.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.Background">
+            <summary>
+            Background color of the sankey diagram. Accepts valid CSS color values.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.BackgroundImage">
+            <summary>
+            Background image URL of the sankey diagram.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.Border">
+            <summary>
+            Options to configure the outer border of the component.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.EnableExport">
+            <summary>
+            When set to true, enables export of the diagram into supported formats.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.FocusBorderColor">
+            <summary>
+            Customize the focus border color.
+            If not specified, the element will use the default focus border color.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.FocusBorderMargin">
+            <summary>
+            Customize the focus border margin.
+            If not specified, the element will use the default focus border margin.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.FocusBorderWidth">
+            <summary>
+            Customize the focus border width.
+            If not specified, the element will use the default focus border width.
+            </summary>
+            <value>
+            The default value is 1.5
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.Height">
+            <summary>
+            The height of the sankey diagram as a string, accepting values like '100px' or '100%'.
+            If specified as '100%', the component renders to the full height of its parent element.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.LabelSettings">
+            <summary>
+            Customize labels using labelSettings to improve clarity and alignment with application design.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.LegendSettings">
+            <summary>
+            Legend configuration for the sankey diagram.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.LinkStyle">
+            <summary>
+            Link style configuration for the sankey diagram.
+            Customize link color, opacity, and hover behavior.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.Links">
+            <summary>
+            Collection of Sankey links that represent the flow between nodes.
+            Each link defines properties such as source, target, and value.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.Margin">
+            <summary>
+            Options to configure the margins around the component.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.NodeStyle">
+            <summary>
+            Node style configuration for the sankey diagram.
+            Customize node appearance, size, opacity, and text alignment.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.Nodes">
+            <summary>
+            Collection of Sankey nodes that represent entities in the diagram.
+            Each node defines properties such as name, color, and position.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.Orientation">
+            <summary>
+            Defines the orientation of the Sankey diagram.
+            The options are:
+             Horizontal - Renders nodes from left to right.
+             Vertical - Renders nodes from top to bottom.
+            </summary>
+            <value>
+            The default value is Orientation.Horizontal
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.SubTitle">
+            <summary>
+            The subtitle displayed below the main title.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.SubTitleStyle">
+            <summary>
+            Options to customize the appearance of the subtitle text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.Theme">
+            <summary>
+            Defines the theme of the component.
+            </summary>
+            <value>
+            The default value is ChartTheme.Material
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.Title">
+            <summary>
+            The title displayed at the top of the sankey diagram.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.TitleStyle">
+            <summary>
+            Options to customize the appearance of the title text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.Tooltip">
+            <summary>
+            Tooltip configuration for displaying details on hover.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.Width">
+            <summary>
+            The width of the sankey diagram as a string, accepting values like '100px' or '100%'.
+            If specified as '100%', the component renders to the full width of its parent element.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.AfterExport">
+            <summary>
+            Triggers after the export completed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.BeforeExport">
+            <summary>
+            Triggers before the export gets started.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.BeforePrint">
+            <summary>
+            Triggers before the prints gets started.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.ExportCompleted">
+            <summary>
+            Triggers after the chart export is completed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.LabelRendering">
+            <summary>
+            Triggers before a label is rendered. Allows customization of label text and style.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.LegendItemHover">
+            <summary>
+            Triggers when the mouse hovers over a legend item.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.LegendItemRendering">
+            <summary>
+            Triggers before a legend item is rendered. Allows customization of legend text and shape color.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.LinkClick">
+            <summary>
+            Triggers when a link is clicked.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.LinkEnter">
+            <summary>
+            Triggers when the mouse enters a link.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.LinkLeave">
+            <summary>
+            Triggers when the mouse leaves a link.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.LinkRendering">
+            <summary>
+            Triggers before a link is rendered. Allows customization of link appearance.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.Load">
+            <summary>
+            Triggers before the sankey loads. This event allows for customization and configuration before the sankey is rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.Loaded">
+            <summary>
+            Triggers after the sankey has fully loaded.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.NodeClick">
+            <summary>
+            Triggers when a node is clicked.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.NodeEnter">
+            <summary>
+            Triggers when the mouse enters a node.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.NodeLeave">
+            <summary>
+            Triggers when the mouse leaves a node.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.NodeRendering">
+            <summary>
+            Triggers before a node is rendered. Allows customization of node appearance.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.SizeChanged">
+            <summary>
+            Triggers when the chart size changes.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sankey.TooltipRendering">
+            <summary>
+            Triggers before a tooltip is rendered. Allows customization of tooltip text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBorderBuilder.Color(System.String)">
+            <summary>
+            Specifies the color of the border, accepting values in hex or RGBA as valid CSS color strings.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBorderBuilder.DashArray(System.String)">
+            <summary>
+            Sets the length of dashes in the stroke of border.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBorderBuilder.Width(System.Double)">
+            <summary>
+            The width of the border in pixels.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Charts.SankeyBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.Accessibility(System.Object)">
+            <summary>
+            Accessibility options for the component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.AllowExport(System.Boolean)">
+            <summary>
+            Enables export in specific scenarios.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.Animation(System.Object)">
+            <summary>
+            Options for customizing the animation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.Background(System.String)">
+            <summary>
+            Background color of the sankey diagram. Accepts valid CSS color values.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.BackgroundImage(System.String)">
+            <summary>
+            Background image URL of the sankey diagram.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.Border(Syncfusion.EJ2.Charts.SankeyBorder)">
+            <summary>
+            Options to configure the outer border of the component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.EnableExport(System.Boolean)">
+            <summary>
+            When set to true, enables export of the diagram into supported formats.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.FocusBorderColor(System.String)">
+            <summary>
+            Customize the focus border color.
+            If not specified, the element will use the default focus border color.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.FocusBorderMargin(System.Double)">
+            <summary>
+            Customize the focus border margin.
+            If not specified, the element will use the default focus border margin.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.FocusBorderWidth(System.Double)">
+            <summary>
+            Customize the focus border width.
+            If not specified, the element will use the default focus border width.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.Height(System.String)">
+            <summary>
+            The height of the sankey diagram as a string, accepting values like '100px' or '100%'.
+            If specified as '100%', the component renders to the full height of its parent element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.LabelSettings(Syncfusion.EJ2.Charts.SankeyChartLabelSettings)">
+            <summary>
+            Customize labels using labelSettings to improve clarity and alignment with application design.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.LegendSettings(Syncfusion.EJ2.Charts.SankeyChartLegendSettings)">
+            <summary>
+            Legend configuration for the sankey diagram.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.LinkStyle(Syncfusion.EJ2.Charts.SankeyChartLinkSettings)">
+            <summary>
+            Link style configuration for the sankey diagram.
+            Customize link color, opacity, and hover behavior.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.Links(System.Collections.Generic.List{Syncfusion.EJ2.Charts.SankeyLink})">
+            <summary>
+            Collection of Sankey links that represent the flow between nodes.
+            Each link defines properties such as source, target, and value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.Margin(Syncfusion.EJ2.Charts.SankeyMargin)">
+            <summary>
+            Options to configure the margins around the component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.NodeStyle(Syncfusion.EJ2.Charts.SankeyChartNodeSettings)">
+            <summary>
+            Node style configuration for the sankey diagram.
+            Customize node appearance, size, opacity, and text alignment.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.Nodes(System.Collections.Generic.List{Syncfusion.EJ2.Charts.SankeyNode})">
+            <summary>
+            Collection of Sankey nodes that represent entities in the diagram.
+            Each node defines properties such as name, color, and position.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.Orientation(Syncfusion.EJ2.Charts.Orientation)">
+            <summary>
+            Defines the orientation of the Sankey diagram.
+            The options are:
+             Horizontal - Renders nodes from left to right.
+             Vertical - Renders nodes from top to bottom.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.SubTitle(System.String)">
+            <summary>
+            The subtitle displayed below the main title.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.SubTitleStyle(Syncfusion.EJ2.Charts.SankeySankeyTitleStyle)">
+            <summary>
+            Options to customize the appearance of the subtitle text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.Theme(Syncfusion.EJ2.Charts.ChartTheme)">
+            <summary>
+            Defines the theme of the component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.Title(System.String)">
+            <summary>
+            The title displayed at the top of the sankey diagram.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.TitleStyle(Syncfusion.EJ2.Charts.SankeySankeyTitleStyle)">
+            <summary>
+            Options to customize the appearance of the title text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.Tooltip(Syncfusion.EJ2.Charts.SankeyChartTooltipSettings)">
+            <summary>
+            Tooltip configuration for displaying details on hover.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.Width(System.String)">
+            <summary>
+            The width of the sankey diagram as a string, accepting values like '100px' or '100%'.
+            If specified as '100%', the component renders to the full width of its parent element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.AfterExport(System.String)">
+            <summary>
+            Triggers after the export completed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.BeforeExport(System.String)">
+            <summary>
+            Triggers before the export gets started.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.BeforePrint(System.String)">
+            <summary>
+            Triggers before the prints gets started.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.ExportCompleted(System.String)">
+            <summary>
+            Triggers after the chart export is completed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.LabelRendering(System.String)">
+            <summary>
+            Triggers before a label is rendered. Allows customization of label text and style.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.LegendItemHover(System.String)">
+            <summary>
+            Triggers when the mouse hovers over a legend item.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.LegendItemRendering(System.String)">
+            <summary>
+            Triggers before a legend item is rendered. Allows customization of legend text and shape color.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.LinkClick(System.String)">
+            <summary>
+            Triggers when a link is clicked.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.LinkEnter(System.String)">
+            <summary>
+            Triggers when the mouse enters a link.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.LinkLeave(System.String)">
+            <summary>
+            Triggers when the mouse leaves a link.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.LinkRendering(System.String)">
+            <summary>
+            Triggers before a link is rendered. Allows customization of link appearance.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.Load(System.String)">
+            <summary>
+            Triggers before the sankey loads. This event allows for customization and configuration before the sankey is rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.Loaded(System.String)">
+            <summary>
+            Triggers after the sankey has fully loaded.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.NodeClick(System.String)">
+            <summary>
+            Triggers when a node is clicked.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.NodeEnter(System.String)">
+            <summary>
+            Triggers when the mouse enters a node.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.NodeLeave(System.String)">
+            <summary>
+            Triggers when the mouse leaves a node.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.NodeRendering(System.String)">
+            <summary>
+            Triggers before a node is rendered. Allows customization of node appearance.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.SizeChanged(System.String)">
+            <summary>
+            Triggers when the chart size changes.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyBuilder.TooltipRendering(System.String)">
+            <summary>
+            Triggers before a tooltip is rendered. Allows customization of tooltip text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyContainerPaddingBuilder.Bottom(System.Double)">
+            <summary>
+            Defines the bottom padding for the legend container in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyContainerPaddingBuilder.Left(System.Double)">
+            <summary>
+            Defines the left padding for the legend container in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyContainerPaddingBuilder.Right(System.Double)">
+            <summary>
+            Defines the right padding for the legend container in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyContainerPaddingBuilder.Top(System.Double)">
+            <summary>
+            Defines the top padding for the legend container in pixels.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartDataLabel.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartDataLabel.Padding">
+            <summary>
+            Adds space around text for better placement.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartDataLabel.Text">
+            <summary>
+            Options for customizing the data label of the Sankey
+            node.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartDataLabel.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartDataLabel.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyFontBuilder.Color(System.String)">
+            <summary>
+            Specifies the color of the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyFontBuilder.FontFamily(System.String)">
+            <summary>
+            Specifies the font family for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyFontBuilder.FontStyle(System.String)">
+            <summary>
+            Specifies the style of the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyFontBuilder.FontWeight(System.String)">
+            <summary>
+            Specifies the font weight of the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyFontBuilder.Opacity(System.Double)">
+            <summary>
+            Specifies the opacity level for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyFontBuilder.Size(System.String)">
+            <summary>
+            Specifies the size of the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyFontBuilder.TextAlignment(Syncfusion.EJ2.Charts.Alignment)">
+            <summary>
+            Specifies the alignment of the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyFontBuilder.TextOverflow(Syncfusion.EJ2.Charts.TextOverflow)">
+            <summary>
+            Specifies how the chart title text should handle overflow.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLabelSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLabelSettings.Color">
+            <summary>
+            Sets text color for labels.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLabelSettings.FontFamily">
+            <summary>
+            Applies a specific font family to labels.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLabelSettings.FontSize">
+            <summary>
+            Controls label size.
+            </summary>
+            <value>
+            The default value is "12px"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLabelSettings.FontStyle">
+            <summary>
+            Enables text styles such as italic.
+            </summary>
+            <value>
+            The default value is "normal"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLabelSettings.FontWeight">
+            <summary>
+            Sets text weight (for example, 400 for normal, 700 for bold).
+            </summary>
+            <value>
+            The default value is "400"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLabelSettings.Padding">
+            <summary>
+            Adds space around text for better placement.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLabelSettings.Visible">
+            <summary>
+            Shows or hides labels.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLabelSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLabelSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLegendSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLegendSettings.Background">
+            <summary>
+            Background color of the legend.
+            </summary>
+            <value>
+            The default value is "transparent"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLegendSettings.Border">
+            <summary>
+            Options for customizing the border of the legend.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLegendSettings.EnableHighlight">
+            <summary>
+            Enables or disables highlighting of legend items on interaction.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLegendSettings.Height">
+            <summary>
+            Specifies the height of the legend.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLegendSettings.IsInversed">
+            <summary>
+            Specifies whether the legend layout should be inverted.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLegendSettings.ItemPadding">
+            <summary>
+            Padding between legend items.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLegendSettings.Location">
+            <summary>
+            Specifies the location of the legend relative to the Sankey chart.
+            If x is 20, the legend moves 20 pixels to the right of the Sankey chart.
+            > Note that the `position` must be set to `Custom` for this feature to work.
+            
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLegendSettings.Margin">
+            <summary>
+            Options to configure the margins around the component.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLegendSettings.Opacity">
+            <summary>
+            Opacity of the legend container.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLegendSettings.Padding">
+            <summary>
+            Padding around the legend container.
+            </summary>
+            <value>
+            The default value is 8
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLegendSettings.Position">
+            <summary>
+            Specifies the position of the legend in the chart.
+            </summary>
+            <value>
+            The default value is LegendPosition.Auto
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLegendSettings.Reverse">
+            <summary>
+            Specifies whether the legend items should be displayed in reverse order.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLegendSettings.ShapeHeight">
+            <summary>
+            Size of the legend shape (icon).
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLegendSettings.ShapePadding">
+            <summary>
+            Padding between the legend shape and its text.
+            </summary>
+            <value>
+            The default value is 8
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLegendSettings.ShapeWidth">
+            <summary>
+            Size of the legend shape (icon).
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLegendSettings.TextStyle">
+            <summary>
+            Defines the text styling options applied to legend labels in the Sankey diagram.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLegendSettings.Title">
+            <summary>
+            Title text for the legend.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLegendSettings.TitleStyle">
+            <summary>
+            Defines the font styling used for rendering the legend title in the Sankey diagram.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLegendSettings.Visible">
+            <summary>
+            Enables or disables the legend display.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLegendSettings.Width">
+            <summary>
+            Specifies the width of the legend.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLegendSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLegendSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyLink.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyLink.SourceId">
+            <summary>
+            Specifies the unique identifier of the source node for this
+            link.
+            This should match the `id` of an existing Sankey node.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyLink.TargetId">
+            <summary>
+            Specifies the unique identifier of the target node for this link.
+            This should match the `id` of an existing Sankey node.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyLink.Value">
+            <summary>
+            Defines the weight or value of the link.
+            This determines the thickness of the link in the Sankey diagram.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeySankeyLinksCollection.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeySankeyLinksCollection.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeySankeyLinksCollection.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLinkSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLinkSettings.ColorType">
+            <summary>
+            Specifies the color blending type for the links.
+            </summary>
+            <value>
+            The default value is ColorType.Blend
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLinkSettings.Curvature">
+            <summary>
+            Link curvature factor (0..1), 0 = straight line, 1 = full curve.
+            </summary>
+            <value>
+            The default value is 0.55
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLinkSettings.HighlightOpacity">
+            <summary>
+            Specifies the opacity of the link when highlighted.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLinkSettings.InactiveOpacity">
+            <summary>
+            Specifies the opacity of the link when inactive.
+            </summary>
+            <value>
+            The default value is 0.3
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLinkSettings.Opacity">
+            <summary>
+            Specifies the opacity of the link.
+            </summary>
+            <value>
+            The default value is 0.35
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLinkSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartLinkSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyLocationBuilder.X(System.Double)">
+            <summary>
+            Specifies the X coordinate position of the legend or tooltip in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyLocationBuilder.Y(System.Double)">
+            <summary>
+            Specifies the Y coordinate position of the legend or tooltip in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyMarginBuilder.Bottom(System.Double)">
+            <summary>
+            The bottom margin of the chart, specified in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyMarginBuilder.Left(System.Double)">
+            <summary>
+            The left margin of the chart, specified in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyMarginBuilder.Right(System.Double)">
+            <summary>
+            The right margin of the chart, specified in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyMarginBuilder.Top(System.Double)">
+            <summary>
+            The top margin of the chart, specified in pixels.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyNode.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyNode.Color">
+            <summary>
+            Specifies the color applied to the node.
+            The node color is applied based on the current theme if this property is not specified.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyNode.Id">
+            <summary>
+            A unique string identifier for the node.
+            Ensure the `id` is unique across all nodes in the Sankey chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyNode.Label">
+            <summary>
+            Options for customizing the data label of the Sankey node.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyNode.Offset">
+            <summary>
+            Specifies a custom offset position for the node.
+            This allows shifting the node horizontally (in Horizontal orientation) or vertically (in Vertical orientation), relative to its computed layout position.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeySankeyNodesCollection.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeySankeyNodesCollection.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeySankeyNodesCollection.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartNodeSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartNodeSettings.Fill">
+            <summary>
+            Specifies the fill color of the node.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartNodeSettings.HighlightOpacity">
+            <summary>
+            Specifies the opacity of the node when highlighted.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartNodeSettings.InactiveOpacity">
+            <summary>
+            Specifies the opacity of the node when inactive.
+            </summary>
+            <value>
+            The default value is 0.3
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartNodeSettings.Opacity">
+            <summary>
+            Specifies the opacity of the node.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartNodeSettings.Padding">
+            <summary>
+            Specifies the padding around the node content.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartNodeSettings.Stroke">
+            <summary>
+            Specifies the stroke color of the node.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartNodeSettings.StrokeWidth">
+            <summary>
+            Specifies the stroke width of the node.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartNodeSettings.Width">
+            <summary>
+            Specifies the width of the node rectangle in pixels.
+            </summary>
+            <value>
+            The default value is 20
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartNodeSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartNodeSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartDataLabelBuilder.Padding(System.Double)">
+            <summary>
+            Adds space around text for better placement.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartDataLabelBuilder.Text(System.String)">
+            <summary>
+            Options for customizing the data label of the Sankey
+            node.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLabelSettingsBuilder.Color(System.String)">
+            <summary>
+            Sets text color for labels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLabelSettingsBuilder.FontFamily(System.String)">
+            <summary>
+            Applies a specific font family to labels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLabelSettingsBuilder.FontSize(System.String)">
+            <summary>
+            Controls label size.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLabelSettingsBuilder.FontSize(System.Double)">
+            <summary>
+            Controls label size.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLabelSettingsBuilder.FontStyle(System.String)">
+            <summary>
+            Enables text styles such as italic.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLabelSettingsBuilder.FontWeight(System.String)">
+            <summary>
+            Sets text weight (for example, 400 for normal, 700 for bold).
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLabelSettingsBuilder.Padding(System.Double)">
+            <summary>
+            Adds space around text for better placement.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLabelSettingsBuilder.Visible(System.Boolean)">
+            <summary>
+            Shows or hides labels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLegendSettingsBuilder.Background(System.String)">
+            <summary>
+            Background color of the legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLegendSettingsBuilder.Border(Syncfusion.EJ2.Charts.SankeyLegendBorder)">
+            <summary>
+            Options for customizing the border of the legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLegendSettingsBuilder.EnableHighlight(System.Boolean)">
+            <summary>
+            Enables or disables highlighting of legend items on interaction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLegendSettingsBuilder.Height(System.String)">
+            <summary>
+            Specifies the height of the legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLegendSettingsBuilder.IsInversed(System.Boolean)">
+            <summary>
+            Specifies whether the legend layout should be inverted.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLegendSettingsBuilder.ItemPadding(System.Double)">
+            <summary>
+            Padding between legend items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLegendSettingsBuilder.Location(Syncfusion.EJ2.Charts.SankeyLocation)">
+            <summary>
+            Specifies the location of the legend relative to the Sankey chart.
+            If x is 20, the legend moves 20 pixels to the right of the Sankey chart.
+            > Note that the `position` must be set to `Custom` for this feature to work.
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLegendSettingsBuilder.Margin(Syncfusion.EJ2.Charts.SankeyLegendMargin)">
+            <summary>
+            Options to configure the margins around the component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLegendSettingsBuilder.Opacity(System.Double)">
+            <summary>
+            Opacity of the legend container.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLegendSettingsBuilder.Padding(System.Double)">
+            <summary>
+            Padding around the legend container.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLegendSettingsBuilder.Position(Syncfusion.EJ2.Charts.LegendPosition)">
+            <summary>
+            Specifies the position of the legend in the chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLegendSettingsBuilder.Reverse(System.Boolean)">
+            <summary>
+            Specifies whether the legend items should be displayed in reverse order.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLegendSettingsBuilder.ShapeHeight(System.Double)">
+            <summary>
+            Size of the legend shape (icon).
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLegendSettingsBuilder.ShapePadding(System.Double)">
+            <summary>
+            Padding between the legend shape and its text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLegendSettingsBuilder.ShapeWidth(System.Double)">
+            <summary>
+            Size of the legend shape (icon).
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLegendSettingsBuilder.TextStyle(Syncfusion.EJ2.Charts.SankeyFont)">
+            <summary>
+            Defines the text styling options applied to legend labels in the Sankey diagram.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLegendSettingsBuilder.Title(System.String)">
+            <summary>
+            Title text for the legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLegendSettingsBuilder.TitleStyle(Syncfusion.EJ2.Charts.SankeyLegendTitleStyle)">
+            <summary>
+            Defines the font styling used for rendering the legend title in the Sankey diagram.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLegendSettingsBuilder.Visible(System.Boolean)">
+            <summary>
+            Enables or disables the legend display.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLegendSettingsBuilder.Width(System.String)">
+            <summary>
+            Specifies the width of the legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyLinkBuilder.SourceId(System.String)">
+            <summary>
+            Specifies the unique identifier of the source node for this
+            link.
+            This should match the `id` of an existing Sankey node.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyLinkBuilder.TargetId(System.String)">
+            <summary>
+            Specifies the unique identifier of the target node for this link.
+            This should match the `id` of an existing Sankey node.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyLinkBuilder.Value(System.Double)">
+            <summary>
+            Defines the weight or value of the link.
+            This determines the thickness of the link in the Sankey diagram.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLinkSettingsBuilder.ColorType(Syncfusion.EJ2.Charts.ColorType)">
+            <summary>
+            Specifies the color blending type for the links.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLinkSettingsBuilder.Curvature(System.Double)">
+            <summary>
+            Link curvature factor (0..1), 0 = straight line, 1 = full curve.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLinkSettingsBuilder.HighlightOpacity(System.Double)">
+            <summary>
+            Specifies the opacity of the link when highlighted.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLinkSettingsBuilder.InactiveOpacity(System.Double)">
+            <summary>
+            Specifies the opacity of the link when inactive.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartLinkSettingsBuilder.Opacity(System.Double)">
+            <summary>
+            Specifies the opacity of the link.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyNodeBuilder.Color(System.String)">
+            <summary>
+            Specifies the color applied to the node.
+            The node color is applied based on the current theme if this property is not specified.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyNodeBuilder.Id(System.String)">
+            <summary>
+            A unique string identifier for the node.
+            Ensure the `id` is unique across all nodes in the Sankey chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyNodeBuilder.Label(Syncfusion.EJ2.Charts.SankeyChartDataLabel)">
+            <summary>
+            Options for customizing the data label of the Sankey node.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyNodeBuilder.Offset(System.Double)">
+            <summary>
+            Specifies a custom offset position for the node.
+            This allows shifting the node horizontally (in Horizontal orientation) or vertically (in Vertical orientation), relative to its computed layout position.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartNodeSettingsBuilder.Fill(System.String)">
+            <summary>
+            Specifies the fill color of the node.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartNodeSettingsBuilder.HighlightOpacity(System.Double)">
+            <summary>
+            Specifies the opacity of the node when highlighted.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartNodeSettingsBuilder.InactiveOpacity(System.Double)">
+            <summary>
+            Specifies the opacity of the node when inactive.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartNodeSettingsBuilder.Opacity(System.Double)">
+            <summary>
+            Specifies the opacity of the node.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartNodeSettingsBuilder.Padding(System.Double)">
+            <summary>
+            Specifies the padding around the node content.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartNodeSettingsBuilder.Stroke(System.String)">
+            <summary>
+            Specifies the stroke color of the node.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartNodeSettingsBuilder.StrokeWidth(System.Double)">
+            <summary>
+            Specifies the stroke width of the node.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartNodeSettingsBuilder.Width(System.Double)">
+            <summary>
+            Specifies the width of the node rectangle in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyTooltipTextStyleBuilder.Color(System.String)">
+            <summary>
+            Specifies the color of the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyTooltipTextStyleBuilder.FontFamily(System.String)">
+            <summary>
+            Specifies the font family for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyTooltipTextStyleBuilder.FontSize(System.String)">
+            <summary>
+            Specifies the font size for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyTooltipTextStyleBuilder.FontStyle(System.String)">
+            <summary>
+            Specifies the font style for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyTooltipTextStyleBuilder.FontWeight(System.String)">
+            <summary>
+            Specifies the weight of the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeySankeyTitleStyleBuilder.Color(System.String)">
+            <summary>
+            Specifies the color of the title text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeySankeyTitleStyleBuilder.FontFamily(System.String)">
+            <summary>
+            Specifies the font family for the title text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeySankeyTitleStyleBuilder.FontStyle(System.String)">
+            <summary>
+            Specifies the font style for the title text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeySankeyTitleStyleBuilder.FontWeight(System.String)">
+            <summary>
+            Specifies the weight of the title text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeySankeyTitleStyleBuilder.Opacity(System.Double)">
+            <summary>
+            Specifies the opacity of the title text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeySankeyTitleStyleBuilder.Size(System.String)">
+            <summary>
+            Specifies the font size for the title text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeySankeyTitleStyleBuilder.TextAlignment(Syncfusion.EJ2.Charts.Alignment)">
+            <summary>
+            The `textAlignment` property determines how the text is aligned within the specified area.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartTooltipSettingsBuilder.Duration(System.Double)">
+            <summary>
+            Duration of the tooltip show animation (in ms).
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartTooltipSettingsBuilder.Enable(System.Boolean)">
+            <summary>
+            Enables or disables the tooltip display.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartTooltipSettingsBuilder.EnableAnimation(System.Boolean)">
+            <summary>
+            Enables or disables tooltip animation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartTooltipSettingsBuilder.FadeOutDuration(System.Double)">
+            <summary>
+            Duration of the tooltip fade-out animation (in ms).
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartTooltipSettingsBuilder.FadeOutMode(Syncfusion.EJ2.Charts.SankeyTooltipFadeOutMode)">
+            <summary>
+            Specifies the mode for the fade-out animation when hiding the tooltip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartTooltipSettingsBuilder.Fill(System.String)">
+            <summary>
+            Background fill color of the tooltip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartTooltipSettingsBuilder.LinkFormat(System.String)">
+            <summary>
+            Format string for link tooltips.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartTooltipSettingsBuilder.LinkTemplate(System.Object)">
+            <summary>
+            Custom template or rendering function for link tooltips.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartTooltipSettingsBuilder.LinkTemplate(System.String)">
+            <summary>
+            Custom template or rendering function for link tooltips.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartTooltipSettingsBuilder.NodeFormat(System.String)">
+            <summary>
+            Format string for node tooltips.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartTooltipSettingsBuilder.NodeTemplate(System.Object)">
+            <summary>
+            Custom template or rendering function for node tooltips.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartTooltipSettingsBuilder.NodeTemplate(System.String)">
+            <summary>
+            Custom template or rendering function for node tooltips.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartTooltipSettingsBuilder.Opacity(System.Double)">
+            <summary>
+            Opacity of the tooltip container.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SankeyChartTooltipSettingsBuilder.TextStyle(Syncfusion.EJ2.Charts.SankeyTooltipTextStyle)">
+            <summary>
+            Text style used within the tooltip.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyTooltipTextStyle.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyTooltipTextStyle.Color">
+            <summary>
+            Specifies the color of the text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyTooltipTextStyle.FontFamily">
+            <summary>
+            Specifies the font family for the text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyTooltipTextStyle.FontSize">
+            <summary>
+            Specifies the font size for the text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyTooltipTextStyle.FontStyle">
+            <summary>
+            Specifies the font style for the text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyTooltipTextStyle.FontWeight">
+            <summary>
+            Specifies the weight of the text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyTooltipTextStyle.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyTooltipTextStyle.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeySankeyTitleStyle.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeySankeyTitleStyle.Color">
+            <summary>
+            Specifies the color of the title text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeySankeyTitleStyle.FontFamily">
+            <summary>
+            Specifies the font family for the title text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeySankeyTitleStyle.FontStyle">
+            <summary>
+            Specifies the font style for the title text.
+            </summary>
+            <value>
+            The default value is "normal"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeySankeyTitleStyle.FontWeight">
+            <summary>
+            Specifies the weight of the title text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeySankeyTitleStyle.Opacity">
+            <summary>
+            Specifies the opacity of the title text.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeySankeyTitleStyle.Size">
+            <summary>
+            Specifies the font size for the title text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeySankeyTitleStyle.TextAlignment">
+            <summary>
+            The `textAlignment` property determines how the text is aligned within the specified area.
+            </summary>
+            <value>
+            The default value is Alignment.Center
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeySankeyTitleStyle.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeySankeyTitleStyle.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartTooltipSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartTooltipSettings.Duration">
+            <summary>
+            Duration of the tooltip show animation (in ms).
+            </summary>
+            <value>
+            The default value is 300
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartTooltipSettings.Enable">
+            <summary>
+            Enables or disables the tooltip display.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartTooltipSettings.EnableAnimation">
+            <summary>
+            Enables or disables tooltip animation.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartTooltipSettings.FadeOutDuration">
+            <summary>
+            Duration of the tooltip fade-out animation (in ms).
+            </summary>
+            <value>
+            The default value is 1000
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartTooltipSettings.FadeOutMode">
+            <summary>
+            Specifies the mode for the fade-out animation when hiding the tooltip.
+            </summary>
+            <value>
+            The default value is SankeyTooltipFadeOutMode.Move
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartTooltipSettings.Fill">
+            <summary>
+            Background fill color of the tooltip.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartTooltipSettings.LinkFormat">
+            <summary>
+            Format string for link tooltips.
+            </summary>
+            <value>
+            The default value is "$start.name $start.value → $target.name $target.value"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartTooltipSettings.LinkTemplate">
+            <summary>
+            Custom template or rendering function for link tooltips.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartTooltipSettings.NodeFormat">
+            <summary>
+            Format string for node tooltips.
+            </summary>
+            <value>
+            The default value is "$name : $value"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartTooltipSettings.NodeTemplate">
+            <summary>
+            Custom template or rendering function for node tooltips.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartTooltipSettings.Opacity">
+            <summary>
+            Opacity of the tooltip container.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartTooltipSettings.TextStyle">
+            <summary>
+            Text style used within the tooltip.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartTooltipSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SankeyChartTooltipSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="T:Syncfusion.EJ2.EJ2">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Sankey(System.String)">
+            <summary>
+             Sankey Component 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Sankey(System.String,Syncfusion.EJ2.Charts.Sankey)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Sankey(System.String,Syncfusion.EJ2.Charts.Sankey,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.SankeyExtensions">
+            <summary>
+            Extension methods for Sankey components.
+            Resolves Html.EJS().X() calls after the project split by targeting EJ2Base,
+            which EJ2For&lt;TModel&gt; inherits — no view changes required.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SankeyExtensions.Sankey(Syncfusion.EJ2.EJ2Base,System.String)">
+            <summary>Sankey component — id only.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SankeyExtensions.Sankey(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Charts.Sankey)">
+            <summary>Sankey component — id + Model.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SankeyExtensions.Sankey(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Charts.Sankey,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>Sankey component — id + Model + htmlAttr.</summary>
+        </member>
+    </members>
+</doc>

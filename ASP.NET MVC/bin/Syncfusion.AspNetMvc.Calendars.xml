@@ -1,0 +1,3459 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.AspNetMvc.Calendars</name>
+    </assembly>
+    <members>
+        <member name="P:Syncfusion.EJ2.Calendars.Calendar.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.Calendar.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.Calendar.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.Calendar.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.Calendar.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.Calendar.CalendarMode">
+            <summary>
+            Gets or sets the Calendar's Type like gregorian or islamic.
+            </summary>
+            <value>
+            The default value is CalendarType.Gregorian
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.Calendar.CssClass">
+            <summary>
+            Specifies the root CSS class of the Calendar that allows to
+            customize the appearance by overriding the styles.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.Calendar.DayHeaderFormat">
+            <summary>
+            Specifies the format of the day that to be displayed in header. By default, the format is ‘short’.
+            Possible formats are:
+             `Short` - Sets the short format of day name (like Su ) in day header.
+             `Narrow` - Sets the single character of day name (like S ) in day header.
+             `Abbreviated` - Sets the min format of day name (like Sun ) in day header.
+             `Wide` - Sets the long format of day name (like Sunday ) in day header.
+            </summary>
+            <value>
+            The default value is DayHeaderFormats.Short
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.Calendar.Depth">
+            <summary>
+            Sets the maximum level of view such as month, year, and decade in the Calendar.
+            Depth view should be smaller than the start view to restrict its view navigation.
+            </summary>
+            <value>
+            The default value is CalendarView.Month
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.Calendar.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads. If enabled, following list of states will be persisted.
+            1. value
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.Calendar.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.Calendar.Enabled">
+            <summary>
+            Specifies the component to be disabled or not.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.Calendar.FirstDayOfWeek">
+            <summary>
+            Gets or sets the Calendar's first day of the week. By default, the first day of the week will be based on the current culture.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.Calendar.IsMultiSelection">
+            <summary>
+            Specifies the option to enable the multiple dates selection of the calendar.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.Calendar.KeyConfigs">
+            <summary>
+            Customizes the key actions in Calendar.
+            For example, when using German keyboard, the key actions can be customized using these shortcuts.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.Calendar.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.Calendar.Max">
+            <summary>
+            Gets or sets the maximum date that can be selected in the Calendar.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.Calendar.Min">
+            <summary>
+            Gets or sets the minimum date that can be selected in the Calendar.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.Calendar.ServerTimezoneOffset">
+            <summary>
+            By default, the date value will be processed based on system time zone.
+            If you want to process the initial date value using server time zone
+            then specify the time zone value to `serverTimezoneOffset` property.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.Calendar.ShowTodayButton">
+            <summary>
+            Specifies whether the today button is to be displayed or not.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.Calendar.Start">
+            <summary>
+            Specifies the initial view of the Calendar when it is opened.
+            With the help of this property, initial view can be changed to year or decade view.
+            </summary>
+            <value>
+            The default value is CalendarView.Month
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.Calendar.Value">
+            <summary>
+            Gets or sets the selected date of the Calendar.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.Calendar.Values">
+            <summary>
+            Gets or sets multiple selected dates of the calendar.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.Calendar.WeekNumber">
+            <summary>
+            Determines whether the week number of the year is to be displayed in the calendar or not.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.Calendar.WeekRule">
+            <summary>
+            Specifies the rule for defining the first week of the year.
+            </summary>
+            <value>
+            The default value is WeekRule.FirstDay
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.Calendar.Change">
+            <summary>
+            Triggers when the Calendar value is changed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.Calendar.Created">
+            <summary>
+            Triggers when Calendar is created.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.Calendar.Destroyed">
+            <summary>
+            Triggers when Calendar is destroyed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.Calendar.Navigated">
+            <summary>
+            Triggers when the Calendar is navigated to another level or within the same level of view.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.Calendar.RenderDayCell">
+            <summary>
+            Triggers when each day cell of the Calendar is rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="T:Syncfusion.EJ2.Calendars.CalendarBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.CalendarBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.CalendarBuilder.CalendarMode(Syncfusion.EJ2.Calendars.CalendarType)">
+            <summary>
+            Gets or sets the Calendar's Type like gregorian or islamic.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.CalendarBuilder.CssClass(System.String)">
+            <summary>
+            Specifies the root CSS class of the Calendar that allows to
+            customize the appearance by overriding the styles.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.CalendarBuilder.DayHeaderFormat(Syncfusion.EJ2.Calendars.DayHeaderFormats)">
+            <summary>
+            Specifies the format of the day that to be displayed in header. By default, the format is ‘short’.
+            Possible formats are:
+             `Short` - Sets the short format of day name (like Su ) in day header.
+             `Narrow` - Sets the single character of day name (like S ) in day header.
+             `Abbreviated` - Sets the min format of day name (like Sun ) in day header.
+             `Wide` - Sets the long format of day name (like Sunday ) in day header.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.CalendarBuilder.Depth(Syncfusion.EJ2.Calendars.CalendarView)">
+            <summary>
+            Sets the maximum level of view such as month, year, and decade in the Calendar.
+            Depth view should be smaller than the start view to restrict its view navigation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.CalendarBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads. If enabled, following list of states will be persisted.
+            1. value
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.CalendarBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.CalendarBuilder.Enabled(System.Boolean)">
+            <summary>
+            Specifies the component to be disabled or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.CalendarBuilder.FirstDayOfWeek(System.Int32)">
+            <summary>
+            Gets or sets the Calendar's first day of the week. By default, the first day of the week will be based on the current culture.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.CalendarBuilder.IsMultiSelection(System.Boolean)">
+            <summary>
+            Specifies the option to enable the multiple dates selection of the calendar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.CalendarBuilder.KeyConfigs(System.Object)">
+            <summary>
+            Customizes the key actions in Calendar.
+            For example, when using German keyboard, the key actions can be customized using these shortcuts.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.CalendarBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.CalendarBuilder.Max(System.Object)">
+            <summary>
+            Gets or sets the maximum date that can be selected in the Calendar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.CalendarBuilder.Min(System.Object)">
+            <summary>
+            Gets or sets the minimum date that can be selected in the Calendar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.CalendarBuilder.ServerTimezoneOffset(System.Double)">
+            <summary>
+            By default, the date value will be processed based on system time zone.
+            If you want to process the initial date value using server time zone
+            then specify the time zone value to `serverTimezoneOffset` property.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.CalendarBuilder.ShowTodayButton(System.Boolean)">
+            <summary>
+            Specifies whether the today button is to be displayed or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.CalendarBuilder.Start(Syncfusion.EJ2.Calendars.CalendarView)">
+            <summary>
+            Specifies the initial view of the Calendar when it is opened.
+            With the help of this property, initial view can be changed to year or decade view.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.CalendarBuilder.Value(System.Object)">
+            <summary>
+            Gets or sets the selected date of the Calendar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.CalendarBuilder.Values(System.Object)">
+            <summary>
+            Gets or sets multiple selected dates of the calendar.
+            {% codeBlock src='calendar/values/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.CalendarBuilder.WeekNumber(System.Boolean)">
+            <summary>
+            Determines whether the week number of the year is to be displayed in the calendar or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.CalendarBuilder.WeekRule(Syncfusion.EJ2.Calendars.WeekRule)">
+            <summary>
+            Specifies the rule for defining the first week of the year.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.CalendarBuilder.Change(System.String)">
+            <summary>
+            Triggers when the Calendar value is changed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.CalendarBuilder.Created(System.String)">
+            <summary>
+            Triggers when Calendar is created.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.CalendarBuilder.Destroyed(System.String)">
+            <summary>
+            Triggers when Calendar is destroyed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.CalendarBuilder.Navigated(System.String)">
+            <summary>
+            Triggers when the Calendar is navigated to another level or within the same level of view.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.CalendarBuilder.RenderDayCell(System.String)">
+            <summary>
+            Triggers when each day cell of the Calendar is rendered.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Calendars.CalendarView">
+            <summary>
+            Specifies the view of the calendar.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Calendars.WeekRule">
+            <summary>
+            Specifies the rule for defining the first week of the year.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.AllowEdit">
+            <summary>
+            > Support for `allowEdit` has been provided from
+            [`v16.2.46`](https://ej2.syncfusion.com/angular/documentation/release-notes/16.2.46/#datepicker).
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.CalendarMode">
+            <summary>
+            Gets or sets the Calendar's Type like gregorian or islamic.
+            </summary>
+            <value>
+            The default value is CalendarType.Gregorian
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.CssClass">
+            <summary>
+            Specifies the root CSS class of the DatePicker that allows to
+            customize the appearance by overriding the styles.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.DayHeaderFormat">
+            <summary>
+            Specifies the format of the day that to be displayed in header. By default, the format is ‘short’.
+            Possible formats are:
+             `Short` - Sets the short format of day name (like Su ) in day header.
+             `Narrow` - Sets the single character of day name (like S ) in day header.
+             `Abbreviated` - Sets the min format of day name (like Sun ) in day header.
+             `Wide` - Sets the long format of day name (like Sunday ) in day header.
+            </summary>
+            <value>
+            The default value is DayHeaderFormats.Short
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.Depth">
+            <summary>
+            Sets the maximum level of view such as month, year, and decade in the Calendar.
+            Depth view should be smaller than the start view to restrict its view navigation.
+            </summary>
+            <value>
+            The default value is CalendarView.Month
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.EnableMask">
+            <summary>
+            Specifies whether it is a masked datepicker or not.
+            By default the datepicker component render without masked input.
+            If you need masked datepicker input then specify it as true.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads. If enabled, following list of states will be persisted.
+            1. value
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.Enabled">
+            <summary>
+            Specifies the component to be disabled or not.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.FirstDayOfWeek">
+            <summary>
+            Gets or sets the Calendar's first day of the week. By default, the first day of the week will be based on the current culture.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.FloatLabelType">
+            <summary>
+            Specifies the placeholder text to be floated.
+            Possible values are:
+            Never: The label will never float in the input when the placeholder is available.
+            Always: The floating label will always float above the input.
+            Auto: The floating label will float above the input after focusing or entering a value in the input.
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.Inputs.FloatLabelType.Never
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.Format">
+            <summary>
+            Specifies the format of the value that to be displayed in component. By default, the format is based on the culture. You can set
+            the format to "format:'dd/MM/yyyy hh:mm'" or "format:{skeleton:'medium'}" either in string or object.
+            > To know more about the date format standards, refer to the Internationalization Date Format
+            [`Internationalization`](https://ej2.syncfusion.com/aspnetmvc/documentation/common/internationalization/#custom-formats) section.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.FullScreenMode">
+            <summary>
+            Specifies the component popup display full screen in mobile devices.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.HtmlAttributes">
+            <summary>
+            You can add the additional html attributes such as disabled, value etc., to the element.
+            If you configured both property and equivalent html attribute then the component considers the property value.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.InputFormats">
+            <summary>
+            Specifies an array of acceptable date input formats for parsing user input.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.KeyConfigs">
+            <summary>
+            Customizes the key actions in DatePicker.
+            For example, when using German keyboard, the key actions can be customized using these shortcuts.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.MaskPlaceholder">
+            <summary>
+            Specifies the mask placeholder to be displayed on masked datepicker.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.Max">
+            <summary>
+            Gets or sets the maximum date that can be selected in the Calendar.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.Min">
+            <summary>
+            Gets or sets the minimum date that can be selected in the Calendar.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.OpenOnFocus">
+            <summary>
+            By default, the popup opens while clicking on the datepicker icon.
+            If you want to open the popup while focusing the date input then specify its value as true.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.Placeholder">
+            <summary>
+            Specifies the placeholder text that displayed in textbox.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.Readonly">
+            <summary>
+            Specifies the component in readonly state. When the Component is readonly it does not allow user input.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.ServerTimezoneOffset">
+            <summary>
+            By default, the date value will be processed based on system time zone.
+            If you want to process the initial date value using server time zone
+            then specify the time zone value to `serverTimezoneOffset` property.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.ShowClearButton">
+            <summary>
+            Specifies whether to show or hide the clear icon in textbox.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.ShowTodayButton">
+            <summary>
+            Specifies whether the today button is to be displayed or not.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.Start">
+            <summary>
+            Specifies the initial view of the Calendar when it is opened.
+            With the help of this property, initial view can be changed to year or decade view.
+            </summary>
+            <value>
+            The default value is CalendarView.Month
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.StrictMode">
+            <summary>
+            Specifies the component to act as strict. So that, it allows to enter only a valid date  value within a specified range or else it
+            will resets to previous value. By default, strictMode is in false.
+            it allows invalid or out-of-range date value with highlighted error class.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.Value">
+            <summary>
+            Gets or sets the selected date of the Calendar.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.WeekNumber">
+            <summary>
+            Determines whether the week number of the year is to be displayed in the calendar or not.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.WeekRule">
+            <summary>
+            Specifies the rule for defining the first week of the year.
+            </summary>
+            <value>
+            The default value is WeekRule.FirstDay
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.Width">
+            <summary>
+            Specifies the width of the DatePicker component.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.ZIndex">
+            <summary>
+            specifies the z-index value of the datePicker popup element.
+            </summary>
+            <value>
+            The default value is 1000
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.Blur">
+            <summary>
+            Triggers when the input loses the focus.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.Change">
+            <summary>
+            Triggers when the Calendar value is changed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.Cleared">
+            <summary>
+            Triggers when datepicker value is cleared using clear button.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.Close">
+            <summary>
+            Triggers when the popup is closed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.Created">
+            <summary>
+            Triggers when the component is created.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.Destroyed">
+            <summary>
+            Triggers when the component is destroyed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.Focus">
+            <summary>
+             Triggers when the input gets focus.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.Navigated">
+            <summary>
+            Triggers when the Calendar is navigated to another level or within the same level of view.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.Open">
+            <summary>
+            Triggers when the popup is opened.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePicker.RenderDayCell">
+            <summary>
+            Triggers when each day cell of the Calendar is rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="T:Syncfusion.EJ2.Calendars.DatePickerBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.AllowEdit(System.Boolean)">
+            <summary>
+            > Support for `allowEdit` has been provided from
+            [`v16.2.46`](https://ej2.syncfusion.com/angular/documentation/release-notes/16.2.46/#datepicker).
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.CalendarMode(Syncfusion.EJ2.Calendars.CalendarType)">
+            <summary>
+            Gets or sets the Calendar's Type like gregorian or islamic.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.CssClass(System.String)">
+            <summary>
+            Specifies the root CSS class of the DatePicker that allows to
+            customize the appearance by overriding the styles.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.DayHeaderFormat(Syncfusion.EJ2.Calendars.DayHeaderFormats)">
+            <summary>
+            Specifies the format of the day that to be displayed in header. By default, the format is ‘short’.
+            Possible formats are:
+             `Short` - Sets the short format of day name (like Su ) in day header.
+             `Narrow` - Sets the single character of day name (like S ) in day header.
+             `Abbreviated` - Sets the min format of day name (like Sun ) in day header.
+             `Wide` - Sets the long format of day name (like Sunday ) in day header.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.Depth(Syncfusion.EJ2.Calendars.CalendarView)">
+            <summary>
+            Sets the maximum level of view such as month, year, and decade in the Calendar.
+            Depth view should be smaller than the start view to restrict its view navigation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.EnableMask(System.Boolean)">
+            <summary>
+            Specifies whether it is a masked datepicker or not.
+            By default the datepicker component render without masked input.
+            If you need masked datepicker input then specify it as true.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads. If enabled, following list of states will be persisted.
+            1. value
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.Enabled(System.Boolean)">
+            <summary>
+            Specifies the component to be disabled or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.FirstDayOfWeek(System.Int32)">
+            <summary>
+            Gets or sets the Calendar's first day of the week. By default, the first day of the week will be based on the current culture.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.FloatLabelType(Syncfusion.EJ2.Inputs.FloatLabelType)">
+            <summary>
+            Specifies the placeholder text to be floated.
+            Possible values are:
+            Never: The label will never float in the input when the placeholder is available.
+            Always: The floating label will always float above the input.
+            Auto: The floating label will float above the input after focusing or entering a value in the input.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.Format(System.String)">
+            <summary>
+            Specifies the format of the value that to be displayed in component. By default, the format is based on the culture. You can set
+            the format to "format:'dd/MM/yyyy hh:mm'" or "format:{skeleton:'medium'}" either in string or object.
+            > To know more about the date format standards, refer to the Internationalization Date Format
+            [`Internationalization`](../../common/internationalization/#custom-formats) section.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.FullScreenMode(System.Boolean)">
+            <summary>
+            Specifies the component popup display full screen in mobile devices.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            You can add the additional html attributes such as disabled, value etc., to the element.
+            If you configured both property and equivalent html attribute then the component considers the property value.
+            {% codeBlock src='datepicker/htmlAttributes/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.InputFormats(System.String[])">
+            <summary>
+            Specifies an array of acceptable date input formats for parsing user input.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.KeyConfigs(System.Object)">
+            <summary>
+            Customizes the key actions in DatePicker.
+            For example, when using German keyboard, the key actions can be customized using these shortcuts.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.MaskPlaceholder(Syncfusion.EJ2.Calendars.DatePickerMaskPlaceholder)">
+            <summary>
+            Specifies the mask placeholder to be displayed on masked datepicker.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.Max(System.Object)">
+            <summary>
+            Gets or sets the maximum date that can be selected in the Calendar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.Min(System.Object)">
+            <summary>
+            Gets or sets the minimum date that can be selected in the Calendar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.OpenOnFocus(System.Boolean)">
+            <summary>
+            By default, the popup opens while clicking on the datepicker icon.
+            If you want to open the popup while focusing the date input then specify its value as true.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.Placeholder(System.String)">
+            <summary>
+            Specifies the placeholder text that displayed in textbox.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.ServerTimezoneOffset(System.Double)">
+            <summary>
+            By default, the date value will be processed based on system time zone.
+            If you want to process the initial date value using server time zone
+            then specify the time zone value to `serverTimezoneOffset` property.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.ShowClearButton(System.Boolean)">
+            <summary>
+            Specifies whether to show or hide the clear icon in textbox.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.ShowTodayButton(System.Boolean)">
+            <summary>
+            Specifies whether the today button is to be displayed or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.Start(Syncfusion.EJ2.Calendars.CalendarView)">
+            <summary>
+            Specifies the initial view of the Calendar when it is opened.
+            With the help of this property, initial view can be changed to year or decade view.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.StrictMode(System.Boolean)">
+            <summary>
+            Specifies the component to act as strict. So that, it allows to enter only a valid date  value within a specified range or else it
+            will resets to previous value. By default, strictMode is in false.
+            it allows invalid or out-of-range date value with highlighted error class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.Value(System.Object)">
+            <summary>
+            Gets or sets the selected date of the Calendar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.WeekNumber(System.Boolean)">
+            <summary>
+            Determines whether the week number of the year is to be displayed in the calendar or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.WeekRule(Syncfusion.EJ2.Calendars.WeekRule)">
+            <summary>
+            Specifies the rule for defining the first week of the year.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.Width(System.String)">
+            <summary>
+            Specifies the width of the DatePicker component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.Width(System.Double)">
+            <summary>
+            Specifies the width of the DatePicker component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.ZIndex(System.Int32)">
+            <summary>
+            specifies the z-index value of the datePicker popup element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.Blur(System.String)">
+            <summary>
+            Triggers when the input loses the focus.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.Change(System.String)">
+            <summary>
+            Triggers when the Calendar value is changed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.Cleared(System.String)">
+            <summary>
+            Triggers when datepicker value is cleared using clear button.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.Close(System.String)">
+            <summary>
+            Triggers when the popup is closed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.Created(System.String)">
+            <summary>
+            Triggers when the component is created.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.Destroyed(System.String)">
+            <summary>
+            Triggers when the component is destroyed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.Focus(System.String)">
+            <summary>
+             Triggers when the input gets focus.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.Navigated(System.String)">
+            <summary>
+            Triggers when the Calendar is navigated to another level or within the same level of view.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.Open(System.String)">
+            <summary>
+            Triggers when the popup is opened.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerBuilder.RenderDayCell(System.String)">
+            <summary>
+            Triggers when each day cell of the Calendar is rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerMaskPlaceholderBuilder.Day(System.String)">
+            <summary>
+            Specifies the mask placeholder value for day section.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerMaskPlaceholderBuilder.DayOfTheWeek(System.String)">
+            <summary>
+            Specifies the mask placeholder value for day of the week section.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerMaskPlaceholderBuilder.Hour(System.String)">
+            <summary>
+            Specifies the mask placeholder value for hour section.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerMaskPlaceholderBuilder.Minute(System.String)">
+            <summary>
+            Specifies the mask placeholder value for minute section.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerMaskPlaceholderBuilder.Month(System.String)">
+            <summary>
+            Specifies the mask placeholder value for month section.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerMaskPlaceholderBuilder.Second(System.String)">
+            <summary>
+            Specifies the mask placeholder value for second section.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DatePickerMaskPlaceholderBuilder.Year(System.String)">
+            <summary>
+            Specifies the mask placeholder value for year section.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePickerMaskPlaceholder.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePickerMaskPlaceholder.Day">
+            <summary>
+            Specifies the mask placeholder value for day section.
+            </summary>
+            <value>
+            The default value is "day"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePickerMaskPlaceholder.DayOfTheWeek">
+            <summary>
+            Specifies the mask placeholder value for day of the week section.
+            </summary>
+            <value>
+            The default value is "day of the week"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePickerMaskPlaceholder.Hour">
+            <summary>
+            Specifies the mask placeholder value for hour section.
+            </summary>
+            <value>
+            The default value is "hour"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePickerMaskPlaceholder.Minute">
+            <summary>
+            Specifies the mask placeholder value for minute section.
+            </summary>
+            <value>
+            The default value is "minute"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePickerMaskPlaceholder.Month">
+            <summary>
+            Specifies the mask placeholder value for month section.
+            </summary>
+            <value>
+            The default value is "month"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePickerMaskPlaceholder.Second">
+            <summary>
+            Specifies the mask placeholder value for second section.
+            </summary>
+            <value>
+            The default value is "second"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePickerMaskPlaceholder.Year">
+            <summary>
+            Specifies the mask placeholder value for year section.
+            </summary>
+            <value>
+            The default value is "year"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePickerMaskPlaceholder.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DatePickerMaskPlaceholder.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePickerDateRange.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePickerDateRange.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePickerDateRange.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.AllowEdit">
+            <summary>
+            > Support for `allowEdit` has been provided from
+            [`v16.2.46`](https://ej2.syncfusion.com/angular/documentation/release-notes/16.2.46/#daterangepicker).
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.CssClass">
+            <summary>
+             Sets the root CSS class to the DateRangePicker which allows you to customize the appearance.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.DayHeaderFormat">
+            <summary>
+            Specifies the format of the day that to be displayed in header. By default, the format is ‘short’.
+            Possible formats are:
+             `Short` - Sets the short format of day name (like Su ) in day header.
+             `Narrow` - Sets the single character of day name (like S ) in day header.
+             `Abbreviated` - Sets the min format of day name (like Sun ) in day header.
+             `Wide` - Sets the long format of day name (like Sunday ) in day header.
+            </summary>
+            <value>
+            The default value is DayHeaderFormats.Short
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.Depth">
+            <summary>
+            Sets the maximum level of view (month, year, decade) in the Calendar.
+            Depth view should be smaller than the start view to restrict its view navigation.
+            </summary>
+            <value>
+            The default value is CalendarView.Month
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.EnablePersistence">
+            <summary>
+            Enable or disable the persisting component's state between the page reloads. If enabled, following list of states will be persisted.
+            1. startDate
+            2. endDate
+            3. value
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.Enabled">
+            <summary>
+            Specifies the component to be disabled which prevents the DateRangePicker from user interactions.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.EndDate">
+            <summary>
+            Gets or sets the end date of the date range selection.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.FirstDayOfWeek">
+            <summary>
+            Gets or sets the Calendar's first day of the week. By default, the first day of the week will be based on the current culture.
+            > For more details about firstDayOfWeek refer to
+            [`First day of week`](https://ej2.syncfusion.com/aspnetmvc/documentation/daterangepicker/customization#first-day-of-week) documentation.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.FloatLabelType">
+            <summary>
+            Specifies the placeholder text to be floated.
+            Possible values are:
+            Never: The label will never float in the input when the placeholder is available.
+            Always: The floating label will always float above the input.
+            Auto: The floating label will float above the input after focusing or entering a value in the input.
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.Inputs.FloatLabelType.Never
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.Format">
+            <summary>
+            Sets or gets the required date format to the start and end date string.
+            > For more details refer to
+            [`Format`](https://ej2.syncfusion.com/demos/#/material/daterangepicker/format.html)sample.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.FullScreenMode">
+            <summary>
+            Specifies the component popup display full screen in mobile devices.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.HtmlAttributes">
+            <summary>
+            You can add the additional html attributes such as disabled, value etc., to the element.
+            If you configured both property and equivalent html attribute then the component considers the property value.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.InputFormats">
+            <summary>
+            Specifies an array of acceptable date input formats for parsing user input.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.KeyConfigs">
+            <summary>
+            Customizes the key actions in DateRangePicker.
+            For example, when using German keyboard, the key actions can be customized using these shortcuts.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is "en-US"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.Max">
+            <summary>
+            Gets or sets the maximum date that can be selected in the calendar-popup.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.MaxDays">
+            <summary>
+             Specifies the maximum span of days that can be allowed in a date range selection.
+            > For more details refer to
+            [`Range Span`](https://ej2.syncfusion.com/aspnetmvc/documentation/daterangepicker/range-restriction/#range-span) documentation.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.Min">
+            <summary>
+            Gets or sets the minimum date that can be selected in the calendar-popup.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.MinDays">
+            <summary>
+             Specifies the minimum span of days that can be allowed in date range selection.
+            > For more details refer to
+            [`Range Span`](https://ej2.syncfusion.com/aspnetmvc/documentation/daterangepicker/range-restriction/#range-span) documentation.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.OpenOnFocus">
+            <summary>
+            By default, the popup opens while clicking on the daterangepicker icon.
+            If you want to open the popup while focusing the daterange input then specify its value as true.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.Placeholder">
+            <summary>
+            Specifies the placeholder text that need to be displayed in the DateRangePicker component.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.Presets">
+            <summary>
+            Set the predefined ranges which let the user pick required range easily in a component.
+            > For more details refer to
+            [`Preset Ranges`](https://ej2.syncfusion.com/aspnetmvc/documentation/daterangepicker/customization#preset-ranges) documentation.
+            {% codeBlock src='daterangepicker/presets/index.md' %}{% endcodeBlock %}
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.Readonly">
+            <summary>
+            Denies the editing the ranges in the DateRangePicker component.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.Separator">
+            <summary>
+            Sets or gets the string that used between the start and end date string.
+            </summary>
+            <value>
+            The default value is "-"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.ServerTimezoneOffset">
+            <summary>
+            By default, the date value will be processed based on system time zone.
+            If you want to process the initial date value using server time zone
+            then specify the time zone value to `serverTimezoneOffset` property.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.ShowClearButton">
+            <summary>
+            Specifies whether to show or hide the clear icon
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.Start">
+            <summary>
+            Specifies the initial view of the Calendar when it is opened.
+            With the help of this property, initial view can be changed to year or decade view.
+            </summary>
+            <value>
+            The default value is CalendarView.Month
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.StartDate">
+            <summary>
+            Gets or sets the start date of the date range selection.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.StrictMode">
+            <summary>
+            Specifies the component to act as strict which allows entering only a valid date range in a DateRangePicker.
+            > For more details refer to
+            [`Strict Mode`](https://ej2.syncfusion.com/aspnetmvc/documentation/daterangepicker/range-restriction#strict-mode)documentation.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.Value">
+            <summary>
+            Gets or sets the start and end date of the Calendar.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.WeekNumber">
+            <summary>
+            Determines whether the week number of the Calendar is to be displayed or not.
+            The week number is displayed in every week row.
+            > For more details about weekNumber refer to
+            [`Calendar with week number`](https://ej2.syncfusion.com/aspnetmvc/documentation/calendar/how-to/render-the-calendar-with-week-numbers)documentation.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.WeekRule">
+            <summary>
+            Specifies the rule for defining the first week of the year.
+            </summary>
+            <value>
+            The default value is WeekRule.FirstDay
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.Width">
+            <summary>
+            Specifies the width of the DateRangePicker component.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.ZIndex">
+            <summary>
+            specifies the z-index value of the dateRangePicker popup element.
+            </summary>
+            <value>
+            The default value is 1000
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.Blur">
+            <summary>
+            Triggers when the control loses the focus.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.Change">
+            <summary>
+            Triggers when the Calendar value is changed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.Cleared">
+            <summary>
+            Triggers when daterangepicker value is cleared using clear button.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.Close">
+            <summary>
+            Triggers when the DateRangePicker is closed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.Created">
+            <summary>
+            Triggers when Calendar is created.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.Destroyed">
+            <summary>
+            Triggers when Calendar is destroyed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.Focus">
+            <summary>
+             Triggers when the control gets focus.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.Navigated">
+            <summary>
+            Triggers when the Calendar is navigated to another view or within the same level of view.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.Open">
+            <summary>
+            Triggers when the DateRangePicker is opened.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.RenderDayCell">
+            <summary>
+            Triggers when each day cell of the Calendar is rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePicker.Select">
+            <summary>
+            Triggers on selecting the start and end date.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="T:Syncfusion.EJ2.Calendars.DateRangePickerBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.AllowEdit(System.Boolean)">
+            <summary>
+            > Support for `allowEdit` has been provided from
+            [`v16.2.46`](https://ej2.syncfusion.com/angular/documentation/release-notes/16.2.46/#daterangepicker).
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.CssClass(System.String)">
+            <summary>
+             Sets the root CSS class to the DateRangePicker which allows you to customize the appearance.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.DayHeaderFormat(Syncfusion.EJ2.Calendars.DayHeaderFormats)">
+            <summary>
+            Specifies the format of the day that to be displayed in header. By default, the format is ‘short’.
+            Possible formats are:
+             `Short` - Sets the short format of day name (like Su ) in day header.
+             `Narrow` - Sets the single character of day name (like S ) in day header.
+             `Abbreviated` - Sets the min format of day name (like Sun ) in day header.
+             `Wide` - Sets the long format of day name (like Sunday ) in day header.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.Depth(Syncfusion.EJ2.Calendars.CalendarView)">
+            <summary>
+            Sets the maximum level of view (month, year, decade) in the Calendar.
+            Depth view should be smaller than the start view to restrict its view navigation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable the persisting component's state between the page reloads. If enabled, following list of states will be persisted.
+            1. startDate
+            2. endDate
+            3. value
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.Enabled(System.Boolean)">
+            <summary>
+            Specifies the component to be disabled which prevents the DateRangePicker from user interactions.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.EndDate(System.Object)">
+            <summary>
+            Gets or sets the end date of the date range selection.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.FirstDayOfWeek(System.Double)">
+            <summary>
+            Gets or sets the Calendar's first day of the week. By default, the first day of the week will be based on the current culture.
+            > For more details about firstDayOfWeek refer to
+            [`First day of week`](../../daterangepicker/customization#first-day-of-week) documentation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.FloatLabelType(Syncfusion.EJ2.Inputs.FloatLabelType)">
+            <summary>
+            Specifies the placeholder text to be floated.
+            Possible values are:
+            Never: The label will never float in the input when the placeholder is available.
+            Always: The floating label will always float above the input.
+            Auto: The floating label will float above the input after focusing or entering a value in the input.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.Format(System.String)">
+            <summary>
+            Sets or gets the required date format to the start and end date string.
+            > For more details refer to
+            [`Format`](https://ej2.syncfusion.com/demos/#/material/daterangepicker/format.html)sample.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.FullScreenMode(System.Boolean)">
+            <summary>
+            Specifies the component popup display full screen in mobile devices.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            You can add the additional html attributes such as disabled, value etc., to the element.
+            If you configured both property and equivalent html attribute then the component considers the property value.
+            {% codeBlock src='daterangepicker/htmlAttributes/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.InputFormats(System.String[])">
+            <summary>
+            Specifies an array of acceptable date input formats for parsing user input.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.KeyConfigs(System.Object)">
+            <summary>
+            Customizes the key actions in DateRangePicker.
+            For example, when using German keyboard, the key actions can be customized using these shortcuts.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.Max(System.Object)">
+            <summary>
+            Gets or sets the maximum date that can be selected in the calendar-popup.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.MaxDays(System.Int32)">
+            <summary>
+             Specifies the maximum span of days that can be allowed in a date range selection.
+            > For more details refer to
+            [`Range Span`](../../daterangepicker/range-restriction/#range-span) documentation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.Min(System.Object)">
+            <summary>
+            Gets or sets the minimum date that can be selected in the calendar-popup.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.MinDays(System.Int32)">
+            <summary>
+             Specifies the minimum span of days that can be allowed in date range selection.
+            > For more details refer to
+            [`Range Span`](../../daterangepicker/range-restriction/#range-span) documentation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.OpenOnFocus(System.Boolean)">
+            <summary>
+            By default, the popup opens while clicking on the daterangepicker icon.
+            If you want to open the popup while focusing the daterange input then specify its value as true.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.Placeholder(System.String)">
+            <summary>
+            Specifies the placeholder text that need to be displayed in the DateRangePicker component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.Presets(System.Collections.Generic.List{Syncfusion.EJ2.Calendars.DateRangePickerPreset})">
+            <summary>
+            Set the predefined ranges which let the user pick required range easily in a component.
+            > For more details refer to
+            [`Preset Ranges`](../../daterangepicker/customization#preset-ranges) documentation.
+            {% codeBlock src='daterangepicker/presets/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.Separator(System.String)">
+            <summary>
+            Sets or gets the string that used between the start and end date string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.ServerTimezoneOffset(System.Double)">
+            <summary>
+            By default, the date value will be processed based on system time zone.
+            If you want to process the initial date value using server time zone
+            then specify the time zone value to `serverTimezoneOffset` property.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.ShowClearButton(System.Boolean)">
+            <summary>
+            Specifies whether to show or hide the clear icon
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.Start(Syncfusion.EJ2.Calendars.CalendarView)">
+            <summary>
+            Specifies the initial view of the Calendar when it is opened.
+            With the help of this property, initial view can be changed to year or decade view.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.StartDate(System.Object)">
+            <summary>
+            Gets or sets the start date of the date range selection.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.StrictMode(System.Boolean)">
+            <summary>
+            Specifies the component to act as strict which allows entering only a valid date range in a DateRangePicker.
+            > For more details refer to
+            [`Strict Mode`](../../daterangepicker/range-restriction#strict-mode)documentation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.Value(System.Object)">
+            <summary>
+            Gets or sets the start and end date of the Calendar.
+            {% codeBlock src='daterangepicker/value/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.Value(Syncfusion.EJ2.Calendars.DateRangePickerDateRange)">
+            <summary>
+            Gets or sets the start and end date of the Calendar.
+            {% codeBlock src='daterangepicker/value/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.WeekNumber(System.Boolean)">
+            <summary>
+            Determines whether the week number of the Calendar is to be displayed or not.
+            The week number is displayed in every week row.
+            > For more details about weekNumber refer to
+            [`Calendar with week number`](../../calendar/how-to/render-the-calendar-with-week-numbers)documentation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.WeekRule(Syncfusion.EJ2.Calendars.WeekRule)">
+            <summary>
+            Specifies the rule for defining the first week of the year.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.Width(System.String)">
+            <summary>
+            Specifies the width of the DateRangePicker component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.Width(System.Double)">
+            <summary>
+            Specifies the width of the DateRangePicker component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.ZIndex(System.Int32)">
+            <summary>
+            specifies the z-index value of the dateRangePicker popup element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.Blur(System.String)">
+            <summary>
+            Triggers when the control loses the focus.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.Change(System.String)">
+            <summary>
+            Triggers when the Calendar value is changed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.Cleared(System.String)">
+            <summary>
+            Triggers when daterangepicker value is cleared using clear button.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.Close(System.String)">
+            <summary>
+            Triggers when the DateRangePicker is closed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.Created(System.String)">
+            <summary>
+            Triggers when Calendar is created.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.Destroyed(System.String)">
+            <summary>
+            Triggers when Calendar is destroyed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.Focus(System.String)">
+            <summary>
+             Triggers when the control gets focus.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.Navigated(System.String)">
+            <summary>
+            Triggers when the Calendar is navigated to another view or within the same level of view.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.Open(System.String)">
+            <summary>
+            Triggers when the DateRangePicker is opened.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.RenderDayCell(System.String)">
+            <summary>
+            Triggers when each day cell of the Calendar is rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerBuilder.Select(System.String)">
+            <summary>
+            Triggers on selecting the start and end date.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerPresetBuilder.End(System.Object)">
+            <summary>
+            Defines the end date of the preset range
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerPresetBuilder.Label(System.String)">
+            <summary>
+            Defines the label string of the preset range.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerPresetBuilder.Start(System.Object)">
+            <summary>
+            Defines the start date of the preset range.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePickerPreset.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePickerPreset.End">
+            <summary>
+            Defines the end date of the preset range
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePickerPreset.Label">
+            <summary>
+            Defines the label string of the preset range.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePickerPreset.Start">
+            <summary>
+            Defines the start date of the preset range.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePickerPresets.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateRangePickerPresets.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateRangePickerPresets.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.AllowEdit">
+            <summary>
+            > Support for `allowEdit` has been provided from
+            [`v16.2.46`](https://ej2.syncfusion.com/angular/documentation/release-notes/16.2.46/#datetimepicker).
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.CalendarMode">
+            <summary>
+            Gets or sets the Calendar's Type like gregorian or islamic.
+            </summary>
+            <value>
+            The default value is CalendarType.Gregorian
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.CssClass">
+            <summary>
+            Specifies the root CSS class of the DatePicker that allows to
+            customize the appearance by overriding the styles.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.DayHeaderFormat">
+            <summary>
+            Specifies the format of the day that to be displayed in header. By default, the format is ‘short’.
+            Possible formats are:
+             `Short` - Sets the short format of day name (like Su ) in day header.
+             `Narrow` - Sets the single character of day name (like S ) in day header.
+             `Abbreviated` - Sets the min format of day name (like Sun ) in day header.
+             `Wide` - Sets the long format of day name (like Sunday ) in day header.
+            </summary>
+            <value>
+            The default value is DayHeaderFormats.Short
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.Depth">
+            <summary>
+            Sets the maximum level of view such as month, year, and decade in the Calendar.
+            Depth view should be smaller than the start view to restrict its view navigation.
+            </summary>
+            <value>
+            The default value is CalendarView.Month
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.EnableMask">
+            <summary>
+            Specifies whether it is a masked datetimepicker or not.
+            By default the datetimepicker component render without masked input.
+            If you need masked datetimepicker input then specify it as true.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads. If enabled, following list of states will be persisted.
+            1. value
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.Enabled">
+            <summary>
+            Specifies the component to be disabled or not.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.FirstDayOfWeek">
+            <summary>
+            Gets or sets the Calendar's first day of the week. By default, the first day of the week will be based on the current culture.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.FloatLabelType">
+            <summary>
+            Specifies the placeholder text to be floated.
+            Possible values are:
+            Never: The label will never float in the input when the placeholder is available.
+            Always: The floating label will always float above the input.
+            Auto: The floating label will float above the input after focusing or entering a value in the input.
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.Inputs.FloatLabelType.Never
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.Format">
+            <summary>
+            Specifies the format of the value that to be displayed in component. By default, the format is based on the culture. You can set
+            the format to "format:'dd/MM/yyyy hh:mm'" or "format:{skeleton:'medium'}" either in string or object.
+            > To know more about the date format standards, refer to the Internationalization Date Format
+            [`Internationalization`](https://ej2.syncfusion.com/aspnetmvc/documentation/common/internationalization/#custom-formats) section.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.FullScreenMode">
+            <summary>
+            Specifies the component popup display full screen in mobile devices.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.HtmlAttributes">
+            <summary>
+            You can add the additional html attributes such as disabled, value etc., to the element.
+            If you configured both property and equivalent html attribute then the component considers the property value.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.InputFormats">
+            <summary>
+            Specifies an array of acceptable date input formats for parsing user input.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.KeyConfigs">
+            <summary>
+            Customizes the key actions in DateTimePicker.
+            For example, when using German keyboard, the key actions can be customized using these shortcuts.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.MaskPlaceholder">
+            <summary>
+            Specifies the mask placeholder to be displayed on masked datetimepicker.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.Max">
+            <summary>
+            Gets or sets the maximum date that can be selected in the DateTimePicker.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.MaxTime">
+            <summary>
+            Gets or sets the maximum time that can be selected in the time popup of the DateTimePicker.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.Min">
+            <summary>
+            Gets or sets the minimum date that can be selected in the DateTimePicker.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.MinTime">
+            <summary>
+            Gets or sets the minimum time that can be selected in the time popup of the DateTimePicker.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.OpenOnFocus">
+            <summary>
+            By default, the popup opens while clicking on the datetimepicker icon.
+            If you want to open the popup while focusing the datetime input then specify its value as true.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.Placeholder">
+            <summary>
+            Specifies the placeholder text that to be is displayed in textbox.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.Readonly">
+            <summary>
+            Specifies the component in readonly state. When the Component is readonly it does not allow user input.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.ScrollTo">
+            <summary>
+            Specifies the scroll bar position if there is no value is selected in the timepicker popup list or
+            the given value is not present in the timepicker popup list.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.ServerTimezoneOffset">
+            <summary>
+            By default, the date value will be processed based on system time zone.
+            If you want to process the initial date value using server time zone
+            then specify the time zone value to `serverTimezoneOffset` property.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.ShowClearButton">
+            <summary>
+            Specifies whether to show or hide the clear icon in textbox.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.ShowTodayButton">
+            <summary>
+            Specifies whether the today button is to be displayed or not.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.Start">
+            <summary>
+            Specifies the initial view of the Calendar when it is opened.
+            With the help of this property, initial view can be changed to year or decade view.
+            </summary>
+            <value>
+            The default value is CalendarView.Month
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.Step">
+            <summary>
+            Specifies the time interval between the two adjacent time values in the time popup list .
+            </summary>
+            <value>
+            The default value is 30
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.StrictMode">
+            <summary>
+            Specifies the component to act as strict. So that, it allows to enter only a valid
+            date and time value within a specified range or else it
+            will resets to previous value. By default, strictMode is in false.
+            it allows invalid or out-of-range value with highlighted error class.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.TimeFormat">
+            <summary>
+            Specifies the format of the time value that to be displayed in time popup list.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.Value">
+            <summary>
+            Gets or sets the selected date of the Calendar.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.WeekNumber">
+            <summary>
+            Determines whether the week number of the year is to be displayed in the calendar or not.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.WeekRule">
+            <summary>
+            Specifies the rule for defining the first week of the year.
+            </summary>
+            <value>
+            The default value is WeekRule.FirstDay
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.Width">
+            <summary>
+            Specifies the width of the DatePicker component.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.ZIndex">
+            <summary>
+            specifies the z-index value of the popup element.
+            </summary>
+            <value>
+            The default value is 1000
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.Blur">
+            <summary>
+            Triggers when input loses the focus.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.Change">
+            <summary>
+            Triggers when the Calendar value is changed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.Cleared">
+            <summary>
+            Triggers when datetimepicker value is cleared using clear button.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.Close">
+            <summary>
+            Triggers when popup is closed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.Created">
+            <summary>
+            Triggers when DateTimePicker is created.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.Destroyed">
+            <summary>
+            Triggers when DateTimePicker is destroyed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.Focus">
+            <summary>
+            Triggers when input gets focus.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.Navigated">
+            <summary>
+            Triggers when the Calendar is navigated to another level or within the same level of view.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.Open">
+            <summary>
+            Triggers when popup is opened.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePicker.RenderDayCell">
+            <summary>
+            Triggers when each day cell of the Calendar is rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="T:Syncfusion.EJ2.Calendars.DateTimePickerBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.AllowEdit(System.Boolean)">
+            <summary>
+            > Support for `allowEdit` has been provided from
+            [`v16.2.46`](https://ej2.syncfusion.com/angular/documentation/release-notes/16.2.46/#datetimepicker).
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.CalendarMode(Syncfusion.EJ2.Calendars.CalendarType)">
+            <summary>
+            Gets or sets the Calendar's Type like gregorian or islamic.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.CssClass(System.String)">
+            <summary>
+            Specifies the root CSS class of the DatePicker that allows to
+            customize the appearance by overriding the styles.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.DayHeaderFormat(Syncfusion.EJ2.Calendars.DayHeaderFormats)">
+            <summary>
+            Specifies the format of the day that to be displayed in header. By default, the format is ‘short’.
+            Possible formats are:
+             `Short` - Sets the short format of day name (like Su ) in day header.
+             `Narrow` - Sets the single character of day name (like S ) in day header.
+             `Abbreviated` - Sets the min format of day name (like Sun ) in day header.
+             `Wide` - Sets the long format of day name (like Sunday ) in day header.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.Depth(Syncfusion.EJ2.Calendars.CalendarView)">
+            <summary>
+            Sets the maximum level of view such as month, year, and decade in the Calendar.
+            Depth view should be smaller than the start view to restrict its view navigation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.EnableMask(System.Boolean)">
+            <summary>
+            Specifies whether it is a masked datetimepicker or not.
+            By default the datetimepicker component render without masked input.
+            If you need masked datetimepicker input then specify it as true.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads. If enabled, following list of states will be persisted.
+            1. value
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.Enabled(System.Boolean)">
+            <summary>
+            Specifies the component to be disabled or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.FirstDayOfWeek(System.Int32)">
+            <summary>
+            Gets or sets the Calendar's first day of the week. By default, the first day of the week will be based on the current culture.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.FloatLabelType(Syncfusion.EJ2.Inputs.FloatLabelType)">
+            <summary>
+            Specifies the placeholder text to be floated.
+            Possible values are:
+            Never: The label will never float in the input when the placeholder is available.
+            Always: The floating label will always float above the input.
+            Auto: The floating label will float above the input after focusing or entering a value in the input.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.Format(System.String)">
+            <summary>
+            Specifies the format of the value that to be displayed in component. By default, the format is based on the culture. You can set
+            the format to "format:'dd/MM/yyyy hh:mm'" or "format:{skeleton:'medium'}" either in string or object.
+            > To know more about the date format standards, refer to the Internationalization Date Format
+            [`Internationalization`](../../common/internationalization/#custom-formats) section.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.FullScreenMode(System.Boolean)">
+            <summary>
+            Specifies the component popup display full screen in mobile devices.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            You can add the additional html attributes such as disabled, value etc., to the element.
+            If you configured both property and equivalent html attribute then the component considers the property value.
+            {% codeBlock src='datetimepicker/htmlAttributes/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.InputFormats(System.String[])">
+            <summary>
+            Specifies an array of acceptable date input formats for parsing user input.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.KeyConfigs(System.Object)">
+            <summary>
+            Customizes the key actions in DateTimePicker.
+            For example, when using German keyboard, the key actions can be customized using these shortcuts.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.MaskPlaceholder(Syncfusion.EJ2.Calendars.DateTimePickerMaskPlaceholder)">
+            <summary>
+            Specifies the mask placeholder to be displayed on masked datetimepicker.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.Max(System.Object)">
+            <summary>
+            Gets or sets the maximum date that can be selected in the DateTimePicker.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.MaxTime(System.Object)">
+            <summary>
+            Gets or sets the maximum time that can be selected in the time popup of the DateTimePicker.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.Min(System.Object)">
+            <summary>
+            Gets or sets the minimum date that can be selected in the DateTimePicker.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.MinTime(System.Object)">
+            <summary>
+            Gets or sets the minimum time that can be selected in the time popup of the DateTimePicker.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.OpenOnFocus(System.Boolean)">
+            <summary>
+            By default, the popup opens while clicking on the datetimepicker icon.
+            If you want to open the popup while focusing the datetime input then specify its value as true.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.Placeholder(System.String)">
+            <summary>
+            Specifies the placeholder text that to be is displayed in textbox.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.ScrollTo(System.Object)">
+            <summary>
+            Specifies the scroll bar position if there is no value is selected in the timepicker popup list or
+            the given value is not present in the timepicker popup list.
+            {% codeBlock src='datetimepicker/scrollTo/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.ServerTimezoneOffset(System.Double)">
+            <summary>
+            By default, the date value will be processed based on system time zone.
+            If you want to process the initial date value using server time zone
+            then specify the time zone value to `serverTimezoneOffset` property.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.ShowClearButton(System.Boolean)">
+            <summary>
+            Specifies whether to show or hide the clear icon in textbox.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.ShowTodayButton(System.Boolean)">
+            <summary>
+            Specifies whether the today button is to be displayed or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.Start(Syncfusion.EJ2.Calendars.CalendarView)">
+            <summary>
+            Specifies the initial view of the Calendar when it is opened.
+            With the help of this property, initial view can be changed to year or decade view.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.Step(System.Double)">
+            <summary>
+            Specifies the time interval between the two adjacent time values in the time popup list .
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.StrictMode(System.Boolean)">
+            <summary>
+            Specifies the component to act as strict. So that, it allows to enter only a valid
+            date and time value within a specified range or else it
+            will resets to previous value. By default, strictMode is in false.
+            it allows invalid or out-of-range value with highlighted error class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.TimeFormat(System.String)">
+            <summary>
+            Specifies the format of the time value that to be displayed in time popup list.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.Value(System.Object)">
+            <summary>
+            Gets or sets the selected date of the Calendar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.WeekNumber(System.Boolean)">
+            <summary>
+            Determines whether the week number of the year is to be displayed in the calendar or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.WeekRule(Syncfusion.EJ2.Calendars.WeekRule)">
+            <summary>
+            Specifies the rule for defining the first week of the year.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.Width(System.String)">
+            <summary>
+            Specifies the width of the DatePicker component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.Width(System.Double)">
+            <summary>
+            Specifies the width of the DatePicker component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.ZIndex(System.Int32)">
+            <summary>
+            specifies the z-index value of the popup element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.Blur(System.String)">
+            <summary>
+            Triggers when input loses the focus.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.Change(System.String)">
+            <summary>
+            Triggers when the Calendar value is changed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.Cleared(System.String)">
+            <summary>
+            Triggers when datetimepicker value is cleared using clear button.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.Close(System.String)">
+            <summary>
+            Triggers when popup is closed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.Created(System.String)">
+            <summary>
+            Triggers when DateTimePicker is created.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.Destroyed(System.String)">
+            <summary>
+            Triggers when DateTimePicker is destroyed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.Focus(System.String)">
+            <summary>
+            Triggers when input gets focus.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.Navigated(System.String)">
+            <summary>
+            Triggers when the Calendar is navigated to another level or within the same level of view.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.Open(System.String)">
+            <summary>
+            Triggers when popup is opened.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerBuilder.RenderDayCell(System.String)">
+            <summary>
+            Triggers when each day cell of the Calendar is rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerMaskPlaceholderBuilder.Day(System.String)">
+            <summary>
+            Specifies the mask placeholder value for day section.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerMaskPlaceholderBuilder.DayOfTheWeek(System.String)">
+            <summary>
+            Specifies the mask placeholder value for day of the week section.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerMaskPlaceholderBuilder.Hour(System.String)">
+            <summary>
+            Specifies the mask placeholder value for hour section.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerMaskPlaceholderBuilder.Minute(System.String)">
+            <summary>
+            Specifies the mask placeholder value for minute section.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerMaskPlaceholderBuilder.Month(System.String)">
+            <summary>
+            Specifies the mask placeholder value for month section.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerMaskPlaceholderBuilder.Second(System.String)">
+            <summary>
+            Specifies the mask placeholder value for second section.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.DateTimePickerMaskPlaceholderBuilder.Year(System.String)">
+            <summary>
+            Specifies the mask placeholder value for year section.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePickerMaskPlaceholder.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePickerMaskPlaceholder.Day">
+            <summary>
+            Specifies the mask placeholder value for day section.
+            </summary>
+            <value>
+            The default value is "day"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePickerMaskPlaceholder.DayOfTheWeek">
+            <summary>
+            Specifies the mask placeholder value for day of the week section.
+            </summary>
+            <value>
+            The default value is "day of the week"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePickerMaskPlaceholder.Hour">
+            <summary>
+            Specifies the mask placeholder value for hour section.
+            </summary>
+            <value>
+            The default value is "hour"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePickerMaskPlaceholder.Minute">
+            <summary>
+            Specifies the mask placeholder value for minute section.
+            </summary>
+            <value>
+            The default value is "minute"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePickerMaskPlaceholder.Month">
+            <summary>
+            Specifies the mask placeholder value for month section.
+            </summary>
+            <value>
+            The default value is "month"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePickerMaskPlaceholder.Second">
+            <summary>
+            Specifies the mask placeholder value for second section.
+            </summary>
+            <value>
+            The default value is "second"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePickerMaskPlaceholder.Year">
+            <summary>
+            Specifies the mask placeholder value for year section.
+            </summary>
+            <value>
+            The default value is "year"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePickerMaskPlaceholder.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.DateTimePickerMaskPlaceholder.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePickerMaskPlaceholder.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePickerMaskPlaceholder.Day">
+            <summary>
+            Specifies the mask placeholder value for day section.
+            </summary>
+            <value>
+            The default value is "day"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePickerMaskPlaceholder.DayOfTheWeek">
+            <summary>
+            Specifies the mask placeholder value for day of the week section.
+            </summary>
+            <value>
+            The default value is "day of the week"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePickerMaskPlaceholder.Hour">
+            <summary>
+            Specifies the mask placeholder value for hour section.
+            </summary>
+            <value>
+            The default value is "hour"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePickerMaskPlaceholder.Minute">
+            <summary>
+            Specifies the mask placeholder value for minute section.
+            </summary>
+            <value>
+            The default value is "minute"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePickerMaskPlaceholder.Month">
+            <summary>
+            Specifies the mask placeholder value for month section.
+            </summary>
+            <value>
+            The default value is "month"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePickerMaskPlaceholder.Second">
+            <summary>
+            Specifies the mask placeholder value for second section.
+            </summary>
+            <value>
+            The default value is "second"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePickerMaskPlaceholder.Year">
+            <summary>
+            Specifies the mask placeholder value for year section.
+            </summary>
+            <value>
+            The default value is "year"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePickerMaskPlaceholder.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePickerMaskPlaceholder.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.AllowEdit">
+            <summary>
+            > Support for `allowEdit` has been provided from
+            [`v16.2.46`](https://ej2.syncfusion.com/angular/documentation/release-notes/16.2.46/#timepicker).
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.CssClass">
+            <summary>
+            Specifies the root CSS class of the TimePicker that allows to
+            customize the appearance by overriding the styles.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.EnableMask">
+            <summary>
+            Specifies whether it is a masked timepicker or not.
+            By default the timepicker component render without masked input.
+            If you need masked timepicker input then specify it as true.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.EnablePersistence">
+            <summary>
+            Enable or disable the persisting component's state between the page reloads. If enabled, following list of states will be persisted.
+            1. Value
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.Enabled">
+            <summary>
+            Specifies whether the component to be disabled or not.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.FloatLabelType">
+            <summary>
+            Specifies the placeholder text to be floated.
+            Possible values are:
+            Never: The label will never float in the input when the placeholder is available.
+            Always: The floating label will always float above the input.
+            Auto: The floating label will float above the input after focusing or entering a value in the input.
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.Inputs.FloatLabelType.Never
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.Format">
+            <summary>
+            Specifies the format of value that is to be displayed in component. By default, the format is
+            based on the culture.
+            > For more details refer to
+            [`Format`](https://ej2.syncfusion.com/aspnetmvc/documentation/timepicker/getting-started#setting-the-time-format) documentation.
+            {% codeBlock src='timepicker/format/index.md' %}{% endcodeBlock %}
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.FullScreenMode">
+            <summary>
+            Specifies the component popup display full screen in mobile devices.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.HtmlAttributes">
+            <summary>
+            You can add the additional html attributes such as disabled, value etc., to the element.
+            If you configured both property and equivalent html attribute then the component considers the property value.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.KeyConfigs">
+            <summary>
+            Customizes the key actions in TimePicker.
+            For example, when using German keyboard, the key actions can be customized using these shortcuts.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.MaskPlaceholder">
+            <summary>
+            Specifies the mask placeholder to be displayed on masked timepicker.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.Max">
+            <summary>
+            Gets or sets the maximum time value that can be allowed to select in TimePicker.
+            > For more details refer to
+            [`Time Range`](https://ej2.syncfusion.com/aspnetmvc/documentation/timepicker/time-range/) documentation.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.Min">
+            <summary>
+            Gets or sets the minimum time value that can be allowed to select in TimePicker.
+            > For more details refer to
+            [`Time Range`](https://ej2.syncfusion.com/aspnetmvc/documentation/timepicker/time-range/) documentation.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.OpenOnFocus">
+            <summary>
+            By default, the popup opens while clicking on the timepicker icon.
+            If you want to open the popup while focusing the time input then specify its value as true.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.Placeholder">
+            <summary>
+            Specifies the placeholder text that is displayed in textbox.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.Readonly">
+            <summary>
+            Specifies the component in readonly state.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.ScrollTo">
+            <summary>
+            Specifies the scroll bar position if there is no value is selected in the popup list or
+             the given value is not present in the popup list.
+            > For more details refer to
+            [`Time Duration`](https://ej2.syncfusion.com/demos/#/material/timepicker/list-formatting.html) sample.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.ServerTimezoneOffset">
+            <summary>
+            By default, the time value will be processed based on system time zone.
+            If you want to process the initial time value using server time zone
+            then specify the time zone value to `serverTimezoneOffset` property.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.ShowClearButton">
+            <summary>
+            Specifies whether to show or hide the clear icon.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.Step">
+            <summary>
+            Specifies the time interval between the two adjacent time values in the popup list.
+            > For more details refer to
+            [`Format`](https://ej2.syncfusion.com/aspnetmvc/documentation/timepicker/getting-started#setting-the-time-format)documentation.
+            </summary>
+            <value>
+            The default value is 30
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.StrictMode">
+            <summary>
+            Specifies the component to act as strict so that, it allows to enter only a valid time value within a specified range or else
+            resets to previous value. By default, strictMode is in false.
+            > For more details refer to
+            [`Strict Mode`](https://ej2.syncfusion.com/aspnetmvc/documentation/timepicker/strict-mode/) documentation.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.Value">
+            <summary>
+            Gets or sets the value of the component. The value is parsed based on the culture specific time format.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.Width">
+            <summary>
+            Gets or sets the width of the TimePicker component. The width of the popup is based on the width of the component.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.ZIndex">
+            <summary>
+            specifies the z-index value of the timePicker popup element.
+            </summary>
+            <value>
+            The default value is 1000
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.Blur">
+            <summary>
+            Triggers when the control loses the focus.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.Change">
+            <summary>
+            Triggers when the value is changed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.Cleared">
+            <summary>
+            Triggers when timepicker value is cleared using clear button.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.Close">
+            <summary>
+            Triggers when the popup is closed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.Created">
+            <summary>
+            Triggers when the component is created.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.Destroyed">
+            <summary>
+            Triggers when the component is destroyed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.Focus">
+            <summary>
+            Triggers when the control gets focused.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.ItemRender">
+            <summary>
+            Triggers while rendering the each popup list item.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Calendars.TimePicker.Open">
+            <summary>
+            Triggers when the popup is opened.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="T:Syncfusion.EJ2.Calendars.TimePickerBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.AllowEdit(System.Boolean)">
+            <summary>
+            > Support for `allowEdit` has been provided from
+            [`v16.2.46`](https://ej2.syncfusion.com/angular/documentation/release-notes/16.2.46/#timepicker).
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.CssClass(System.String)">
+            <summary>
+            Specifies the root CSS class of the TimePicker that allows to
+            customize the appearance by overriding the styles.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.EnableMask(System.Boolean)">
+            <summary>
+            Specifies whether it is a masked timepicker or not.
+            By default the timepicker component render without masked input.
+            If you need masked timepicker input then specify it as true.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable the persisting component's state between the page reloads. If enabled, following list of states will be persisted.
+            1. Value
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.Enabled(System.Boolean)">
+            <summary>
+            Specifies whether the component to be disabled or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.FloatLabelType(Syncfusion.EJ2.Inputs.FloatLabelType)">
+            <summary>
+            Specifies the placeholder text to be floated.
+            Possible values are:
+            Never: The label will never float in the input when the placeholder is available.
+            Always: The floating label will always float above the input.
+            Auto: The floating label will float above the input after focusing or entering a value in the input.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.Format(System.String)">
+            <summary>
+            Specifies the format of value that is to be displayed in component. By default, the format is
+            based on the culture.
+            > For more details refer to
+            [`Format`](../../timepicker/getting-started#setting-the-time-format) documentation.
+            {% codeBlock src='timepicker/format/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.FullScreenMode(System.Boolean)">
+            <summary>
+            Specifies the component popup display full screen in mobile devices.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            You can add the additional html attributes such as disabled, value etc., to the element.
+            If you configured both property and equivalent html attribute then the component considers the property value.
+            {% codeBlock src='timepicker/htmlAttributes/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.KeyConfigs(System.Object)">
+            <summary>
+            Customizes the key actions in TimePicker.
+            For example, when using German keyboard, the key actions can be customized using these shortcuts.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.MaskPlaceholder(Syncfusion.EJ2.Calendars.TimePickerMaskPlaceholder)">
+            <summary>
+            Specifies the mask placeholder to be displayed on masked timepicker.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.Max(System.Object)">
+            <summary>
+            Gets or sets the maximum time value that can be allowed to select in TimePicker.
+            > For more details refer to
+            [`Time Range`](../../timepicker/time-range/) documentation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.Min(System.Object)">
+            <summary>
+            Gets or sets the minimum time value that can be allowed to select in TimePicker.
+            > For more details refer to
+            [`Time Range`](../../timepicker/time-range/) documentation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.OpenOnFocus(System.Boolean)">
+            <summary>
+            By default, the popup opens while clicking on the timepicker icon.
+            If you want to open the popup while focusing the time input then specify its value as true.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.Placeholder(System.String)">
+            <summary>
+            Specifies the placeholder text that is displayed in textbox.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.ScrollTo(System.Object)">
+            <summary>
+            Specifies the scroll bar position if there is no value is selected in the popup list or
+             the given value is not present in the popup list.
+            > For more details refer to
+            [`Time Duration`](https://ej2.syncfusion.com/demos/#/material/timepicker/list-formatting.html) sample.
+            {% codeBlock src='timepicker/scrollTo/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.ServerTimezoneOffset(System.Double)">
+            <summary>
+            By default, the time value will be processed based on system time zone.
+            If you want to process the initial time value using server time zone
+            then specify the time zone value to `serverTimezoneOffset` property.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.ShowClearButton(System.Boolean)">
+            <summary>
+            Specifies whether to show or hide the clear icon.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.Step(System.Double)">
+            <summary>
+            Specifies the time interval between the two adjacent time values in the popup list.
+            > For more details refer to
+            [`Format`](../../timepicker/getting-started#setting-the-time-format)documentation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.StrictMode(System.Boolean)">
+            <summary>
+            Specifies the component to act as strict so that, it allows to enter only a valid time value within a specified range or else
+            resets to previous value. By default, strictMode is in false.
+            > For more details refer to
+            [`Strict Mode`](../../timepicker/strict-mode/) documentation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.Value(System.Object)">
+            <summary>
+            Gets or sets the value of the component. The value is parsed based on the culture specific time format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.Width(System.String)">
+            <summary>
+            Gets or sets the width of the TimePicker component. The width of the popup is based on the width of the component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.Width(System.Double)">
+            <summary>
+            Gets or sets the width of the TimePicker component. The width of the popup is based on the width of the component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.ZIndex(System.Int32)">
+            <summary>
+            specifies the z-index value of the timePicker popup element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.Blur(System.String)">
+            <summary>
+            Triggers when the control loses the focus.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.Change(System.String)">
+            <summary>
+            Triggers when the value is changed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.Cleared(System.String)">
+            <summary>
+            Triggers when timepicker value is cleared using clear button.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.Close(System.String)">
+            <summary>
+            Triggers when the popup is closed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.Created(System.String)">
+            <summary>
+            Triggers when the component is created.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.Destroyed(System.String)">
+            <summary>
+            Triggers when the component is destroyed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.Focus(System.String)">
+            <summary>
+            Triggers when the control gets focused.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.ItemRender(System.String)">
+            <summary>
+            Triggers while rendering the each popup list item.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerBuilder.Open(System.String)">
+            <summary>
+            Triggers when the popup is opened.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerMaskPlaceholderBuilder.Day(System.String)">
+            <summary>
+            Specifies the mask placeholder value for day section.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerMaskPlaceholderBuilder.DayOfTheWeek(System.String)">
+            <summary>
+            Specifies the mask placeholder value for day of the week section.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerMaskPlaceholderBuilder.Hour(System.String)">
+            <summary>
+            Specifies the mask placeholder value for hour section.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerMaskPlaceholderBuilder.Minute(System.String)">
+            <summary>
+            Specifies the mask placeholder value for minute section.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerMaskPlaceholderBuilder.Month(System.String)">
+            <summary>
+            Specifies the mask placeholder value for month section.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerMaskPlaceholderBuilder.Second(System.String)">
+            <summary>
+            Specifies the mask placeholder value for second section.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Calendars.TimePickerMaskPlaceholderBuilder.Year(System.String)">
+            <summary>
+            Specifies the mask placeholder value for year section.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.EJ2">
+            <exclude />
+            <exclude />
+            <exclude />
+            <exclude />
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Calendar(System.String)">
+            <summary>
+             Represents the Essential JS 2 Angular Calendar Component. 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Calendar(System.String,Syncfusion.EJ2.Calendars.Calendar)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Calendar(System.String,Syncfusion.EJ2.Calendars.Calendar,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.DatePicker(System.String)">
+            <summary>
+             Represents the Essential JS 2 Angular DatePicker Component. 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.DatePicker(System.String,Syncfusion.EJ2.Calendars.DatePicker)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.DatePicker(System.String,Syncfusion.EJ2.Calendars.DatePicker,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.DateRangePicker(System.String)">
+            <summary>
+             Represents the Essential JS 2 Angular DateRangePicker Component. 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.DateRangePicker(System.String,Syncfusion.EJ2.Calendars.DateRangePicker)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.DateRangePicker(System.String,Syncfusion.EJ2.Calendars.DateRangePicker,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.DateTimePicker(System.String)">
+            <summary>
+             Represents the Essential JS 2 Angular DateTimePicker Component. 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.DateTimePicker(System.String,Syncfusion.EJ2.Calendars.DateTimePicker)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.DateTimePicker(System.String,Syncfusion.EJ2.Calendars.DateTimePicker,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.TimePicker(System.String)">
+            <summary>
+             Represents the Essential JS 2 Angular TimePicker Component. 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.TimePicker(System.String,Syncfusion.EJ2.Calendars.TimePicker)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.TimePicker(System.String,Syncfusion.EJ2.Calendars.TimePicker,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.DatePickerForExtension">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.DateRangePickerForExtension">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.DateTimePickerForExtension">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.TimePickerForExtension">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.CalendarsExtensions">
+            <summary>
+            Extension methods for EJ2Base that expose Calendars component builders.
+            Drop this file into your Calendars project — no changes to existing Helper files needed.
+            Requires: Output, Context, and getContext() to be public on EJ2Base in the Base assembly.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CalendarsExtensions.Calendar(Syncfusion.EJ2.EJ2Base,System.String)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.CalendarsExtensions.Calendar(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Calendars.Calendar)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.CalendarsExtensions.Calendar(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Calendars.Calendar,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.CalendarsExtensions.DatePicker(Syncfusion.EJ2.EJ2Base,System.String)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.CalendarsExtensions.DatePicker(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Calendars.DatePicker)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.CalendarsExtensions.DatePicker(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Calendars.DatePicker,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.CalendarsExtensions.DateRangePicker(Syncfusion.EJ2.EJ2Base,System.String)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.CalendarsExtensions.DateRangePicker(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Calendars.DateRangePicker)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.CalendarsExtensions.DateRangePicker(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Calendars.DateRangePicker,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.CalendarsExtensions.DateTimePicker(Syncfusion.EJ2.EJ2Base,System.String)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.CalendarsExtensions.DateTimePicker(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Calendars.DateTimePicker)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.CalendarsExtensions.DateTimePicker(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Calendars.DateTimePicker,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.CalendarsExtensions.TimePicker(Syncfusion.EJ2.EJ2Base,System.String)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.CalendarsExtensions.TimePicker(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Calendars.TimePicker)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.CalendarsExtensions.TimePicker(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Calendars.TimePicker,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+    </members>
+</doc>

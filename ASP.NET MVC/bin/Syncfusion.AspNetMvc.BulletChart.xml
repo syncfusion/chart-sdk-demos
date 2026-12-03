@@ -1,0 +1,1628 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.AspNetMvc.BulletChart</name>
+    </assembly>
+    <members>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartAnimation.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartAnimation.Delay">
+            <summary>
+            The option to delay the animation of the series, specified in milliseconds.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartAnimation.Duration">
+            <summary>
+            The duration of the animation in milliseconds.
+            </summary>
+            <value>
+            The default value is 1000
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartAnimation.Enable">
+            <summary>
+            If set to true, the series will be animated on initial loading.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartAnimation.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartAnimation.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBorder.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBorder.Color">
+            <summary>
+            Specifies the color of the border, accepting values in hex or RGBA as valid CSS color strings.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBorder.DashArray">
+            <summary>
+            Sets the length of dashes in the stroke of border.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBorder.Width">
+            <summary>
+            The width of the border in pixels.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBorder.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBorder.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.Animation">
+            <summary>
+            Options for customizing animation of the feature bar.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.Border">
+            <summary>
+            Options for customizing the color and width of the chart border.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.CategoryField">
+            <summary>
+            It defines the category for the data source.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.CategoryLabelStyle">
+            <summary>
+            Options for customizing values labels.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.DataLabel">
+            <summary>
+            Options for customizing data label of the feature bar.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.DataSource">
+            <summary>
+            default value of multiple data bullet chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.EnableGroupSeparator">
+            <summary>
+            default value for enableGroupSeparator.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.Height">
+            <summary>
+            The height of the bullet chart as a string accepts input both as '100px' or '100%'.
+            If specified as '100%, bullet chart renders to the full height of its parent element.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.Interval">
+            <summary>
+            Specifies the interval for an scale.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.LabelFormat">
+            <summary>
+            Specifies the format of the bullet chart axis labels.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.LabelPosition">
+            <summary>
+            specifies the axis label position of the bullet chart.
+            </summary>
+            <value>
+            The default value is LabelsPlacement.Outside
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.LabelStyle">
+            <summary>
+            Options for customizing labels
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.LegendSettings">
+            <summary>
+            Options for customizing the legend of the bullet chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.Locale">
+            <summary>
+            The locale of the bullet chart as a string.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.MajorTickLines">
+            <summary>
+            Options for customizing major tick lines.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.Margin">
+            <summary>
+             Options to customize left, right, top and bottom margins of the bullet chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.Maximum">
+            <summary>
+            Specifies the maximum range of an scale.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.Minimum">
+            <summary>
+            Specifies the minimum range of an scale.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.MinorTickLines">
+            <summary>
+            Options for customizing minor tick lines.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.MinorTicksPerInterval">
+            <summary>
+            specifies the interval of minor ticks.
+            </summary>
+            <value>
+            The default value is 4
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.OpposedPosition">
+            <summary>
+            If set to true, the axis will render at the opposite side of its default position.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.Orientation">
+            <summary>
+            Orientation of the scale.
+            </summary>
+            <value>
+            The default value is OrientationType.Horizontal
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.Query">
+            <summary>
+            It defines the query for the data source.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.Ranges">
+            <summary>
+            provides Qualitative ranges of the bullet chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.Subtitle">
+            <summary>
+            Specifies the sub title of the bullet chart.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.SubtitleStyle">
+            <summary>
+            Options for customizing the sub title styles of the bullet chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.TabIndex">
+            <summary>
+            TabIndex value for the bullet chart.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.TargetColor">
+            <summary>
+            The stroke color for the comparative measure, which can accept values in hex and rgba as valid CSS color strings.
+            This property can also be mapped from the data source.
+            </summary>
+            <value>
+            The default value is "#191919"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.TargetField">
+            <summary>
+            The DataSource field that contains the target value.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.TargetTypes">
+            <summary>
+            The DataSource field that contains the target value.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.TargetWidth">
+            <summary>
+            Options for customizing comparative bar color bullet chart.
+            </summary>
+            <value>
+            The default value is 5
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.Theme">
+            <summary>
+            Specifies the theme for the bullet chart.
+            </summary>
+            <value>
+            The default value is ChartTheme.Material
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.TickPosition">
+            <summary>
+            specifies the tick position of the bullet chart.
+            </summary>
+            <value>
+            The default value is TickPosition.Outside
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.Title">
+            <summary>
+            Specifies the title of the bullet chart.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.TitlePosition">
+            <summary>
+            Sets the title position of bullet chart.
+            </summary>
+            <value>
+            The default value is TextPosition.Top
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.TitleStyle">
+            <summary>
+            Options for customizing the title styles of the bullet chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.Tooltip">
+            <summary>
+            Options for customizing the tooltip of the BulletChart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.Type">
+            <summary>
+            Default type on feature measure.
+            </summary>
+            <value>
+            The default value is FeatureType.Rect
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.ValueBorder">
+            <summary>
+            Options for customizing the color and width of the feature bar border.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.ValueField">
+            <summary>
+            The DataSource field that contains the value value.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.ValueFill">
+            <summary>
+            The stroke color for the feature measure, which can accept values in hex and rgba as valid CSS color strings.
+            This property can also be mapped from the data source.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.ValueHeight">
+            <summary>
+            Options for customizing feature bar height of the bullet chart.
+            </summary>
+            <value>
+            The default value is 6
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.Width">
+            <summary>
+            The width of the bullet chart as a string accepts input as both like '100px' or '100%'.
+            If specified as '100%, bullet chart renders to the full width of its parent element.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.BeforePrint">
+            <summary>
+            Triggers before the prints gets started.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.BulletChartMouseClick">
+            <summary>
+            Triggers on clicking the chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.LegendRender">
+            <summary>
+            Triggers before the legend is rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.Load">
+            <summary>
+            Triggers before bullet chart load.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.Loaded">
+            <summary>
+            Triggers after the bullet chart rendering
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChart.TooltipRender">
+            <summary>
+            Triggers before the bulletchart tooltip is rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartAnimationBuilder.Delay(System.Double)">
+            <summary>
+            The option to delay the animation of the series, specified in milliseconds.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartAnimationBuilder.Duration(System.Double)">
+            <summary>
+            The duration of the animation in milliseconds.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartAnimationBuilder.Enable(System.Boolean)">
+            <summary>
+            If set to true, the series will be animated on initial loading.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBorderBuilder.Color(System.String)">
+            <summary>
+            Specifies the color of the border, accepting values in hex or RGBA as valid CSS color strings.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBorderBuilder.DashArray(System.String)">
+            <summary>
+            Sets the length of dashes in the stroke of border.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBorderBuilder.Width(System.Double)">
+            <summary>
+            The width of the border in pixels.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Charts.BulletChartBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.Animation(Syncfusion.EJ2.Charts.BulletChartAnimation)">
+            <summary>
+            Options for customizing animation of the feature bar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.Border(Syncfusion.EJ2.Charts.BulletChartContainerBorder)">
+            <summary>
+            Options for customizing the color and width of the chart border.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.CategoryField(System.String)">
+            <summary>
+            It defines the category for the data source.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.CategoryLabelStyle(Syncfusion.EJ2.Charts.BulletChartBulletLabelStyle)">
+            <summary>
+            Options for customizing values labels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.DataLabel(Syncfusion.EJ2.Charts.BulletChartBulletDataLabel)">
+            <summary>
+            Options for customizing data label of the feature bar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.DataSource(System.Object)">
+            <summary>
+            default value of multiple data bullet chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.EnableGroupSeparator(System.Boolean)">
+            <summary>
+            default value for enableGroupSeparator.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.Height(System.String)">
+            <summary>
+            The height of the bullet chart as a string accepts input both as '100px' or '100%'.
+            If specified as '100%, bullet chart renders to the full height of its parent element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.Interval(System.Double)">
+            <summary>
+            Specifies the interval for an scale.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.LabelFormat(System.String)">
+            <summary>
+            Specifies the format of the bullet chart axis labels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.LabelPosition(Syncfusion.EJ2.Charts.LabelsPlacement)">
+            <summary>
+            specifies the axis label position of the bullet chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.LabelStyle(Syncfusion.EJ2.Charts.BulletChartBulletLabelStyle)">
+            <summary>
+            Options for customizing labels
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.LegendSettings(Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettings)">
+            <summary>
+            Options for customizing the legend of the bullet chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.Locale(System.String)">
+            <summary>
+            The locale of the bullet chart as a string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.MajorTickLines(Syncfusion.EJ2.Charts.BulletChartMajorTickLines)">
+            <summary>
+            Options for customizing major tick lines.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.Margin(Syncfusion.EJ2.Charts.BulletChartMargin)">
+            <summary>
+             Options to customize left, right, top and bottom margins of the bullet chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.Maximum(System.Double)">
+            <summary>
+            Specifies the maximum range of an scale.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.Minimum(System.Double)">
+            <summary>
+            Specifies the minimum range of an scale.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.MinorTickLines(Syncfusion.EJ2.Charts.BulletChartMinorTickLines)">
+            <summary>
+            Options for customizing minor tick lines.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.MinorTicksPerInterval(System.Double)">
+            <summary>
+            specifies the interval of minor ticks.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.OpposedPosition(System.Boolean)">
+            <summary>
+            If set to true, the axis will render at the opposite side of its default position.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.Orientation(Syncfusion.EJ2.Charts.OrientationType)">
+            <summary>
+            Orientation of the scale.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.Query(System.String)">
+            <summary>
+            It defines the query for the data source.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.Ranges(System.Collections.Generic.List{Syncfusion.EJ2.Charts.Range})">
+            <summary>
+            provides Qualitative ranges of the bullet chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.Subtitle(System.String)">
+            <summary>
+            Specifies the sub title of the bullet chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.SubtitleStyle(Syncfusion.EJ2.Charts.BulletChartBulletLabelStyle)">
+            <summary>
+            Options for customizing the sub title styles of the bullet chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.TabIndex(System.Double)">
+            <summary>
+            TabIndex value for the bullet chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.TargetColor(System.String)">
+            <summary>
+            The stroke color for the comparative measure, which can accept values in hex and rgba as valid CSS color strings.
+            This property can also be mapped from the data source.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.TargetField(System.String)">
+            <summary>
+            The DataSource field that contains the target value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.TargetTypes(System.Object)">
+            <summary>
+            The DataSource field that contains the target value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.TargetWidth(System.Double)">
+            <summary>
+            Options for customizing comparative bar color bullet chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.Theme(Syncfusion.EJ2.Charts.ChartTheme)">
+            <summary>
+            Specifies the theme for the bullet chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.TickPosition(Syncfusion.EJ2.Charts.TickPosition)">
+            <summary>
+            specifies the tick position of the bullet chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.Title(System.String)">
+            <summary>
+            Specifies the title of the bullet chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.TitlePosition(Syncfusion.EJ2.Charts.TextPosition)">
+            <summary>
+            Sets the title position of bullet chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.TitleStyle(Syncfusion.EJ2.Charts.BulletChartBulletLabelStyle)">
+            <summary>
+            Options for customizing the title styles of the bullet chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.Tooltip(Syncfusion.EJ2.Charts.BulletChartBulletTooltipSettings)">
+            <summary>
+            Options for customizing the tooltip of the BulletChart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.Type(Syncfusion.EJ2.Charts.FeatureType)">
+            <summary>
+            Default type on feature measure.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.ValueBorder(Syncfusion.EJ2.Charts.BulletChartValueBorder)">
+            <summary>
+            Options for customizing the color and width of the feature bar border.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.ValueField(System.String)">
+            <summary>
+            The DataSource field that contains the value value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.ValueFill(System.String)">
+            <summary>
+            The stroke color for the feature measure, which can accept values in hex and rgba as valid CSS color strings.
+            This property can also be mapped from the data source.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.ValueHeight(System.Double)">
+            <summary>
+            Options for customizing feature bar height of the bullet chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.Width(System.String)">
+            <summary>
+            The width of the bullet chart as a string accepts input as both like '100px' or '100%'.
+            If specified as '100%, bullet chart renders to the full width of its parent element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.BeforePrint(System.String)">
+            <summary>
+            Triggers before the prints gets started.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.BulletChartMouseClick(System.String)">
+            <summary>
+            Triggers on clicking the chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.LegendRender(System.String)">
+            <summary>
+            Triggers before the legend is rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.Load(System.String)">
+            <summary>
+            Triggers before bullet chart load.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.Loaded(System.String)">
+            <summary>
+            Triggers after the bullet chart rendering
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBuilder.TooltipRender(System.String)">
+            <summary>
+            Triggers before the bulletchart tooltip is rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettingsBuilder.Alignment(Syncfusion.EJ2.Charts.Alignment)">
+            <summary>
+            Legend in chart can be aligned as follows:
+             Near: Aligns the legend to the left of the bullet chart.
+             Center: Aligns the legend to the center of the bullet chart.
+             Far: Aligns the legend to the right of the bullet chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettingsBuilder.Background(System.String)">
+            <summary>
+            The background color of the bullet chart legend that accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettingsBuilder.Border(Syncfusion.EJ2.Charts.BulletChartBorder)">
+            <summary>
+            Options to customize the border of the bullet chart legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettingsBuilder.Location(Syncfusion.EJ2.Charts.BulletChartLocation)">
+            <summary>
+            Specifies the location of the legend, relative to the bullet chart.
+            If x is 20, legend moves by 20 pixels to the right of the bullet chart. It requires the `position` to be `Custom`.
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettingsBuilder.Margin(System.Object)">
+            <summary>
+             Options to customize left, right, top and bottom margins of the bullet chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettingsBuilder.Opacity(System.Double)">
+            <summary>
+            Opacity of the bullet chart legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettingsBuilder.Padding(System.Double)">
+            <summary>
+            Option to customize the padding between legend items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettingsBuilder.Position(Syncfusion.EJ2.Charts.LegendPosition)">
+            <summary>
+            Position of the legend in the bullet chart are,
+             Auto: Places the legend based on area type.
+             Top: Displays the legend at the top of the bullet chart.
+             Left: Displays the legend at the left of the bullet chart.
+             Bottom: Displays the legend at the bottom of the bullet chart.
+             Right: Displays the legend at the right of the bullet chart.
+             Custom: Displays the legend  based on the given x and y values.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettingsBuilder.ShapeHeight(System.Double)">
+            <summary>
+            Shape height of the bullet chart legend in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettingsBuilder.ShapePadding(System.Double)">
+            <summary>
+            Padding between the bullet chart legend shape and text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettingsBuilder.ShapeWidth(System.Double)">
+            <summary>
+            Shape width of the bullet chart legend in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettingsBuilder.TabIndex(System.Double)">
+            <summary>
+            TabIndex value for the bullet chart legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettingsBuilder.TextStyle(Syncfusion.EJ2.Charts.BulletChartLegendTextStyle)">
+            <summary>
+            Options to customize the bullet chart legend text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettingsBuilder.Visible(System.Boolean)">
+            <summary>
+            If set to true, legend will be visible.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletDataLabelBuilder.Enable(System.Boolean)">
+            <summary>
+            Enables / Disables the visibility of the data label.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletDataLabelBuilder.LabelStyle(Syncfusion.EJ2.Charts.BulletChartBulletLabelStyle)">
+            <summary>
+            Options to customize the data label text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletLabelStyleBuilder.Color(System.String)">
+            <summary>
+            Color for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletLabelStyleBuilder.EnableTrim(System.Boolean)">
+            <summary>
+            Default value of enable trim.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletLabelStyleBuilder.FontFamily(System.String)">
+            <summary>
+            FontFamily for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletLabelStyleBuilder.FontStyle(System.String)">
+            <summary>
+            FontStyle for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletLabelStyleBuilder.FontWeight(System.String)">
+            <summary>
+            FontWeight for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletLabelStyleBuilder.MaximumTitleWidth(System.Double)">
+            <summary>
+            Maximum label width of the bullet chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletLabelStyleBuilder.Opacity(System.Double)">
+            <summary>
+            Opacity for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletLabelStyleBuilder.Size(System.String)">
+            <summary>
+            Font size for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletLabelStyleBuilder.TextAlignment(Syncfusion.EJ2.Charts.Alignment)">
+            <summary>
+            Text alignment.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletLabelStyleBuilder.TextOverflow(Syncfusion.EJ2.Charts.TextOverflow)">
+            <summary>
+            Specifies the chart title text overflow.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletLabelStyleBuilder.UseRangeColor(System.Boolean)">
+            <summary>
+            Range color.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletTooltipSettingsBuilder.Border(Syncfusion.EJ2.Charts.BulletChartTooltipBorder)">
+            <summary>
+            Options to customize tooltip borders.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletTooltipSettingsBuilder.Enable(System.Boolean)">
+            <summary>
+            Enables / Disables the visibility of the tooltip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletTooltipSettingsBuilder.Fill(System.String)">
+            <summary>
+            The fill color of the tooltip that accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletTooltipSettingsBuilder.Template(System.String)">
+            <summary>
+            The default value of tooltip template.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletTooltipSettingsBuilder.TextStyle(Syncfusion.EJ2.Charts.BulletChartBulletLabelStyle)">
+            <summary>
+            Options to customize the ToolTip text.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettings.Alignment">
+            <summary>
+            Legend in chart can be aligned as follows:
+             Near: Aligns the legend to the left of the bullet chart.
+             Center: Aligns the legend to the center of the bullet chart.
+             Far: Aligns the legend to the right of the bullet chart.
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.Charts.Alignment.Center
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettings.Background">
+            <summary>
+            The background color of the bullet chart legend that accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is "transparent"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettings.Border">
+            <summary>
+            Options to customize the border of the bullet chart legend.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettings.Location">
+            <summary>
+            Specifies the location of the legend, relative to the bullet chart.
+            If x is 20, legend moves by 20 pixels to the right of the bullet chart. It requires the `position` to be `Custom`.
+            
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettings.Margin">
+            <summary>
+             Options to customize left, right, top and bottom margins of the bullet chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettings.Opacity">
+            <summary>
+            Opacity of the bullet chart legend.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettings.Padding">
+            <summary>
+            Option to customize the padding between legend items.
+            </summary>
+            <value>
+            The default value is 8
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettings.Position">
+            <summary>
+            Position of the legend in the bullet chart are,
+             Auto: Places the legend based on area type.
+             Top: Displays the legend at the top of the bullet chart.
+             Left: Displays the legend at the left of the bullet chart.
+             Bottom: Displays the legend at the bottom of the bullet chart.
+             Right: Displays the legend at the right of the bullet chart.
+             Custom: Displays the legend  based on the given x and y values.
+            </summary>
+            <value>
+            The default value is LegendPosition.Auto
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettings.ShapeHeight">
+            <summary>
+            Shape height of the bullet chart legend in pixels.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettings.ShapePadding">
+            <summary>
+            Padding between the bullet chart legend shape and text.
+            </summary>
+            <value>
+            The default value is 5
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettings.ShapeWidth">
+            <summary>
+            Shape width of the bullet chart legend in pixels.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettings.TabIndex">
+            <summary>
+            TabIndex value for the bullet chart legend.
+            </summary>
+            <value>
+            The default value is 3
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettings.TextStyle">
+            <summary>
+            Options to customize the bullet chart legend text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettings.Visible">
+            <summary>
+            If set to true, legend will be visible.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletChartLegendSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartLocationBuilder.X(System.Double)">
+            <summary>
+            Specifies the X coordinate position of the legend or tooltip in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartLocationBuilder.Y(System.Double)">
+            <summary>
+            Specifies the Y coordinate position of the legend or tooltip in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartMajorTickLinesBuilder.Color(System.String)">
+            <summary>
+            Specifies the color of the major tick line, accepting hex and rgba values as valid CSS color strings.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartMajorTickLinesBuilder.Height(System.Double)">
+            <summary>
+            The height of the ticks in pixels, which defines their length on the axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartMajorTickLinesBuilder.Width(System.Double)">
+            <summary>
+            The width of the major tick lines in pixels, determining the thickness of the lines on the axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartMarginBuilder.Bottom(System.Double)">
+            <summary>
+            The bottom margin of the chart, specified in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartMarginBuilder.Left(System.Double)">
+            <summary>
+            The left margin of the chart, specified in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartMarginBuilder.Right(System.Double)">
+            <summary>
+            The right margin of the chart, specified in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartMarginBuilder.Top(System.Double)">
+            <summary>
+            The top margin of the chart, specified in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartMinorTickLinesBuilder.Color(System.String)">
+            <summary>
+            Specifies the color of the minor tick line, accepting hex and rgba values as valid CSS color strings.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartMinorTickLinesBuilder.Height(System.Double)">
+            <summary>
+            The height of the ticks in pixels, which defines their length on the axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartMinorTickLinesBuilder.Width(System.Double)">
+            <summary>
+            The width of the minor tick lines in pixels, determining the thickness of the lines on the axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeBuilder.Color(System.String)">
+            <summary>
+            Default value for qualitative range Color.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeBuilder.End(System.Double)">
+            <summary>
+            Default value for qualitative range end value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeBuilder.Index(System.Double)">
+            <summary>
+            Default value for qualitative range Color.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeBuilder.LegendImageUrl(System.String)">
+            <summary>
+            The URL for the Image that is to be displayed as a Legend icon.  It requires  `legendShape` value to be an `Image`.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeBuilder.Name(System.String)">
+            <summary>
+            Default value for qualitative range name.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeBuilder.Opacity(System.Double)">
+            <summary>
+            Range opacity
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeBuilder.Shape(Syncfusion.EJ2.Charts.LegendShape)">
+            <summary>
+            The shape of the legend. Each ranges has its own legend shape. They are,
+             Circle
+             Rectangle
+             Triangle
+             Diamond
+             Cross
+             HorizontalLine
+             VerticalLine
+             Pentagon
+             InvertedTriangle
+             SeriesType
+             Image
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletDataLabel.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletDataLabel.Enable">
+            <summary>
+            Enables / Disables the visibility of the data label.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletDataLabel.LabelStyle">
+            <summary>
+            Options to customize the data label text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletDataLabel.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletDataLabel.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletLabelStyle.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletLabelStyle.Color">
+            <summary>
+            Color for the text.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletLabelStyle.EnableTrim">
+            <summary>
+            Default value of enable trim.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletLabelStyle.FontFamily">
+            <summary>
+            FontFamily for the text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletLabelStyle.FontStyle">
+            <summary>
+            FontStyle for the text.
+            </summary>
+            <value>
+            The default value is "Normal"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletLabelStyle.FontWeight">
+            <summary>
+            FontWeight for the text.
+            </summary>
+            <value>
+            The default value is "Normal"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletLabelStyle.MaximumTitleWidth">
+            <summary>
+            Maximum label width of the bullet chart.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletLabelStyle.Opacity">
+            <summary>
+            Opacity for the text.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletLabelStyle.Size">
+            <summary>
+            Font size for the text.
+            </summary>
+            <value>
+            The default value is "16px"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletLabelStyle.TextAlignment">
+            <summary>
+            Text alignment.
+            </summary>
+            <value>
+            The default value is Alignment.Center
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletLabelStyle.TextOverflow">
+            <summary>
+            Specifies the chart title text overflow.
+            </summary>
+            <value>
+            The default value is TextOverflow.Trim
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletLabelStyle.UseRangeColor">
+            <summary>
+            Range color.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletLabelStyle.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletLabelStyle.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletTooltipSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletTooltipSettings.Border">
+            <summary>
+            Options to customize tooltip borders.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletTooltipSettings.Enable">
+            <summary>
+            Enables / Disables the visibility of the tooltip.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletTooltipSettings.Fill">
+            <summary>
+            The fill color of the tooltip that accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletTooltipSettings.Template">
+            <summary>
+            The default value of tooltip template.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletTooltipSettings.TextStyle">
+            <summary>
+            Options to customize the ToolTip text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletTooltipSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletTooltipSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartLocation.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartLocation.X">
+            <summary>
+            Specifies the X coordinate position of the legend or tooltip in pixels.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartLocation.Y">
+            <summary>
+            Specifies the Y coordinate position of the legend or tooltip in pixels.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartLocation.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartLocation.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartMajorTickLines.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartMajorTickLines.Color">
+            <summary>
+            Specifies the color of the major tick line, accepting hex and rgba values as valid CSS color strings.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartMajorTickLines.Height">
+            <summary>
+            The height of the ticks in pixels, which defines their length on the axis.
+            </summary>
+            <value>
+            The default value is 5
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartMajorTickLines.Width">
+            <summary>
+            The width of the major tick lines in pixels, determining the thickness of the lines on the axis.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartMajorTickLines.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartMajorTickLines.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartMargin.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartMargin.Bottom">
+            <summary>
+            The bottom margin of the chart, specified in pixels.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartMargin.Left">
+            <summary>
+            The left margin of the chart, specified in pixels.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartMargin.Right">
+            <summary>
+            The right margin of the chart, specified in pixels.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartMargin.Top">
+            <summary>
+            The top margin of the chart, specified in pixels.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartMargin.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartMargin.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartMinorTickLines.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartMinorTickLines.Color">
+            <summary>
+            Specifies the color of the minor tick line, accepting hex and rgba values as valid CSS color strings.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartMinorTickLines.Height">
+            <summary>
+            The height of the ticks in pixels, which defines their length on the axis.
+            </summary>
+            <value>
+            The default value is 5
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartMinorTickLines.Width">
+            <summary>
+            The width of the minor tick lines in pixels, determining the thickness of the lines on the axis.
+            </summary>
+            <value>
+            The default value is 0.7
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartMinorTickLines.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartMinorTickLines.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Range.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Range.Color">
+            <summary>
+            Default value for qualitative range Color.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Range.End">
+            <summary>
+            Default value for qualitative range end value.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Range.Index">
+            <summary>
+            Default value for qualitative range Color.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Range.LegendImageUrl">
+            <summary>
+            The URL for the Image that is to be displayed as a Legend icon.  It requires  `legendShape` value to be an `Image`.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Range.Name">
+            <summary>
+            Default value for qualitative range name.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Range.Opacity">
+            <summary>
+            Range opacity
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Range.Shape">
+            <summary>
+            The shape of the legend. Each ranges has its own legend shape. They are,
+             Circle
+             Rectangle
+             Triangle
+             Diamond
+             Cross
+             HorizontalLine
+             VerticalLine
+             Pentagon
+             InvertedTriangle
+             SeriesType
+             Image
+            </summary>
+            <value>
+            The default value is LegendShape.Rectangle
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletRangeCollection.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.BulletChartBulletRangeCollection.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.BulletChartBulletRangeCollection.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="T:Syncfusion.EJ2.EJ2">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.BulletChart(System.String)">
+            <summary>
+             BulletChart Component 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.BulletChart(System.String,Syncfusion.EJ2.Charts.BulletChart)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.BulletChart(System.String,Syncfusion.EJ2.Charts.BulletChart,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,2115 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.AspNetMvc.HeatMap</name>
+    </assembly>
+    <members>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapAxis.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapAxis.Border">
+            <summary>
+            Set and gets the options to customize the border of the axis labels.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapAxis.EnableTrim">
+            <summary>
+            Enables or disables the trimming of the axis labels when the label exceeds maximum length.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapAxis.Increment">
+            <summary>
+            Specifies the increment for an axis label. When this property is set, the displayed text of the labels will be multiplied with the increment value.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapAxis.Interval">
+            <summary>
+            Specifies the interval for an axis. This properties provides an interval between the axis labels.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapAxis.IntervalType">
+            <summary>
+            Specifies the type of the interval between the axis labels in date time axis.The available types are,
+             Years: Defines the interval of the axis labels in years.
+             Months: Defines the interval of the axis labels in months.
+             Days: Defines the interval of the axis labels in days.
+             Hours: Defines the interval of the axis labels in hours.
+             Minutes: Defines the interval of the axis labels in minutes.
+            </summary>
+            <value>
+            The default value is IntervalType.Days
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapAxis.IsInversed">
+            <summary>
+            Enables or disables the axis to be rendered in an inversed manner.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapAxis.LabelFormat">
+            <summary>
+            Used to format the axis label that accepts any global string format like 'C', 'n1', 'P' etc.
+            It also accepts placeholder like '{value}°C' in which value represent the axis label, e.g, 20°C.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapAxis.LabelIntersectAction">
+            <summary>
+            Specifies the actions when the axis labels intersect with each other.The actions available are,
+             None: Shows all the labels.
+             Trim : Trims the label when label text intersects with other labels.
+             Rotate45: Rotates the label to 45 degree when it intersects other labels.
+             MultipleRows: Shows all the labels as multiple rows when it intersects other labels.
+            </summary>
+            <value>
+            The default value is LabelIntersectAction.Trim
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapAxis.LabelRotation">
+            <summary>
+            Sets and gets the angle to rotate the axis label.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapAxis.Labels">
+            <summary>
+            Sets and gets the list of texts to be displayed in an axis as labels.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapAxis.MaxLabelLength">
+            <summary>
+            Specifies the maximum length of the axis labels.
+            </summary>
+            <value>
+            The default value is 35
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapAxis.Maximum">
+            <summary>
+            Specifies the maximum range of an axis.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapAxis.Minimum">
+            <summary>
+            Specifies the minimum range of an axis.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapAxis.MultiLevelLabels">
+            <summary>
+            Sets and gets the options to customize the multi level labels for an axis.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapAxis.OpposedPosition">
+            <summary>
+            Enables or disables the axis to render in opposed position. If set to true, the axis will render at the opposite side of its default position.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapAxis.ShowLabelOn">
+            <summary>
+            Specifies the axis label display type for the date time axis. The following are available types,
+             None: Axis labels displayed based on the value type.
+             Years: Displays the axis labels for every year.
+             Months: Displays the axis labels for every month.
+             Days: Displays the axis labels for every day.
+             Hours: Displays the axis labels for every hour.
+            </summary>
+            <value>
+            The default value is LabelType.None
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapAxis.TextStyle">
+            <summary>
+            Sets and gets the options to customize the axis labels.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapAxis.Title">
+            <summary>
+            Sets and gets the options to customize the title of heatmap axis.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapAxis.ValueType">
+            <summary>
+            Specifies the type of data the axis is handling. The available types are,
+             Numeric:  Renders a numeric axis.
+             DateTime: Renders a axis that handles date and time.
+             Category: Renders a axis that renders user provided labels.
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.HeatMap.ValueType.Category
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapAxis.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapAxis.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapAxisLabelBorder.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapAxisLabelBorder.Color">
+            <summary>
+            Sets and gets the color of the border that accepts value in hex value and rgba as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapAxisLabelBorder.Type">
+            <summary>
+            Specifies the type of the border for the axis labels. The following are the available types.
+             Rectangle
+             Without Top Border
+             Without Top/Bottom Border
+             Without Border
+             Without Bottom Border
+             Brace
+            </summary>
+            <value>
+            The default value is BorderType.Rectangle
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapAxisLabelBorder.Width">
+            <summary>
+            Specifies the width of the border in pixels.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapAxisLabelBorder.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapAxisLabelBorder.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapBubbleData.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapBubbleData.Color">
+            <summary>
+            Specifies the mapping value to set color from the data source.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapBubbleData.Size">
+            <summary>
+            Specifies the mapping value to set size from the data source.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapBubbleData.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapBubbleData.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapBubbleSize.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapBubbleSize.Maximum">
+            <summary>
+            Specifies the maximum radius value of the cell in percentage.
+            </summary>
+            <value>
+            The default value is "100%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapBubbleSize.Minimum">
+            <summary>
+            Specifies the minimum radius value of the cell in percentage.
+            </summary>
+            <value>
+            The default value is "0%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapBubbleSize.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapBubbleSize.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapCellSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapCellSettings.Border">
+            <summary>
+            Sets and gets the options to customize the cell border style.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapCellSettings.BubbleSize">
+            <summary>
+            Specifies the minimum and maximum radius value of the cell in percentage.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapCellSettings.BubbleType">
+            <summary>
+            Specifies the type of the bubble heatmap. The available types are,
+             Size: The bubble heatmap will be rendered in size variations based on the provided data.
+             Color: The bubble heatmap will be rendered in color variations based on the provided data.
+             Sector: The bubble heatmap will be rendered as sectors based on the provided data.
+             SizeAndColor: The bubble heatmap will be rendered in size and color variations based on the provided data.
+            </summary>
+            <value>
+            The default value is BubbleType.Color
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapCellSettings.EnableCellHighlighting">
+            <summary>
+            Enable or disable the cell highlighting on mouse hover.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapCellSettings.Format">
+            <summary>
+            Used to format the label in the heatmap cells.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapCellSettings.IsInversedBubbleSize">
+            <summary>
+            Enable or disable the bubble to display in inverse when `Size` and `SizeAndColor` bubble types are set.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapCellSettings.LabelTemplate">
+            <summary>
+            Gets or sets the template that will be used to render custom elements for cell values.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapCellSettings.ShowLabel">
+            <summary>
+            Enables or disables the visibility of data label over the heatmap cells.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapCellSettings.TextStyle">
+            <summary>
+            Sets and gets the options to customize the cell label style.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapCellSettings.TileType">
+            <summary>
+            Sets and gets the type of the cells in heatmap. The available types are,
+             Rect: Renders the heatmap cells in rectangle shape.
+             Bubble: Renders the heatmap cells in bubble shape.
+            </summary>
+            <value>
+            The default value is CellType.Rect
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapCellSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapCellSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapData.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapData.AdaptorType">
+            <summary>
+            Specifies the type of the adaptor to process the data set in the heatmap.
+            </summary>
+            <value>
+            The default value is AdaptorType.None
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapData.BubbleDataMapping">
+            <summary>
+            Specifies the options to configure the data mapping for size and color bubble types.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapData.IsJsonData">
+            <summary>
+            Specifies whether the provided data source is a JSON data or not.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapData.ValueMapping">
+            <summary>
+            Specifies the field name in the JSON data that maps to the value in the heatmap cell.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapData.XDataMapping">
+            <summary>
+            Specifies the field name in the JSON data that maps to the labels on the x-axis.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapData.YDataMapping">
+            <summary>
+            Specifies the field name in the JSON data that maps to the labels on the y-axis.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapData.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapData.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapFillColor.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapFillColor.MaxColor">
+            <summary>
+            Specifies the maximum fill color for cell color range.
+            </summary>
+            <value>
+            The default value is "#eeeeee"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapFillColor.MinColor">
+            <summary>
+            Specifies the minimum fill color for cell color range.
+            </summary>
+            <value>
+            The default value is "#eeeeee"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapFillColor.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapFillColor.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapFont.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapFont.Color">
+            <summary>
+            Specifies the color for the text.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapFont.FontFamily">
+            <summary>
+            Specifies the font family for the text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapFont.FontStyle">
+            <summary>
+            Specifies the font style for the text.
+            </summary>
+            <value>
+            The default value is "Normal"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapFont.FontWeight">
+            <summary>
+            Specifies the font weight for the text.
+            </summary>
+            <value>
+            The default value is "Normal"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapFont.Size">
+            <summary>
+            Specifies the font size for the text.
+            </summary>
+            <value>
+            The default value is "16px"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapFont.TextAlignment">
+            <summary>
+            Specifies the text alignment.
+            </summary>
+            <value>
+            The default value is Alignment.Center
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapFont.TextOverflow">
+            <summary>
+            Specifies the overflow style for the text in heatmap.
+            </summary>
+            <value>
+            The default value is TextOverflow.Trim
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapFont.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapFont.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.AllowSelection">
+            <summary>
+            Enable or disable the selection of cells in heatmap.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.BackgroundColor">
+            <summary>
+            Specifies the background color of the entire heatmap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.CellSettings">
+            <summary>
+            Sets and gets the options to customize the heatmap cells.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.DataSource">
+            <summary>
+            Sets and gets the data to visualize in the heatmap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.DataSourceSettings">
+            <summary>
+            Sets and gets the options to customize the data mapping for the data in the heatmap.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.EnableHtmlSanitizer">
+            <summary>
+            Specifies whether to enable the rendering of untrusted HTML values in the HeatMap. If `enableHtmlSanitizer` set to true, the component will sanitize any suspected untrusted strings and scripts before rendering them.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.EnableMultiSelect">
+            <summary>
+            Enable or disable the multiple selection of cells in heatmap.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.Height">
+            <summary>
+            Sets and gets the height of the heatmap. The height of the heatmap accepts pixel or percentage values given in string format.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.LegendSettings">
+            <summary>
+            Sets and gets the options for customizing the legend of the heatmap.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.Margin">
+            <summary>
+            Sets and gets the options to customize left, right, top and bottom margins of the heatmap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.PaletteSettings">
+            <summary>
+            Sets and gets the options for customizing the cell color of the heatmap.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.RenderingMode">
+            <summary>
+            Specifies the rendering mode of heatmap. The following are the available rendering modes.
+             SVG - Heatmap is rendered using SVG element.
+             Canvas - Heatmap is rendered using Canvas element.
+             Auto - Automatically switches the rendering mode based on number of records in the data source.
+            </summary>
+            <value>
+            The default value is DrawType.SVG
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.ShowTooltip">
+            <summary>
+            Enable or disable the visibility of the tooltip for heatmap.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.Theme">
+            <summary>
+             Sets and gets the theme styles supported for heatmap. When the theme is set, the styles associated with the theme will be set in the heatmap.
+            </summary>
+            <value>
+            The default value is HeatMapTheme.Material
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.TitleSettings">
+            <summary>
+            Sets and gets the options to customize the title of the heatmap.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.TooltipSettings">
+            <summary>
+            Sets and gets the options for customizing the tooltip of the heatmap.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.Width">
+            <summary>
+            Sets and gets the width of the heatmap. The width of the heatmap accepts pixel or percentage values given in string format.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.XAxis">
+            <summary>
+            Sets and gets the options to configure the horizontal axis.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.YAxis">
+            <summary>
+            Sets and gets the options to configure the vertical axis.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.CellClick">
+            <summary>
+            Triggers when clicking on the heatmap cell.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.CellDoubleClick">
+            <summary>
+            Triggers when performing the double click operation on the cells in the HeatMap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.CellRender">
+            <summary>
+            Triggers before each heatmap cell renders.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.CellSelected">
+            <summary>
+            Triggers when heatmap cell gets selected.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.Created">
+            <summary>
+            Triggers after heatmap is completely rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.LegendRender">
+            <summary>
+            Triggers before the legend is rendered.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.Load">
+            <summary>
+            Triggers before heatmap gets loaded.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.Loaded">
+            <summary>
+            Triggers after heatmap is loaded.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.Resized">
+            <summary>
+            Triggers to notify the resize of the heatmap when the window is resized.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMap.TooltipRender">
+            <summary>
+            Triggers before the tooltip of the heatmap is rendered on the heatmap cell.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapAxisBuilder.Border(Syncfusion.EJ2.HeatMap.HeatMapAxisLabelBorder)">
+            <summary>
+            Set and gets the options to customize the border of the axis labels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapAxisBuilder.EnableTrim(System.Boolean)">
+            <summary>
+            Enables or disables the trimming of the axis labels when the label exceeds maximum length.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapAxisBuilder.Increment(System.Double)">
+            <summary>
+            Specifies the increment for an axis label. When this property is set, the displayed text of the labels will be multiplied with the increment value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapAxisBuilder.Interval(System.Double)">
+            <summary>
+            Specifies the interval for an axis. This properties provides an interval between the axis labels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapAxisBuilder.IntervalType(Syncfusion.EJ2.HeatMap.IntervalType)">
+            <summary>
+            Specifies the type of the interval between the axis labels in date time axis.The available types are,
+             Years: Defines the interval of the axis labels in years.
+             Months: Defines the interval of the axis labels in months.
+             Days: Defines the interval of the axis labels in days.
+             Hours: Defines the interval of the axis labels in hours.
+             Minutes: Defines the interval of the axis labels in minutes.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapAxisBuilder.IsInversed(System.Boolean)">
+            <summary>
+            Enables or disables the axis to be rendered in an inversed manner.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapAxisBuilder.LabelFormat(System.String)">
+            <summary>
+            Used to format the axis label that accepts any global string format like 'C', 'n1', 'P' etc.
+            It also accepts placeholder like '{value}°C' in which value represent the axis label, e.g, 20°C.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapAxisBuilder.LabelIntersectAction(Syncfusion.EJ2.HeatMap.LabelIntersectAction)">
+            <summary>
+            Specifies the actions when the axis labels intersect with each other.The actions available are,
+             None: Shows all the labels.
+             Trim : Trims the label when label text intersects with other labels.
+             Rotate45: Rotates the label to 45 degree when it intersects other labels.
+             MultipleRows: Shows all the labels as multiple rows when it intersects other labels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapAxisBuilder.LabelRotation(System.Double)">
+            <summary>
+            Sets and gets the angle to rotate the axis label.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapAxisBuilder.Labels(System.String[])">
+            <summary>
+            Sets and gets the list of texts to be displayed in an axis as labels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapAxisBuilder.MaxLabelLength(System.Double)">
+            <summary>
+            Specifies the maximum length of the axis labels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapAxisBuilder.Maximum(System.Object)">
+            <summary>
+            Specifies the maximum range of an axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapAxisBuilder.Minimum(System.Object)">
+            <summary>
+            Specifies the minimum range of an axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapAxisBuilder.MultiLevelLabels(System.Collections.Generic.List{Syncfusion.EJ2.HeatMap.HeatMapMultiLevelLabel})">
+            <summary>
+            Sets and gets the options to customize the multi level labels for an axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapAxisBuilder.OpposedPosition(System.Boolean)">
+            <summary>
+            Enables or disables the axis to render in opposed position. If set to true, the axis will render at the opposite side of its default position.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapAxisBuilder.ShowLabelOn(Syncfusion.EJ2.HeatMap.LabelType)">
+            <summary>
+            Specifies the axis label display type for the date time axis. The following are available types,
+             None: Axis labels displayed based on the value type.
+             Years: Displays the axis labels for every year.
+             Months: Displays the axis labels for every month.
+             Days: Displays the axis labels for every day.
+             Hours: Displays the axis labels for every hour.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapAxisBuilder.TextStyle(System.Object)">
+            <summary>
+            Sets and gets the options to customize the axis labels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapAxisBuilder.Title(System.Object)">
+            <summary>
+            Sets and gets the options to customize the title of heatmap axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapAxisBuilder.ValueType(Syncfusion.EJ2.HeatMap.ValueType)">
+            <summary>
+            Specifies the type of data the axis is handling. The available types are,
+             Numeric:  Renders a numeric axis.
+             DateTime: Renders a axis that handles date and time.
+             Category: Renders a axis that renders user provided labels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapAxisLabelBorderBuilder.Color(System.String)">
+            <summary>
+            Sets and gets the color of the border that accepts value in hex value and rgba as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapAxisLabelBorderBuilder.Type(Syncfusion.EJ2.HeatMap.BorderType)">
+            <summary>
+            Specifies the type of the border for the axis labels. The following are the available types.
+             Rectangle
+             Without Top Border
+             Without Top/Bottom Border
+             Without Border
+             Without Bottom Border
+             Brace
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapAxisLabelBorderBuilder.Width(System.Double)">
+            <summary>
+            Specifies the width of the border in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBubbleDataBuilder.Color(System.String)">
+            <summary>
+            Specifies the mapping value to set color from the data source.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBubbleDataBuilder.Size(System.String)">
+            <summary>
+            Specifies the mapping value to set size from the data source.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBubbleSizeBuilder.Maximum(System.String)">
+            <summary>
+            Specifies the maximum radius value of the cell in percentage.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBubbleSizeBuilder.Minimum(System.String)">
+            <summary>
+            Specifies the minimum radius value of the cell in percentage.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.HeatMap.HeatMapBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.AllowSelection(System.Boolean)">
+            <summary>
+            Enable or disable the selection of cells in heatmap.
+            {% codeBlock src='heatmap/allowSelection/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.BackgroundColor(System.String)">
+            <summary>
+            Specifies the background color of the entire heatmap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.CellSettings(Syncfusion.EJ2.HeatMap.HeatMapCellSettings)">
+            <summary>
+            Sets and gets the options to customize the heatmap cells.
+            {% codeBlock src='heatmap/cellSettings/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.DataSource(System.Object)">
+            <summary>
+            Sets and gets the data to visualize in the heatmap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.DataSourceSettings(Syncfusion.EJ2.HeatMap.HeatMapData)">
+            <summary>
+            Sets and gets the options to customize the data mapping for the data in the heatmap.
+            {% codeBlock src='heatmap/dataSourceSettings/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.EnableHtmlSanitizer(System.Boolean)">
+            <summary>
+            Specifies whether to enable the rendering of untrusted HTML values in the HeatMap. If `enableHtmlSanitizer` set to true, the component will sanitize any suspected untrusted strings and scripts before rendering them.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.EnableMultiSelect(System.Boolean)">
+            <summary>
+            Enable or disable the multiple selection of cells in heatmap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.Height(System.String)">
+            <summary>
+            Sets and gets the height of the heatmap. The height of the heatmap accepts pixel or percentage values given in string format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.LegendSettings(Syncfusion.EJ2.HeatMap.HeatMapLegendSettings)">
+            <summary>
+            Sets and gets the options for customizing the legend of the heatmap.
+            {% codeBlock src='heatmap/legendSettings/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.Margin(Syncfusion.EJ2.HeatMap.HeatMapMargin)">
+            <summary>
+            Sets and gets the options to customize left, right, top and bottom margins of the heatmap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.PaletteSettings(Syncfusion.EJ2.HeatMap.HeatMapPaletteSettings)">
+            <summary>
+            Sets and gets the options for customizing the cell color of the heatmap.
+            {% codeBlock src='heatmap/paletteSettings/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.RenderingMode(Syncfusion.EJ2.HeatMap.DrawType)">
+            <summary>
+            Specifies the rendering mode of heatmap. The following are the available rendering modes.
+             SVG - Heatmap is rendered using SVG element.
+             Canvas - Heatmap is rendered using Canvas element.
+             Auto - Automatically switches the rendering mode based on number of records in the data source.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.ShowTooltip(System.Boolean)">
+            <summary>
+            Enable or disable the visibility of the tooltip for heatmap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.Theme(Syncfusion.EJ2.HeatMap.HeatMapTheme)">
+            <summary>
+             Sets and gets the theme styles supported for heatmap. When the theme is set, the styles associated with the theme will be set in the heatmap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.TitleSettings(Syncfusion.EJ2.HeatMap.HeatMapTitle)">
+            <summary>
+            Sets and gets the options to customize the title of the heatmap.
+            {% codeBlock src='heatmap/titleSettings/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.TooltipSettings(Syncfusion.EJ2.HeatMap.HeatMapTooltipSettings)">
+            <summary>
+            Sets and gets the options for customizing the tooltip of the heatmap.
+            {% codeBlock src='heatmap/tooltipSettings/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.Width(System.String)">
+            <summary>
+            Sets and gets the width of the heatmap. The width of the heatmap accepts pixel or percentage values given in string format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.XAxis(Syncfusion.EJ2.HeatMap.HeatMapAxis)">
+            <summary>
+            Sets and gets the options to configure the horizontal axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.YAxis(Syncfusion.EJ2.HeatMap.HeatMapAxis)">
+            <summary>
+            Sets and gets the options to configure the vertical axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.CellClick(System.String)">
+            <summary>
+            Triggers when clicking on the heatmap cell.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.CellDoubleClick(System.String)">
+            <summary>
+            Triggers when performing the double click operation on the cells in the HeatMap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.CellRender(System.String)">
+            <summary>
+            Triggers before each heatmap cell renders.
+            {% codeBlock src='heatmap/cellRender/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.CellSelected(System.String)">
+            <summary>
+            Triggers when heatmap cell gets selected.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.Created(System.String)">
+            <summary>
+            Triggers after heatmap is completely rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.LegendRender(System.String)">
+            <summary>
+            Triggers before the legend is rendered.
+            {% codeBlock src='heatmap/legendRender/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.Load(System.String)">
+            <summary>
+            Triggers before heatmap gets loaded.
+            {% codeBlock src='heatmap/load/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.Loaded(System.String)">
+            <summary>
+            Triggers after heatmap is loaded.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.Resized(System.String)">
+            <summary>
+            Triggers to notify the resize of the heatmap when the window is resized.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapBuilder.TooltipRender(System.String)">
+            <summary>
+            Triggers before the tooltip of the heatmap is rendered on the heatmap cell.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapCellSettingsBuilder.Border(System.Object)">
+            <summary>
+            Sets and gets the options to customize the cell border style.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapCellSettingsBuilder.BubbleSize(Syncfusion.EJ2.HeatMap.HeatMapBubbleSize)">
+            <summary>
+            Specifies the minimum and maximum radius value of the cell in percentage.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapCellSettingsBuilder.BubbleType(Syncfusion.EJ2.HeatMap.BubbleType)">
+            <summary>
+            Specifies the type of the bubble heatmap. The available types are,
+             Size: The bubble heatmap will be rendered in size variations based on the provided data.
+             Color: The bubble heatmap will be rendered in color variations based on the provided data.
+             Sector: The bubble heatmap will be rendered as sectors based on the provided data.
+             SizeAndColor: The bubble heatmap will be rendered in size and color variations based on the provided data.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapCellSettingsBuilder.EnableCellHighlighting(System.Boolean)">
+            <summary>
+            Enable or disable the cell highlighting on mouse hover.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapCellSettingsBuilder.Format(System.String)">
+            <summary>
+            Used to format the label in the heatmap cells.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapCellSettingsBuilder.IsInversedBubbleSize(System.Boolean)">
+            <summary>
+            Enable or disable the bubble to display in inverse when `Size` and `SizeAndColor` bubble types are set.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapCellSettingsBuilder.LabelTemplate(System.String)">
+            <summary>
+            Gets or sets the template that will be used to render custom elements for cell values.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapCellSettingsBuilder.ShowLabel(System.Boolean)">
+            <summary>
+            Enables or disables the visibility of data label over the heatmap cells.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapCellSettingsBuilder.TextStyle(System.Object)">
+            <summary>
+            Sets and gets the options to customize the cell label style.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapCellSettingsBuilder.TileType(Syncfusion.EJ2.HeatMap.CellType)">
+            <summary>
+            Sets and gets the type of the cells in heatmap. The available types are,
+             Rect: Renders the heatmap cells in rectangle shape.
+             Bubble: Renders the heatmap cells in bubble shape.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapDataBuilder.AdaptorType(Syncfusion.EJ2.HeatMap.AdaptorType)">
+            <summary>
+            Specifies the type of the adaptor to process the data set in the heatmap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapDataBuilder.BubbleDataMapping(Syncfusion.EJ2.HeatMap.HeatMapBubbleData)">
+            <summary>
+            Specifies the options to configure the data mapping for size and color bubble types.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapDataBuilder.IsJsonData(System.Boolean)">
+            <summary>
+            Specifies whether the provided data source is a JSON data or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapDataBuilder.ValueMapping(System.String)">
+            <summary>
+            Specifies the field name in the JSON data that maps to the value in the heatmap cell.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapDataBuilder.XDataMapping(System.String)">
+            <summary>
+            Specifies the field name in the JSON data that maps to the labels on the x-axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapDataBuilder.YDataMapping(System.String)">
+            <summary>
+            Specifies the field name in the JSON data that maps to the labels on the y-axis.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.HeatMap.DrawType">
+            <summary>
+            Defines the rendering mode of heatmap. The following are the available rendering modes.
+            SVG - Heatmap is rendered using SVG element.
+            Canvas - Heatmap is rendered using Canvas element.
+            Auto - Automatically switches the rendering mode based on number of records in the data source.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.HeatMap.HeatMapTheme">
+            <summary>
+            Defines the theme of the heatmap.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.HeatMap.IntervalType">
+            <summary>
+            Defines the type of the interval between the axis labels in date time axis.The available types are,
+             years - Defines the interval of the axis labels in years.
+             months - Defines the interval of the axis labels in months.
+             days - Defines the interval of the axis labels in days.
+             hours - Defines the interval of the axis labels in hours.
+             minutes - Defines the interval of the axis labels in minutes.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.HeatMap.LabelIntersectAction">
+            <summary>
+            Defines the actions when the axis labels intersect with each other.The actions available are,
+            None - Shows all the labels.
+            Trim - Trims the label when label text intersects with other labels.
+            Rotate45 - Rotates the label to 45 degree when it intersects other labels.
+            MultipleRows - Shows all the labels as multiple rows when it intersects other labels.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.HeatMap.LabelType">
+            <summary>
+            Specifies the axis label display type for the date time axis. The following are available types,
+             None - Axis labels displayed based on the value type.
+             years - Displays the axis labels for every year.
+             months - Displays the axis labels for every month.
+             days - Displays the axis labels for every day.
+             hours - Displays the axis labels for every hour.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.HeatMap.ValueType">
+            <summary>
+            Defines the type of the data to be handled in the axis. The available types are
+             Numeric -  Renders a numeric axis.
+             DateTime - Renders a axis that handles date and time.
+             Category - Renders a axis that renders user provided labels.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.HeatMap.BorderType">
+            <summary>
+            Defines the type of the border for the axis labels. The following are the available types.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.HeatMap.Alignment">
+            <summary>
+            Defines the alignment in the heatmap. They are,
+             Near - Aligns the element to the left.
+             Center - Aligns the element to the center.
+             Far - Aligns the element to the right.
+            
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.HeatMap.TextOverflow">
+            <summary>
+            Defines the overflow style of the text in heatmap.
+            None - No action is taken when the text overflows.
+            Wrap - Wraps the multi-level labels when the text overflows.
+            Trim - Trims the multi-level labels when the text overflows.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.HeatMap.BubbleType">
+            <summary>
+            Defines the type of the bubble heatmap. The available types are,
+             Size - The bubble heatmap will be rendered in size variations based on the provided data.
+             Color - The bubble heatmap will be rendered in color variations based on the provided data.
+             Sector - Define the bubble type is sector.
+             SizeAndColor - Define the bubble type is sizeandcolor.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.HeatMap.CellType">
+            <summary>
+            Defines the type of the cells in heatmap. The available types are,
+             Rect - Renders the heatmap cells in rectangle shape.
+             Bubble - Renders the heatmap cells in bubble shape.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.HeatMap.ColorGradientMode">
+            <summary>
+            Specifies the color gradient mode in heatmap.
+             Table: The minimum and maximum value colors calculated for overall data.
+             Row: The minimum and maximum value colors calculated for each row of data.
+             Column : The minimum and maximum value colors calculated for each column of data.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.HeatMap.PaletteType">
+            <summary>
+            Defines the style in which the color is to be applied to the cells.
+             Gradient - Renders the heatmap cells with linear gradient colors.
+             Fixed - Renders the heatmap cells with fixed colors.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.HeatMap.LabelDisplayType">
+            <summary>
+            Specifies the display mode for label for smart legend. The available display types are,
+             All:  All the labels in the legend are displayed.
+             Edge: Labels will be displayed only at the edges of the legend.
+             None: No labels are displayed.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.HeatMap.LegendPosition">
+            <summary>
+            the position of the legend.
+            Left - Renders legend at the left of the heatmap.
+            Right - Renders legend at the right of the heatmap.
+            Top - Renders legend at the top of the heatmap.
+            Bottom -Renders legend at the bottom of the heatmap.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.HeatMap.AdaptorType">
+            <summary>
+            Specifies the type of the adaptor to process the data set in the heatmap.
+            Cell - This adaptor type processes the cell type data source.
+            Table - This adaptor type processes the table type data source.
+            None - No adaptor type will be used for the data source.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapFillColorBuilder.MaxColor(System.String)">
+            <summary>
+            Specifies the maximum fill color for cell color range.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapFillColorBuilder.MinColor(System.String)">
+            <summary>
+            Specifies the minimum fill color for cell color range.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapFontBuilder.Color(System.String)">
+            <summary>
+            Specifies the color for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapFontBuilder.FontFamily(System.String)">
+            <summary>
+            Specifies the font family for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapFontBuilder.FontStyle(System.String)">
+            <summary>
+            Specifies the font style for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapFontBuilder.FontWeight(System.String)">
+            <summary>
+            Specifies the font weight for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapFontBuilder.Size(System.String)">
+            <summary>
+            Specifies the font size for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapFontBuilder.TextAlignment(Syncfusion.EJ2.HeatMap.Alignment)">
+            <summary>
+            Specifies the text alignment.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapFontBuilder.TextOverflow(Syncfusion.EJ2.HeatMap.TextOverflow)">
+            <summary>
+            Specifies the overflow style for the text in heatmap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapLegendSettingsBuilder.Alignment(Syncfusion.EJ2.HeatMap.Alignment)">
+            <summary>
+            Specifies the alignment of the legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapLegendSettingsBuilder.EnableSmartLegend(System.Boolean)">
+            <summary>
+            Specifies whether smart legend should be displayed or not when palette type is fixed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapLegendSettingsBuilder.Height(System.String)">
+            <summary>
+            Sets and gets the height of the legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapLegendSettingsBuilder.LabelDisplayType(Syncfusion.EJ2.HeatMap.LabelDisplayType)">
+            <summary>
+            Specifies the display mode for label for smart legend. The available display types are,
+             All: All the labels in the legend are displayed.
+             Edge: Labels will be displayed only at the edges of the legend.
+             None: No labels are displayed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapLegendSettingsBuilder.LabelFormat(System.String)">
+            <summary>
+            Used to format the legend label.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapLegendSettingsBuilder.Position(Syncfusion.EJ2.HeatMap.LegendPosition)">
+            <summary>
+            Sets and gets the position of the legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapLegendSettingsBuilder.ShowGradientPointer(System.Boolean)">
+            <summary>
+            Enables or disables the visibility of the gradient pointer in the gradient legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapLegendSettingsBuilder.ShowLabel(System.Boolean)">
+            <summary>
+            Specifies whether the labels in the legend should be visible or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapLegendSettingsBuilder.TextStyle(System.Object)">
+            <summary>
+            Sets and gets the options to customize the font style of the legend label.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapLegendSettingsBuilder.Title(Syncfusion.EJ2.HeatMap.HeatMapTitle)">
+            <summary>
+            Sets and gets the options to customize the title of the legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapLegendSettingsBuilder.ToggleVisibility(System.Boolean)">
+            <summary>
+            Enables or disables the toggle visibility of heatmap cells based on legend item selection.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapLegendSettingsBuilder.Visible(System.Boolean)">
+            <summary>
+            Specifies whether the legend should be visible or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapLegendSettingsBuilder.Width(System.String)">
+            <summary>
+            Sets and gets the width of the legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapMarginBuilder.Bottom(System.Double)">
+            <summary>
+            Specifies the bottom margin in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapMarginBuilder.Left(System.Double)">
+            <summary>
+            Specifies the left margin in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapMarginBuilder.Right(System.Double)">
+            <summary>
+            Specifies the right margin in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapMarginBuilder.Top(System.Double)">
+            <summary>
+            Specifies the top margin in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapMultiLevelLabelBuilder.Alignment(Syncfusion.EJ2.HeatMap.Alignment)">
+            <summary>
+            Specifies the position of the multi-level labels. The available positions are,
+             Near: Places the multi-level labels at left end of the available space.
+             Center: Places the multi-level labels at center of the available space.
+             Far: Places the multi-level labels at right end of the available space.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapMultiLevelLabelBuilder.Border(System.Object)">
+            <summary>
+            Sets and gets the options to customize the border of the multi-level labels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapMultiLevelLabelBuilder.Categories(System.Object)">
+            <summary>
+            Sets and gets the options to configure the multi-level labels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapMultiLevelLabelBuilder.Overflow(Syncfusion.EJ2.HeatMap.TextOverflow)">
+            <summary>
+            Sets and gets the overflow style of the multi-level labels. The available types are,
+             None: No action is taken when the text overflows.
+             Wrap: Wraps the multi-level labels when the text overflows.
+             Trim: Trims the multi-level labels when the text overflows.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapMultiLevelLabelBuilder.TextStyle(System.Object)">
+            <summary>
+            Sets and gets the options to customize the text of the multi-level labels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapPaletteBuilder.Color(System.String)">
+            <summary>
+            Sets and gets the color for a palette.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapPaletteBuilder.EndValue(System.Double)">
+            <summary>
+            Sets and gets the end value in the heatmap data to set the palette color.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapPaletteBuilder.Label(System.String)">
+            <summary>
+            Sets and gets the label to be set in the corresponding legend for the palette color.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapPaletteBuilder.MaxColor(System.String)">
+            <summary>
+            Sets and gets the maximum color for color range in a palette.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapPaletteBuilder.MinColor(System.String)">
+            <summary>
+            Sets and gets the minimum color for color range in a palette.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapPaletteBuilder.StartValue(System.Double)">
+            <summary>
+            Sets and gets the start value in the heatmap data to set the palette color.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapPaletteBuilder.Value(System.Double)">
+            <summary>
+            Sets and gets the value in the heatmap data to set the palette color.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapPaletteSettingsBuilder.ColorGradientMode(Syncfusion.EJ2.HeatMap.ColorGradientMode)">
+            <summary>
+            Specifies the color gradient mode in heatmap. This property is used to set the minimum and maximum values for colors based on row and column.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapPaletteSettingsBuilder.EmptyPointColor(System.String)">
+            <summary>
+            Specifies the color for the empty points in heatmap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapPaletteSettingsBuilder.FillColor(Syncfusion.EJ2.HeatMap.HeatMapFillColor)">
+            <summary>
+            Specifies the options to set fill colors.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapPaletteSettingsBuilder.Palette(System.Collections.Generic.List{Syncfusion.EJ2.HeatMap.HeatMapPalette})">
+            <summary>
+            Sets and gets the color palette collection for heatmap cell.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapPaletteSettingsBuilder.Type(Syncfusion.EJ2.HeatMap.PaletteType)">
+            <summary>
+            Specifies the style in which the color is to be applied to the cells.
+             Gradient - Renders the heatmap cells with linear gradient colors.
+             Fixed - Renders the heatmap cells with fixed colors.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapTitleBuilder.Text(System.String)">
+            <summary>
+            Sets and gets the text for the title.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapTitleBuilder.TextStyle(System.Object)">
+            <summary>
+            Sets and gets the options to customize the text of the title.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapTooltipBorderBuilder.Color(System.String)">
+            <summary>
+            Specifies the color of the border that accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapTooltipBorderBuilder.Width(System.Double)">
+            <summary>
+            Sets and gets the width of the border in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapTooltipSettingsBuilder.Border(Syncfusion.EJ2.HeatMap.HeatMapTooltipBorder)">
+            <summary>
+            Sets and gets the options to customize the cell border style.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapTooltipSettingsBuilder.Fill(System.String)">
+            <summary>
+            Specifies the color to be applied to the tooltip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapTooltipSettingsBuilder.Template(System.String)">
+            <summary>
+            Sets and gets the custom template to format the tooltip content.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapTooltipSettingsBuilder.TextStyle(Syncfusion.EJ2.HeatMap.HeatMapFont)">
+            <summary>
+            Sets and gets the options to customize the cell label style.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapLegendSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapLegendSettings.Alignment">
+            <summary>
+            Specifies the alignment of the legend.
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.HeatMap.Alignment.Center
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapLegendSettings.EnableSmartLegend">
+            <summary>
+            Specifies whether smart legend should be displayed or not when palette type is fixed.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapLegendSettings.Height">
+            <summary>
+            Sets and gets the height of the legend.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapLegendSettings.LabelDisplayType">
+            <summary>
+            Specifies the display mode for label for smart legend. The available display types are,
+             All: All the labels in the legend are displayed.
+             Edge: Labels will be displayed only at the edges of the legend.
+             None: No labels are displayed.
+            </summary>
+            <value>
+            The default value is LabelDisplayType.All
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapLegendSettings.LabelFormat">
+            <summary>
+            Used to format the legend label.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapLegendSettings.Position">
+            <summary>
+            Sets and gets the position of the legend.
+            </summary>
+            <value>
+            The default value is LegendPosition.Right
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapLegendSettings.ShowGradientPointer">
+            <summary>
+            Enables or disables the visibility of the gradient pointer in the gradient legend.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapLegendSettings.ShowLabel">
+            <summary>
+            Specifies whether the labels in the legend should be visible or not.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapLegendSettings.TextStyle">
+            <summary>
+            Sets and gets the options to customize the font style of the legend label.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapLegendSettings.Title">
+            <summary>
+            Sets and gets the options to customize the title of the legend.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapLegendSettings.ToggleVisibility">
+            <summary>
+            Enables or disables the toggle visibility of heatmap cells based on legend item selection.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapLegendSettings.Visible">
+            <summary>
+            Specifies whether the legend should be visible or not.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapLegendSettings.Width">
+            <summary>
+            Sets and gets the width of the legend.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapLegendSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapLegendSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapMargin.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapMargin.Bottom">
+            <summary>
+            Specifies the bottom margin in pixels.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapMargin.Left">
+            <summary>
+            Specifies the left margin in pixels.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapMargin.Right">
+            <summary>
+            Specifies the right margin in pixels.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapMargin.Top">
+            <summary>
+            Specifies the top margin in pixels.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapMargin.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapMargin.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapMultiLevelLabel.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapMultiLevelLabel.Alignment">
+            <summary>
+            Specifies the position of the multi-level labels. The available positions are,
+             Near: Places the multi-level labels at left end of the available space.
+             Center: Places the multi-level labels at center of the available space.
+             Far: Places the multi-level labels at right end of the available space.
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.HeatMap.Alignment.Center
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapMultiLevelLabel.Border">
+            <summary>
+            Sets and gets the options to customize the border of the multi-level labels.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapMultiLevelLabel.Categories">
+            <summary>
+            Sets and gets the options to configure the multi-level labels.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapMultiLevelLabel.Overflow">
+            <summary>
+            Sets and gets the overflow style of the multi-level labels. The available types are,
+             None: No action is taken when the text overflows.
+             Wrap: Wraps the multi-level labels when the text overflows.
+             Trim: Trims the multi-level labels when the text overflows.
+            </summary>
+            <value>
+            The default value is TextOverflow.Wrap
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapMultiLevelLabel.TextStyle">
+            <summary>
+            Sets and gets the options to customize the text of the multi-level labels.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapMultiLevelLabels.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapMultiLevelLabels.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapMultiLevelLabels.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapPalette.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapPalette.Color">
+            <summary>
+            Sets and gets the color for a palette.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapPalette.EndValue">
+            <summary>
+            Sets and gets the end value in the heatmap data to set the palette color.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapPalette.Label">
+            <summary>
+            Sets and gets the label to be set in the corresponding legend for the palette color.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapPalette.MaxColor">
+            <summary>
+            Sets and gets the maximum color for color range in a palette.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapPalette.MinColor">
+            <summary>
+            Sets and gets the minimum color for color range in a palette.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapPalette.StartValue">
+            <summary>
+            Sets and gets the start value in the heatmap data to set the palette color.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapPalette.Value">
+            <summary>
+            Sets and gets the value in the heatmap data to set the palette color.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapPalettes.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMap.HeatMapPalettes.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapPalettes.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapPaletteSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapPaletteSettings.ColorGradientMode">
+            <summary>
+            Specifies the color gradient mode in heatmap. This property is used to set the minimum and maximum values for colors based on row and column.
+            </summary>
+            <value>
+            The default value is ColorGradientMode.Table
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapPaletteSettings.EmptyPointColor">
+            <summary>
+            Specifies the color for the empty points in heatmap.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapPaletteSettings.FillColor">
+            <summary>
+            Specifies the options to set fill colors.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapPaletteSettings.Palette">
+            <summary>
+            Sets and gets the color palette collection for heatmap cell.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapPaletteSettings.Type">
+            <summary>
+            Specifies the style in which the color is to be applied to the cells.
+             Gradient - Renders the heatmap cells with linear gradient colors.
+             Fixed - Renders the heatmap cells with fixed colors.
+            </summary>
+            <value>
+            The default value is PaletteType.Gradient
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapPaletteSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapPaletteSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapTitle.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapTitle.Text">
+            <summary>
+            Sets and gets the text for the title.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapTitle.TextStyle">
+            <summary>
+            Sets and gets the options to customize the text of the title.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapTitle.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapTitle.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapTooltipBorder.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapTooltipBorder.Color">
+            <summary>
+            Specifies the color of the border that accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapTooltipBorder.Width">
+            <summary>
+            Sets and gets the width of the border in pixels.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapTooltipBorder.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapTooltipBorder.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapTooltipSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapTooltipSettings.Border">
+            <summary>
+            Sets and gets the options to customize the cell border style.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapTooltipSettings.Fill">
+            <summary>
+            Specifies the color to be applied to the tooltip.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapTooltipSettings.Template">
+            <summary>
+            Sets and gets the custom template to format the tooltip content.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapTooltipSettings.TextStyle">
+            <summary>
+            Sets and gets the options to customize the cell label style.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapTooltipSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.HeatMap.HeatMapTooltipSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="T:Syncfusion.EJ2.EJ2">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.HeatMap(System.String)">
+            <summary>
+             Represents the Angular HeatMap component.  This is used to customize the properties of the heatmap in order to visualize two-dimensional data, with values represented by gradient or solid color variations. 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.HeatMap(System.String,Syncfusion.EJ2.HeatMap.HeatMap)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.HeatMap(System.String,Syncfusion.EJ2.HeatMap.HeatMap,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.HeatMapExtensions">
+            <summary>
+            Extension methods for HeatMap components.
+            Resolves Html.EJS().X() calls after the project split by targeting EJ2Base,
+            which EJ2For&lt;TModel&gt; inherits — no view changes required.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMapExtensions.HeatMap(Syncfusion.EJ2.EJ2Base,System.String)">
+            <summary>HeatMap component — id only.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMapExtensions.HeatMap(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.HeatMap.HeatMap)">
+            <summary>HeatMap component — id + Model.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.HeatMapExtensions.HeatMap(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.HeatMap.HeatMap,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>HeatMap component — id + Model + htmlAttr.</summary>
+        </member>
+    </members>
+</doc>
