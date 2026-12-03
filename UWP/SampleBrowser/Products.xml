@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<SampleBrowser>
+<Assemblies Prefix="Syncfusion.SampleBrowser.UWP" QualifiedInfo="Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" ConfigurationFile="SamplesConfiguration">
+  <Assembly Name="SfChart" />
+  <Assembly Name="SfChart3D" />
+  <Assembly Name="SfRangeNavigator" />
+  <Assembly Name="SfSparkline" />
+  <Assembly Name="SfSunburstChart" />
+  <Assembly Name="SfSmithChart" />
+  <Assembly Name="BulletGraph" />
+  <Assembly Name="HeatMap" />
+  <Assembly Name="Gauge" />
+  <Assembly Name="Maps" />
+  <Assembly Name="Barcode" />
+  <Assembly Name="PivotGauge" />
+  <Assembly Name="PivotChart" />
+  <Assembly Name="TreeMap" />
+</Assemblies>
+</SampleBrowser>

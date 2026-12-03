@@ -1,0 +1,44 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AssemblyName>ChartExport</AssemblyName>
+    <RootNamespace>ChartExport</RootNamespace>
+    <DefineConstants>NETCORE</DefineConstants>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Syncfusion.Chart.Base">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net10.0-windows\Syncfusion.Chart.Base.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Chart.Windows">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net10.0-windows\Syncfusion.Chart.Windows.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Compression.Base">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net10.0-windows\Syncfusion.Compression.Base.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.DocIO.Base ">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net10.0-windows\Syncfusion.DocIO.Base.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Grid.Windows ">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net10.0-windows\Syncfusion.Grid.Windows.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Pdf.Base ">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net10.0-windows\Syncfusion.Pdf.Base.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Shared.Base">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net10.0-windows\Syncfusion.Shared.Base.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.XlsIO.Base ">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net10.0-windows\Syncfusion.XlsIO.Base.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Licensing">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net10.0-windows\Syncfusion.Licensing.dll</HintPath>
+    </Reference>
+	<Reference Include="Syncfusion.Markdown">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net10.0-windows\Syncfusion.Markdown.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

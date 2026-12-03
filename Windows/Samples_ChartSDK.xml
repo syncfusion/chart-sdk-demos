@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Products>
+  
+<!--Region showcase-->
+  <ShowcaseSample Name="Patient Monitor" SourcePath="showcase\PatientMonitoringDemo\CS" RowSpan="2" ImagePath="showcase\patientmonitor.png" IsNETCoreSupported="True"/>
+  <ShowcaseSample Name="Weather Analysis" SourcePath="showcase\Weather Analysis Demo\CS" RowSpan="2" ImagePath="showcase\weather.png" IsNETCoreSupported="True"/>
+  <ShowcaseSample Name="Pivot Customization" SourcePath="showcase\Pivot Customization Demo\CS" RowSpan="1" ImagePath="showcase\PivotCustomization.png" IsNETCoreSupported="True"/> 
+  <ShowcaseSample Name="Sales Analysis" SourcePath="showcase\Sales Analysis Demo\CS" RowSpan="2" ImagePath="showcase\sales.png" IsNETCoreSupported="True"/>
+<!--End of Region showcase-->
+
+
+<!--Region Chart-->
+  <Product Name="Chart" Category="Data Visualization" EnableSecondLevel="True">
+    <Sample Name="Getting Started" Category="Getting Started" SourcePath="chart\Getting Started" IsNETCoreSupported="True" ImagePath="chart\Images\GettingStarted.png"/>
+
+    <Sample Name="Line" Category="Series Types" SourcePath="chart\Chart Types\Line Charts" IsNETCoreSupported="True" ImagePath="chart\Images\Line.png"/>
+    <Sample Name="Area" Category="Series Types" SourcePath="chart\Chart Types\Area Charts" IsNETCoreSupported="True" ImagePath="chart\Images\Area.png"/>
+    <Sample Name="Column" Category="Series Types" SourcePath="chart\Chart Types\Column Charts" IsNETCoreSupported="True" ImagePath="chart\Images\Column.png"/>
+    <Sample Name="Bar" Category="Series Types" SourcePath="chart\Chart Types\Bar Charts" IsNETCoreSupported="True" ImagePath="chart\Images\Bar.png"/>
+    <Sample Name="Financial Series" Category="Series Types" SourcePath="chart\Chart Types\Financial Charts" IsNETCoreSupported="True" ImagePath="chart\Images\Financial.png"/>
+    <Sample Name="Pie" Category="Series Types" SourcePath="chart\Chart Types\Pie Chart" IsNETCoreSupported="True" ImagePath="chart\Images\Pie.png"/>
+    <Sample Name="Pyramid and Funnel" Category="Series Types" SourcePath="chart\Chart Types\Pyramid and Funnel Charts" IsNETCoreSupported="True" ImagePath="chart\Images\Funnel.png"/>
+    <Sample Name="Polar and Radar" Category="Series Types" SourcePath="chart\Chart Types\Polar and Radar Charts" IsNETCoreSupported="True" ImagePath="chart\Images\Polar.png"/>
+    <Sample Name="Bubble and Scatter" Category="Series Types" SourcePath="chart\Chart Types\Bubble and Scatter Charts" IsNETCoreSupported="True" ImagePath="chart\Images\Bubble.png"/>
+    <Sample Name="Gantt" Category="Series Types" SourcePath="chart\Chart Types\Gantt Chart" IsNETCoreSupported="True" ImagePath="chart\Images\Gantt.png"/>
+    <Sample Name="Heatmap" Category="Series Types" SourcePath="chart\Chart Types\Heat Map Chart" IsNETCoreSupported="True" ImagePath="chart\Images\Heat.png"/>
+    <Sample Name="Histogram" Category="Series Types" SourcePath="chart\Chart Types\Histogram Chart" IsNETCoreSupported="True" ImagePath="chart\Images\Histogram.png"/>
+    <Sample Name="Tornado" Category="Series Types" SourcePath="chart\Chart Types\Tornado Chart" IsNETCoreSupported="True" ImagePath="chart\Images\Tornado.png"/>
+    <Sample Name="Range Area" Category="Series Types" SourcePath="chart\Chart Types\Range Area Chart" IsNETCoreSupported="True" ImagePath="chart\Images\RangeArea.png"/>
+    <Sample Name="Box and Whisker" Category="Series Types" SourcePath="chart\Chart Types\Box-and-Whisker Chart" IsNETCoreSupported="True" ImagePath="chart\Images\Box.png"/>
+    <Sample Name="Error Bar" Category="Series Types" SourcePath="chart\Chart Types\Error Bar Chart" IsNETCoreSupported="True" ImagePath="chart\Images\Error Bar.png"/>
+    <Sample Name="Stacked 100" Category="Series Types" SourcePath="chart\Chart Types\Stacked 100 Charts" IsNETCoreSupported="True" ImagePath="chart\Images\Stacked.png"/>
+    <Sample Name="Stock and Volume" Category="Series Types" SourcePath="chart\Chart Types\Stock-and-Volume Chart" IsNETCoreSupported="True" ImagePath="chart\Images\Stock.png"/>
+    <Sample Name="Combination of Series" Category="Series Types" SourcePath="chart\Chart Types\Combination Chart" IsNETCoreSupported="True" ImagePath="chart\Images\Combination.png"/>
+    <Sample Name="Multiple Pie" Category="Series Types" SourcePath="chart\Custom Charts\Multiple Pie Chart" IsNETCoreSupported="True" ImagePath="chart\Images\MultiplePie.png"/>
+    <Sample Name="Pareto" Category="Series Types" SourcePath="chart\Custom Charts\Pareto Chart" IsNETCoreSupported="True" ImagePath="chart\Images\Pareto.png"/>
+
+    <Sample Name="Categorical Axis" Category="Chart Axes"  SourcePath="chart\Chart Axes\Categorical Axis" IsNETCoreSupported="True" ImagePath="chart\Images\Category.png"/>
+    <Sample Name="DateTime Axis" Category="Chart Axes" SourcePath="chart\Date Time Chart\Chart Label Hierarchy" IsNETCoreSupported="True" ImagePath="chart\Images\Hierarchy.png"/>
+    <Sample Name="Multiple Axes" Category="Chart Axes" SourcePath="chart\Chart Axes\Chart Multiple Axes" IsNETCoreSupported="True" ImagePath="chart\Images\multipleAxes.png"/>
+    <Sample Name="Multiple Axes Layout" Category="Chart Axes" SourcePath="chart\Chart Axes\Multiple Axes Layout" IsNETCoreSupported="True" ImagePath="chart\Images\axisLayout.png"/>
+    <Sample Name="Custom Axis Origin" Category="Chart Axes" SourcePath="chart\Chart Axes\Chart Custom Axis Origin" IsNETCoreSupported="True" ImagePath="chart\Images\Origin.png"/>
+    <Sample Name="Axis Crossing" Category="Chart Axes" SourcePath="chart\Chart Axes\Axis Crossing" IsNETCoreSupported="True" ImagePath="chart\Images\Crossing.png"/>
+    <Sample Name="Axis Breaks" Category="Chart Axes" SourcePath="chart\Chart Axes\Chart Breaks" IsNETCoreSupported="True" ImagePath="chart\Images\Break.png"/>
+    <Sample Name="Axis Customization" Category="Chart Axes" SourcePath="chart\Chart Axes\Chart Axis Customization" IsNETCoreSupported="True" ImagePath="chart\Images\Customization.png"/>
+	  <Sample Name="Multi-level Labels" Category="Chart Axes" SourcePath="chart\Chart Axes\Multi Level Labels" IsNETCoreSupported="True" ImagePath="chart\Images\Multi-level.png"/>
+    <Sample Name="Label Customization" Category="Chart Axes" SourcePath="chart\Chart Axes\Chart Labels Customization" IsNETCoreSupported="True" ImagePath="chart\Images\labelCustomization.png"/>
+    <Sample Name="Label Position" Category="Chart Axes" SourcePath="chart\Chart Axes\Axes Label Position" IsNETCoreSupported="True" ImagePath="chart\Images\AxisLabel.png"/>
+    <Sample Name="Label Formatting" Category="Chart Axes" SourcePath="chart\Chart Axes\Chart Grouping Labels" IsNETCoreSupported="True" ImagePath="chart\Images\Labels.png"/>
+    <Sample Name="Tick Mark Customization" Category="Chart Axes" SourcePath="chart\Chart Axes\Chart Tick Marks" IsNETCoreSupported="True" ImagePath="chart\Images\Marks.png"/>
+    <Sample Name="Striplines" Category="Chart Axes" SourcePath="chart\Chart Axes\Chart Strip Line" IsNETCoreSupported="True" ImagePath="chart\Images\stripLine.png"/>
+
+    <Sample Name="Legend" Category="Legend" SourcePath="chart\Chart Title and Legends\Chart Legend" IsNETCoreSupported="True" ImagePath="chart\Images\Legend.png"/>
+    <Sample Name="Custom Legends" Category="Legend" SourcePath="chart\Chart Title and Legends\Multiple Chart Legends" IsNETCoreSupported="True" ImagePath="chart\Images\MultiLegend.png"/>
+
+    <Sample Name="Appearance" Category="Chart Customization" SourcePath="chart\Chart Appearance\Chart Appearance" IsNETCoreSupported="True" ImagePath="chart\Images\Appearance.png"/>
+    <Sample Name="Borders" Category="Chart Customization" SourcePath="chart\Chart Appearance\Chart Borders" IsNETCoreSupported="True" ImagePath="chart\Images\Borders.png"/>
+    <Sample Name="Skins" Category="Chart Customization" SourcePath="chart\Chart Appearance\Chart Skins" IsNETCoreSupported="True" ImagePath="chart\Images\Skins.png"/>
+    <Sample Name="Loading from Template" Category="Chart Customization" SourcePath="chart\Chart Appearance\Chart Template" IsNETCoreSupported="True" ImagePath="chart\Images\Template.png"/>
+    <Sample Name="Watermark" Category="Chart Customization" SourcePath="chart\Chart Appearance\Chart Watermark" IsNETCoreSupported="True" ImagePath="chart\Images\Watermark.png"/>
+    <Sample Name="Interlaced Grid" Category="Chart Customization" SourcePath="chart\Chart Appearance\Interlaced Grid" IsNETCoreSupported="True" ImagePath="chart\Images\Grid.png"/>
+    <Sample Name="Custom Point Drawing" Category="Chart Customization" SourcePath="chart\Chart Appearance\Chart Custom Drawing" IsNETCoreSupported="True" ImagePath="chart\Images\Custom.png"/>
+    <Sample Name="Dividing Chart Area" Category="Chart Customization" SourcePath="chart\Chart Appearance\Chart Divide Area" IsNETCoreSupported="True" ImagePath="chart\Images\Divide.png"/>
+    <Sample Name="Title Customization" Category="Chart Customization" SourcePath="chart\Chart Title and Legends\Multiple Chart Titles" IsNETCoreSupported="True" ImagePath="chart\Images\multiTitle.png"/>
+
+    <Sample Name="Smart Labels" Category="Series Customization" SourcePath="chart\Chart Styles\Chart Smart Labels" IsNETCoreSupported="True" ImagePath="chart\Images\smartLabels.png"/>
+    <Sample Name="Symbols" Category="Series Customization" SourcePath="chart\Chart Series\Chart Symbols" IsNETCoreSupported="True" ImagePath="chart\Images\Symbol.png"/>
+    <Sample Name="Trendlines" Category="Series Customization" SourcePath="chart\Chart Series\Chart Trendline" IsNETCoreSupported="True" ImagePath="chart\Images\Trendline.png"/>
+    <Sample Name="Custom Points" Category="Series Customization" SourcePath="chart\Chart Series\Chart Custom Points" IsNETCoreSupported="True" ImagePath="chart\Images\customPoint.png"/>
+    <Sample Name="Styles Customization" Category="Series Customization" SourcePath="chart\Chart Styles\Chart Styles Customization" IsNETCoreSupported="True" ImagePath="chart\Images\styleCustomization.png"/>
+    <Sample Name="Custom Series Model" Category="Series Customization" SourcePath="chart\Chart Series\Chart Series Model" IsNETCoreSupported="True" ImagePath="chart\Images\model.png"/>
+    <Sample Name="Point Collection Methods" Category="Series Customization" SourcePath="chart\Chart Series\Chart Point Collection Methods" IsNETCoreSupported="True" ImagePath="chart\Images\Collection.png"/>
+
+    <Sample Name="Data from DataSet" Category="Data Binding" SourcePath="chart\Date Time Chart\Dates in DataSet" IsNETCoreSupported="True" ImagePath="chart\Images\Dataset.png"/>
+    <Sample Name="Binding Data to Axis Labels" Category="Data Binding" SourcePath="chart\Data Binding\Axis Label Binding" IsNETCoreSupported="True" ImagePath="chart\Images\labelBinding.png"/>
+    <Sample Name="Binding Data from Collection" Category="Data Binding" SourcePath="chart\Data Binding\Custom Collections" IsNETCoreSupported="True" ImagePath="chart\Images\CustomCollection.png"/>
+    <Sample Name="Huge Datasource" Category="Data Binding" SourcePath="chart\Data Binding\Chart with Huge DataSource" IsNETCoreSupported="True" ImagePath="chart\Images\DataSource.png"/>
+    <Sample Name="Multiple Charts with Huge Datasource" Category="Data Binding" SourcePath="chart\Data Binding\Huge Data in Multi-Chart" IsNETCoreSupported="True" ImagePath="chart\Images\Huge Data.png"/>
+    <Sample Name="Custom Data Binding Model" Category="Data Binding" SourcePath="chart\Data Binding\Filtered Data" IsNETCoreSupported="True" ImagePath="chart\Images\Filtered.png"/>
+   	<Sample Name="Filtered Data" Category="Data Binding" SourcePath="chart\Data Binding\Chart Grouping" IsNETCoreSupported="True" ImagePath="chart\Images\Grouping.png"/>
+
+    <Sample Name="Zooming and Scrolling" Category="User Interaction"  SourcePath="chart\Zoom and Scrolling" IsNETCoreSupported="True" ImagePath="chart\Images\zoom.png"/>
+    <Sample Name="Trackball" Category="User Interaction" SourcePath="chart\User Interaction\Chart Trackball" IsNETCoreSupported="True" ImagePath="chart\Images\trackball.png"/>
+	  <Sample Name="Crosshair" Category="User Interaction" SourcePath="chart\User Interaction\Chart Crosshair" IsNETCoreSupported="True" ImagePath="chart\Images\trackball.png"/>
+	  <Sample Name="Interactive Cursor" Category="User Interaction" SourcePath="chart\User Interaction\Chart Interactive Cursor" IsNETCoreSupported="True" ImagePath="chart\Images\interactive.png"/>
+    <Sample Name="Auto Highlight" Category="User Interaction" SourcePath="chart\User Interaction\Chart Auto Highlight" IsNETCoreSupported="True" ImagePath="chart\Images\highlight.png"/>
+    <Sample Name="Series Highlight" Category="User Interaction" SourcePath="chart\User Interaction\Chart Series Highlight" IsNETCoreSupported="True" ImagePath="chart\Images\seriesHighlight.png"/>
+    <Sample Name="Toolbar" Category="User Interaction" SourcePath="chart\User Interaction\Chart Toolbar" IsNETCoreSupported="True" ImagePath="chart\Images\toolbar.png"/>
+    <Sample Name="Callout Labels" Category="User Interaction" SourcePath="chart\User Interaction\Chart Callout" IsNETCoreSupported="True" ImagePath="chart\Images\Callout.png"/>
+    <Sample Name="Tooltip" Category="User Interaction" SourcePath="chart\User Interaction\Chart ToolTips" IsNETCoreSupported="True" ImagePath="chart\Images\FancyTooltips.png"/>
+    <Sample Name="Axis Label Tooltip" Category="User Interaction" SourcePath="chart\User Interaction\ChartAxisLabel Tooltip" IsNETCoreSupported="True" ImagePath="chart\Images\axisTooltip.png"/>
+    <Sample Name="Region Events" Category="User Interaction" SourcePath="chart\User Interaction\Chart Region Events" IsNETCoreSupported="True" ImagePath="chart\Images\events.png"/>
+    <Sample Name="Drilldown" Category="User Interaction" SourcePath="chart\User Interaction\Chart Drill Down" IsNETCoreSupported="True" ImagePath="chart\Images\drill.png"/>
+    <Sample Name="Drag and Drop" Category="User Interaction" SourcePath="chart\User Interaction\Chart Drag and Drop" IsNETCoreSupported="True" ImagePath="chart\Images\Drag.png"/>
+    <Sample Name="Point Methods" Category="User Interaction" SourcePath="chart\User Interaction\Chart Point" IsNETCoreSupported="True" ImagePath="chart\Images\point.png"/>
+    <Sample Name="Serialization" Category="User Interaction" SourcePath="chart\User Interaction\ChartSerialization" IsNETCoreSupported="True" ImagePath="chart\Images\Serialization.png"/>
+
+    <Sample Name="From Database" Category="Importing Data" SourcePath="chart\Import\Data from Database" IsNETCoreSupported="True" ImagePath="chart\Images\DataSource.png"/>
+    <Sample Name="From Excel" Category="Importing Data" SourcePath="chart\Import\Data from Excel" IsNETCoreSupported="True" ImagePath="chart\Images\Excel.png"/>
+    <Sample Name="From XML" Category="Importing Data" SourcePath="chart\Import\Data from XML" IsNETCoreSupported="True" ImagePath="chart\Images\XML.png"/>
+    <Sample Name="From CSV" Category="Importing Data" SourcePath="chart\Import\Data from CSV" IsNETCoreSupported="True" ImagePath="chart\Images\CSV.png"/>
+    <Sample Name="From Custom Model" Category="Importing Data" SourcePath="chart\Import\Data from an Indexed Model" IsNETCoreSupported="True" ImagePath="chart\Images\Indexed.png"/>
+    <Sample Name="From Array" Category="Importing Data" SourcePath="chart\Import\Data from an Array" IsNETCoreSupported="True" ImagePath="chart\Images\Array.png"/>
+
+    <Sample Name="Exporting" Category="Exporting and Printing" SourcePath="chart\Chart Export Data" IsNETCoreSupported="True" ImagePath="chart\Images\Export.png"/>
+    <Sample Name="Printing" Category="Exporting and Printing" SourcePath="chart\Print\Chart Print" IsNETCoreSupported="True" ImagePath="chart\Images\Print.png"/>
+    <Sample Name="Printing in Multiple Pages" Category="Exporting and Printing" SourcePath="chart\Print\MultiPage Printing" IsNETCoreSupported="True" ImagePath="chart\Images\MultiPage.png"/>
+
+    <Sample Name="Localization" Category="Localization and RTL" SourcePath="chart\Culture Localization" IsNETCoreSupported="True" ImagePath="chart\Images\Localization.png"/>
+    <Sample Name="Right-to-Left Support" Category="Localization and RTL" SourcePath="chart\Chart Styles\Right-to-Left Support" IsNETCoreSupported="True" ImagePath="chart\Images\Right-To-Left.png"/>
+
+    <Sample Name="Real Time Scenario" Category="Real Time Charts" SourcePath="chart\Real Time\Chart Real Time" IsNETCoreSupported="True" ImagePath="chart\Images\RealTime.png"/>
+    <Sample Name="Real Time Scenario using Thread" Category="Real Time Charts" SourcePath="chart\Real Time\Chart RealTime With Thread" IsNETCoreSupported="True" ImagePath="chart\Images\Thread.png"/>
+    <Sample Name="Recorder Application" Category="Real Time Charts" SourcePath="chart\Real Time\Chart Recorder" IsNETCoreSupported="True" ImagePath="chart\Images\Recorder.png"/>
+
+    <Sample Name="Statistical Formulas" Category="Statistical Analytics" SourcePath="chart\Statistical Analysis\Chart Statistical Formulas" IsNETCoreSupported="True" ImagePath="chart\Images\statistical.png"/>
+    <Sample Name="Utility Functions" Category="Statistical Analytics" SourcePath="chart\Statistical Analysis\Chart Utility Functions" IsNETCoreSupported="True" ImagePath="chart\Images\Utility.png"/>
+
+    <Sample Name="Embedding Custom Control" Category="Embedding Custom Control" SourcePath="chart\Embed Custom Control" IsNETCoreSupported="True" ImagePath="chart\Images\Embed.png"/>
+  </Product>
+
+  <Product Name="Sparkline" Category="Data Visualization" EnableSecondLevel="True">
+    <Sample Name="Getting Started" Category="Getting Started" SourcePath="chart\SparklineChart\SparklineTypes" ImagePath="chart\Images\sparklinetypes.png" IsNETCoreSupported="True" />
+    <Sample Name="Customization" Category="Customization" SourcePath="chart\SparklineChart\SparklineControl" ImagePath="chart\Images\sparkline.png" IsNETCoreSupported="True" />
+    <Sample Name="Sparkline with Grid" Category="Customization" SourcePath="chart\SparklineChart\SparklinesWithGrid" ImagePath="chart\Images\sparkgrid.png" IsNETCoreSupported="True" />
+  </Product>
+  
+  <Product Name="Pivot Chart" Category="Data Visualization" EnableSecondLevel="True">
+    <Sample Name="Getting Started" Category="Getting Started" IsNETCoreSupported="True"
+            SourcePath="pivotchart\Getting Started\Getting Started Demo" ImagePath="pivotchart\Getting Started\PivotChart Demo\Images\image.png"/>
+    <Sample Name="Chart Types" Category="Chart Types" IsNETCoreSupported="True"
+            SourcePath="pivotchart\Chart Types\Chart Types Demo" ImagePath="pivotchart\Chart Types\PivotChartTypes Demo\Images\pivotcharttypes.png"/>
+    <Sample Name="Customization" Category="Appearance" IsNETCoreSupported="True"
+            SourcePath="pivotchart\Appearance\Customization Demo" ImagePath="pivotchart\Appearance\PivotChartStyles Demo\Images\image.png"/>
+    <Sample Name="Visual Styles" Category="Appearance" IsNETCoreSupported="True"
+            SourcePath="pivotchart\Appearance\Visual Styles Demo" ImagePath="pivotchart\Appearance\PivotChartStyles Demo\Images\image.png"/>
+    <Sample Name="Data Binding" Category="Data Binding" IsNETCoreSupported="True"
+            SourcePath="pivotchart\Data Binding\Data Binding Demo" ImagePath="pivotchart\Data Binding\IEnumerable Demo\Images\image.png"/>
+    <Sample Name="Group Bar" Category="Group Bar" IsNETCoreSupported="True"
+            SourcePath="pivotchart\Group Bar\Group Bar Demo" ImagePath="pivotchart\PivotChart Layout\Groupbar Demo\Images\image.png"/>
+    <Sample Name="Drill Down" Category="User Interaction" IsNETCoreSupported="True"
+            SourcePath="pivotchart\User Interaction\Drill Down Demo" ImagePath="pivotchart\PivotChart Layout\DrillDown Demo\Images\image.png"/>
+    <Sample Name="Zooming and Scrolling" Category="User Interaction" IsNETCoreSupported="True"
+            SourcePath="pivotchart\User Interaction\Zooming and Scrolling Demo" ImagePath="pivotchart\Zooming and Scrolling\Zooming and Scrolling\images\Zoomingandscrolling.png"/>
+    <Sample Name="Exporting" Category="Exporting" IsNETCoreSupported="True"
+            SourcePath="pivotchart\Exporting\Exporting Demo" ImagePath="pivotchart\Exporting\PivotChartExport Demo\Images\pivotchartexport.png"/>
+    <Sample Name="Printing" Category="Printing" IsNETCoreSupported="True"
+            SourcePath="pivotchart\Printing\Printing Demo" ImagePath="pivotchart\Printing\PivotChartPrint Demo\images\image.png"/>
+  </Product>
+
+  <Product Name="Smith Chart" Category="DataVisualization"  EnableSecondLevel="True">
+    <Sample Name="Getting Started" Category="Getting Started" SourcePath="smithchart\GettingStarted" ImagePath="smithchart\GettingStarted\Images\GettingStarted.png" IsNETCoreSupported="True" />
+    <Sample Name="Customization" Category="Customization" SourcePath="smithchart\Customization" ImagePath="smithchart\Customization\Images\Customization.png" IsNETCoreSupported="True" />	
+  </Product>
+
+  <Product Name="Bullet Graph" Category="DataVisualization" EnableSecondLevel="False" >  
+    <Sample Name="GettingStarted" SourcePath="bulletgraph\GettingStartedDemo" ImagePath="bulletgraph\GettingStartedDemo\Images\GettingStarted.png" IsNETCoreSupported="True"/>
+    <Sample Name="BulletGraphMeasures" SourcePath="bulletgraph\BulletGraphMeasuresDemo" ImagePath="bulletgraph\BulletGraphMeasuresDemo\Images\BulletGraphMeasures.png" IsNETCoreSupported="True"/>	
+  </Product>
+
+  <Product Name="Map" Category="DataVisualization" EnableSecondLevel="False">    
+    <Sample Name="GettingStarted" SourcePath="map\GettingStarted" ImagePath="map\Images\DataMarkers.png" IsNETCoreSupported="True"/>	
+    <Sample Name="HeatMap" SourcePath="map\HeatMap" ImagePath="map\Images\HeatMap.png" IsNETCoreSupported="True"/>
+    <Sample Name="BubbleVisualization" SourcePath="map\BubbleVisualisation" ImagePath="map\Images\BubbleVisualization.png" IsNETCoreSupported="True"/>
+    <Sample Name="MultiLayer" SourcePath="map\MultiLayer" ImagePath="map\Images\MultiLayer.png" IsNETCoreSupported="True"/>	
+    <Sample Name="ShapeSelection" SourcePath="map\ShapeSelection" ImagePath="map\Images\ShapeSelection.png" IsNETCoreSupported="True"/>	
+  </Product>
+  
+  <Product Name="TreeMap" Category="DataVisualization" EnableSecondLevel="False" >  
+    <Sample Name="GettingStarted" SourcePath="treemap\GettingStarted" ImagePath="treemap\Images\GettingStarted.png" IsNETCoreSupported="True"/>
+    <Sample Name="Color Mapping" SourcePath="treemap\ColorMapping" ImagePath="treemap\Images\ColorMapping.png" IsNETCoreSupported="True"/>
+    <Sample Name="Customization" SourcePath="treemap\Customization" ImagePath="treemap\Images\Customization.png" IsNETCoreSupported="True"/>
+  </Product>
+
+  <Product Name="Gauge" Category="Data Visualization" EnableSecondLevel="True">
+    <Sample Name="Health Tracker" Category ="Product Showcase" SourcePath="gauge\RadialGauge\HealthTracker" ImagePath="gauge\Images\GaugeInteraction.png" IsNETCoreSupported="True"/>
+    <Sample Name="Theme Customization" Category ="Product Showcase" SourcePath="gauge\Gauge Theme Demo" ImagePath="gauge\Images\GaugeTheme.png" IsNETCoreSupported="True"/>
+    <Sample Name="Getting Started" Category ="Radial Gauge" SourcePath="gauge\RadialGauge\RadialGauge" ImagePath="gauge\Images\RadialGaugeDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Frame Types" Category ="Radial Gauge" SourcePath="gauge\RadialGauge\RadialGauge Frames" ImagePath="gauge\Images\RadialGaugeFrameDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Half Circle Gauge" Category ="Radial Gauge" SourcePath="gauge\RadialGauge\HalfCircleGauge" ImagePath="gauge\Images\HalfCircleGauge.png" IsNETCoreSupported="True"/>
+    <Sample Name="Getting Started" Category ="Linear Gauge" SourcePath="gauge\LinearGauge\LinearGauge" ImagePath="gauge\Images\LinearGaugeDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Custom Renderer" Category ="Linear Gauge" SourcePath="gauge\LinearGauge\CustomRenderer" ImagePath="gauge\Images\CustomRenderer.png" IsNETCoreSupported="True"/>
+    <Sample Name="Getting Started" Category ="Digital Gauge" SourcePath="gauge\DigitalGauge\DigitalGauge" ImagePath="gauge\Images\DigitalGaugeDemo.png" IsNETCoreSupported="True"/>
+  </Product>
+
+  <Product Name="Barcode" Category="Data Visualization" EnableSecondLevel="True" >
+    <Sample Name="GettingStarted" Category="GettingStarted"  SourcePath="barcode\GettingStarted" ImagePath="barcode\images\barcode.png" IsNETCoreSupported="True"/>
+  </Product>
+  
+ <!--End of Region Chart--> 
+
+
+</Products>

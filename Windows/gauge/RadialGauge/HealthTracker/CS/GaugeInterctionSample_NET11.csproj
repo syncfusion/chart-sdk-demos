@@ -1,0 +1,47 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net11.0-windows</TargetFramework>
+		<UseWindowsForms>true</UseWindowsForms>
+		<GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+		<AssemblyName>GaugeInterctionSample</AssemblyName>
+		<RootNamespace>GaugeInterctionSample</RootNamespace>
+		<DefineConstants>NETCORE</DefineConstants>
+		<ApplicationManifest>app.manifest</ApplicationManifest>
+	</PropertyGroup>
+	<ItemGroup>
+		<None Include="1_floor.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Include="1_food.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Include="1_steps.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Include="Blue-Icon.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Include="Gauge-icon.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Include="Icon-1.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Include="Icon-2.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Include="person.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<Reference Include="Syncfusion.Gauge.Windows">
+			<HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net11.0-windows\Syncfusion.Gauge.Windows.dll</HintPath>
+		</Reference>
+		<Reference Include="Syncfusion.Shared.Base">
+			<HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net11.0-windows\Syncfusion.Shared.Base.dll</HintPath>
+		</Reference>
+		<Reference Include="Syncfusion.Licensing">
+			<HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net11.0-windows\Syncfusion.Licensing.dll</HintPath>
+		</Reference>
+	</ItemGroup>
+</Project>

@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>syncfusion.olapgaugedemos.wpfapplication</RootNamespace>
+    <AssemblyName>syncfusion.olapgaugedemos.wpfapplication</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Syncfusion.Gauge.WPF">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Gauge.WPF.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Olap.Base">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Olap.Base.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.OlapGauge.WPF">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.OlapGauge.WPF.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.OlapSampleUtils">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.OlapSampleUtils.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.OlapShared.WPF">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.OlapShared.WPF.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Linq.Base">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Linq.Base.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Tools.Wpf">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Tools.Wpf.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Shared.Wpf.Classic">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Shared.Wpf.Classic.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Tools.Wpf.Classic">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Tools.Wpf.Classic.dll</HintPath>
+    </Reference>
+    <PackageReference Include="Microsoft.Xaml.Behaviors.Wpf" Version="1.1.135" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../common/syncfusion.demoscommon.wpf_lib_Net10.csproj">
+      <Name>syncfusion.demoscommon.wpf_lib</Name>
+    </ProjectReference>
+    <ProjectReference Include="syncfusion.olapgaugedemos.wpf_lib_Net10.csproj">
+      <Name>syncfusion.olapgaugedemos.wpf_lib</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="Views\*" />
+    <Compile Remove="ViewModel\*" />
+    <Page Remove="Views\*" />
+    <Compile Remove="Model\*" />
+    <Compile Remove="OlapGaugeDemosViewModel.cs" />
+  </ItemGroup>
+  <Import Project="..\common\demos.common.props" />
+  <Import Project="..\targets\MultiTargeting_Net10.targets" />
+  <PropertyGroup>
+    <TargetFrameworks>net462</TargetFrameworks>
+    <DefineConstants>TRACE</DefineConstants>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+</Project>
