@@ -1,0 +1,217 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>syncfusion.samplebrowser.wpf.chartsdk</AssemblyName>
+    <RootNamespace>syncfusion.samplebrowser.wpf</RootNamespace>
+    <DefineConstants>CHARTSDK</DefineConstants>
+    <AssemblyTitle>syncfusion.samplebrowser.wpf_chartsdk (LR)</AssemblyTitle>
+  </PropertyGroup>
+  <ItemGroup Condition=" '$(TargetFramework)' == 'net9.0-windows' ">
+    <RuntimeHostConfigurationOption Include="Switch.System.Windows.Controls.DisableDynamicResourceOptimization" Value="true" />
+  </ItemGroup>
+  <ItemGroup Condition=" '$(TargetFrameworkIdentifier)' == '.NETFRAMEWORK' ">
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="Syncfusion.Chart.WPF">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Chart.WPF.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Olap.Base">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Olap.Base.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.OlapChart.WPF">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.OlapChart.WPF.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.OlapChartConverter.Wpf">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.OlapChartConverter.Wpf.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.OlapSampleUtils">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.OlapSampleUtils.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.OlapShared.Wpf">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.OlapShared.Wpf.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.OlapTools.Wpf">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.OlapTools.Wpf.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Gauge.WPF">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Gauge.WPF.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.OlapGauge.WPF">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.OlapGauge.WPF.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Syncfusion.Data.Wpf">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Data.Wpf.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.SfGrid.Wpf">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfGrid.Wpf.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.SfGauge.WPF">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfGauge.WPF.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.SfTreeMap.WPF">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfTreeMap.WPF.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Chart.Base">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Chart.Base.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Compression.Base">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Compression.Base.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.DocIO.Base">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.DocIO.Base.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Linq.Base">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Linq.Base.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.XlsIO.Base">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.XlsIO.Base.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Markdown">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Markdown.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.SfMaps.WPF">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfMaps.WPF.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.SfBulletGraph.WPF">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfBulletGraph.WPF.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.SfSmithChart.WPF">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfSmithChart.WPF.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.SfChart.WPF">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfChart.WPF.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.OfficeChart.Base">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.OfficeChart.Base.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Pdf.Base">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Pdf.Base.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Tools.Wpf">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Tools.Wpf.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Shared.Wpf.Classic">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Shared.Wpf.Classic.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Tools.Wpf.Classic">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Tools.Wpf.Classic.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.SfSunburstChart.WPF">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfSunburstChart.WPF.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.SfBarcode.WPF">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfBarcode.WPF.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.SfHeatMap.WPF">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfHeatMap.WPF.dll</HintPath>
+    </Reference>
+    <PackageReference Include="MdXaml" Version="1.27.0" />
+    <PackageReference Include="Azure.AI.OpenAI" Version="2.1.0" />
+    <PackageReference Include="Microsoft.Extensions.AI.OpenAI" Version="10.3.0" />
+    <PackageReference Include="Microsoft.Extensions.AI.Abstractions" Version="10.3.0" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.3" />
+    <PackageReference Include="System.Linq.Dynamic.Core" Version="1.6.0.1" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="Microsoft.Xaml.Behaviors.Wpf" Version="1.1.19" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="AutomationMail.cs" />
+    <Resource Include="wpf-chart-sdk-splash-screen.png" />
+  </ItemGroup>
+  <PropertyGroup>
+    <ApplicationIcon>App.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="Binaries_*\**" />
+    <EmbeddedResource Remove="Binaries_*\**" />
+    <Page Remove="Binaries_*\**" />
+    <None Remove="Binaries_*\**" />
+    <Page Remove="Views\*" />
+    <Compile Remove="Behaviors\*" />
+    <Compile Remove="..\bulletgraph\Views\*" />
+    <Page Remove="..\bulletgraph\Views\*" />
+    <Compile Remove="..\bulletgraph\BulletGraphDemosViewModel.cs" />
+    <Page Remove="..\gauge\Views\*" />
+    <Compile Remove="..\gauge\Views\*" />
+    <Compile Remove="..\gauge\Helper\*" />
+    <Compile Remove="..\gauge\ViewModel\*" />
+    <Compile Remove="..\gauge\Model\*" />
+    <Compile Remove="..\gauge\GaugeDemosViewModel.cs" />
+    <Compile Remove="..\map\Views\*" />
+    <Page Remove="..\map\Views\*" />
+    <Compile Remove="..\map\ViewModel\*" />
+    <Compile Remove="..\map\Behaviors\*" />
+    <Compile Remove="..\map\Model\*" />
+    <Compile Remove="..\map\Helper\*" />
+    <Compile Remove="..\map\Service\*" />
+    <Compile Remove="..\map\Converter\*" />
+    <Compile Remove="..\map\MapDemosViewModel.cs" />
+    <None Remove="..\map\Assets\**" />
+    <Page Remove="..\smithchart\Views\*" />
+    <Compile Remove="..\smithchart\Views\*" />
+    <Compile Remove="..\smithchart\ViewModel\*" />
+    <Compile Remove="..\smithchart\Model\*" />
+    <Compile Remove="..\smithchart\SmithChartDemosViewModel.cs" />
+    <Compile Remove="..\surfacechart\Views\*" />
+    <Page Remove="..\surfacechart\Views\*" />
+    <Compile Remove="..\surfacechart\SurfaceChartDemosViewModel.cs" />
+    <Compile Remove="..\surfacechart\Behaviors\*" />
+    <Compile Remove="..\surfacechart\Model\*" />
+    <Compile Remove="..\treemap\Views\*" />
+    <Page Remove="..\treemap\Views\*" />
+    <Compile Remove="..\treemap\ViewModel\*" />
+    <Compile Remove="..\treemap\Behaviors\*" />
+    <Compile Remove="..\treemap\Model\*" />
+    <Compile Remove="..\treemap\Converter\*" />
+    <Compile Remove="..\treemap\TreeMapDemosViewModel.cs" />
+    <None Remove="..\treemap\Assets\**" />
+    <Compile Remove="..\olapgauge\Views\*" />
+    <Compile Remove="..\olapgauge\ViewModel\*" />
+    <Page Remove="..\olapgauge\Views\*" />
+    <Compile Remove="..\olapgauge\Model\*" />
+    <Compile Remove="..\olapgauge\OlapGaugeDemosViewModel.cs" />
+    <Compile Remove="..\showcase\sales analysis\Views\*" />
+    <Compile Remove="..\showcase\sales analysis\ViewModel\*" />
+    <Page Remove="..\showcase\sales analysis\Views\*" />
+    <Compile Remove="..\showcase\sales analysis\Views\Chart\*" />
+    <Page Remove="..\showcase\sales analysis\Views\Chart\*" />
+    <Compile Remove="..\showcase\sales analysis\Views\Chart\*" />
+    <Page Remove="..\showcase\sales analysis\Views\Chart\*" />
+    <Compile Remove="..\showcase\sales analysis\Views\Chart\*" />
+    <Page Remove="..\showcase\sales analysis\Views\Gauge\*" />
+    <Compile Remove="..\showcase\sales analysis\Views\Gauge\*" />
+    <Page Remove="..\showcase\sales analysis\Views\Maps\*" />
+    <Compile Remove="..\showcase\sales analysis\Views\Maps\*" />
+    <None Remove="..\showcase\sales analysis\Assets\**" />
+  </ItemGroup>
+  <ItemGroup Condition=" '$(TargetFrameworkIdentifier)' == '.NETFRAMEWORK' " />
+  <ItemGroup>
+    <ProjectReference Include="../bulletgraph/syncfusion.bulletgraphdemos.wpf_lib_Net10.csproj" />
+    <ProjectReference Include="../chart/syncfusion.chartdemos.wpf_lib_Net10.csproj" />
+    <ProjectReference Include="../common/syncfusion.demoscommon.wpf_lib_Net10.csproj" />
+    <ProjectReference Include="../gauge/syncfusion.gaugedemos.wpf_lib_Net10.csproj" />
+    <ProjectReference Include="../map/syncfusion.mapdemos.wpf_lib_Net10.csproj" />
+    <ProjectReference Include="../smithchart/syncfusion.smithchartdemos.wpf_lib_Net10.csproj" />
+    <ProjectReference Include="../sparkline/syncfusion.sparklinedemos.wpf_lib_Net10.csproj" />
+    <ProjectReference Include="../sunburstchart/syncfusion.sunburstchartdemos.wpf_lib_Net10.csproj" />
+    <ProjectReference Include="../surfacechart/syncfusion.surfacechartdemos.wpf_lib_Net10.csproj" />
+    <ProjectReference Include="../treemap/syncfusion.treemapdemos.wpf_lib_Net10.csproj" />
+    <ProjectReference Include="../barcode/syncfusion.barcodedemos.wpf_lib_Net10.csproj" />
+    <ProjectReference Include="../heatmap/syncfusion.heatmapdemos.wpf_lib_Net10.csproj" />
+    <ProjectReference Include="../showcase/car dashboard/syncfusion.cardashboard.wpf_lib_Net10.csproj" />
+    <ProjectReference Include="../showcase/sales analysis/syncfusion.salesanalysis.wpf_lib_Net10.csproj" />
+    <ProjectReference Include="../showcase/stockanalysis/syncfusion.stockanalysisdemo.wpf_lib_Net10.csproj" />
+    <ProjectReference Include="../showcase/expense analysis tracker/syncfusion.expenseanalysis.wpf_lib_Net10.csproj" />
+    <ProjectReference Include="../showcase/patient monitor/syncfusion.patientmonitor.wpf_lib_Net10.csproj" />
+  </ItemGroup>
+  <Import Project="..\common\demos.common.props" />
+  <Import Project="..\targets\MultiTargeting_Net10.targets" />
+  <PropertyGroup>
+    <PlatformTarget>x86</PlatformTarget>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+</Project>
