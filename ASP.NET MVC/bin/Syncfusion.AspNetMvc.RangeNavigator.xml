@@ -1,0 +1,1650 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.AspNetMvc.RangeNavigator</name>
+    </assembly>
+    <members>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorAnimation.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorAnimation.Delay">
+            <summary>
+            The option to delay the animation of the series, specified in milliseconds.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorAnimation.Duration">
+            <summary>
+            The duration of the animation in milliseconds.
+            </summary>
+            <value>
+            The default value is 1000
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorAnimation.Enable">
+            <summary>
+            If set to true, the series will be animated on initial loading.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorAnimation.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorAnimation.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorBorder.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorBorder.Color">
+            <summary>
+            Specifies the color of the border, accepting values in hex or RGBA as valid CSS color strings.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorBorder.DashArray">
+            <summary>
+            Sets the length of dashes in the stroke of border.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorBorder.Width">
+            <summary>
+            The width of the border in pixels.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorBorder.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorBorder.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorFont.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorFont.Color">
+            <summary>
+            Specifies the color of the text.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorFont.FontFamily">
+            <summary>
+            Specifies the font family for the text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorFont.FontStyle">
+            <summary>
+            Specifies the style of the text.
+            </summary>
+            <value>
+            The default value is "Normal"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorFont.FontWeight">
+            <summary>
+            Specifies the font weight of the text.
+            </summary>
+            <value>
+            The default value is "Normal"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorFont.Opacity">
+            <summary>
+            Specifies the opacity level for the text.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorFont.Size">
+            <summary>
+            Specifies the size of the text.
+            </summary>
+            <value>
+            The default value is "16px"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorFont.TextAlignment">
+            <summary>
+            Specifies the alignment of the text.
+            </summary>
+            <value>
+            The default value is Alignment.Center
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorFont.TextOverflow">
+            <summary>
+            Specifies how the chart title text should handle overflow.
+            </summary>
+            <value>
+            The default value is TextOverflow.Wrap
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorFont.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorFont.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorMajorGridLines.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorMajorGridLines.Color">
+            <summary>
+            Specifies the color of the major grid line, accepting hex and rgba values as valid CSS color strings.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorMajorGridLines.DashArray">
+            <summary>
+            The dash array of the grid lines, defining the pattern of dashes and gaps for the major grid lines on the axis.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorMajorGridLines.Width">
+            <summary>
+            The width of the major grid lines in pixels, determining the thickness of the lines on the axis.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorMajorGridLines.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorMajorGridLines.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorMajorTickLines.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorMajorTickLines.Color">
+            <summary>
+            Specifies the color of the major tick line, accepting hex and rgba values as valid CSS color strings.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorMajorTickLines.Height">
+            <summary>
+            The height of the ticks in pixels, which defines their length on the axis.
+            </summary>
+            <value>
+            The default value is 5
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorMajorTickLines.Width">
+            <summary>
+            The width of the major tick lines in pixels, determining the thickness of the lines on the axis.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorMajorTickLines.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorMajorTickLines.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorMargin.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorMargin.Bottom">
+            <summary>
+            The bottom margin of the chart, specified in pixels.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorMargin.Left">
+            <summary>
+            The left margin of the chart, specified in pixels.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorMargin.Right">
+            <summary>
+            The right margin of the chart, specified in pixels.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorMargin.Top">
+            <summary>
+            The top margin of the chart, specified in pixels.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorMargin.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorMargin.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorPeriod.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorPeriod.Interval">
+            <summary>
+            Count value for the button.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorPeriod.IntervalType">
+            <summary>
+            IntervalType of button.
+            </summary>
+            <value>
+            The default value is RangeIntervalType.Years
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorPeriod.Selected">
+            <summary>
+            To select the default period.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorPeriod.Text">
+            <summary>
+            Text to be displayed on the button.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorPeriods.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorPeriods.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorPeriods.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorPeriodSelectorSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorPeriodSelectorSettings.Height">
+            <summary>
+            Height for the period selector.
+            </summary>
+            <value>
+            The default value is 43
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorPeriodSelectorSettings.Periods">
+            <summary>
+            Specify the attributes of each period.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorPeriodSelectorSettings.Position">
+            <summary>
+            Vertical position of the period selector.
+            </summary>
+            <value>
+            The default value is PeriodSelectorPosition.Bottom
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorPeriodSelectorSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorPeriodSelectorSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.AllowIntervalData">
+            <summary>
+            Allow the data to be selected for that particular interval while clicking the particular label.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.AllowSnapping">
+            <summary>
+            Enable snapping for range navigator sliders.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.AnimationDuration">
+            <summary>
+            Duration of the animation.
+            </summary>
+            <value>
+            The default value is 500
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.Background">
+            <summary>
+            The background color of the chart that accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.DataSource">
+            <summary>
+            It defines the data source for a range navigator.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.DisableRangeSelector">
+            <summary>
+            To render the period selector with out range navigator.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.EnableDeferredUpdate">
+            <summary>
+            Enable deferred update for the range navigator.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.EnableGrouping">
+            <summary>
+            Enable grouping for the labels.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.GroupBy">
+            <summary>
+            GroupBy property for the axis.
+            </summary>
+            <value>
+            The default value is RangeIntervalType.Auto
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.Height">
+            <summary>
+            The height of the chart as a string accepts input both as '100px' or '100%'.
+            If specified as '100%, range navigator renders to the full height of its parent element.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.Interval">
+            <summary>
+            interval value for the axis.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.IntervalType">
+            <summary>
+            IntervalType for the dateTime axis.
+            </summary>
+            <value>
+            The default value is RangeIntervalType.Auto
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.LabelFormat">
+            <summary>
+            Used to format the axis label that accepts any global string format like 'C', 'n1', 'P' etc.
+            It also accepts placeholder like '{value}°C' in which value represent the axis label, e.g, 20°C.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.LabelIntersectAction">
+            <summary>
+            Specifies, when the axis labels intersect with each other.They are,
+             None: Shows all the labels.
+             Hide: Hides the label when it intersects.
+            </summary>
+            <value>
+            The default value is RangeLabelIntersectAction.Hide
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.LabelPlacement">
+            <summary>
+            Specifies the placement of labels to the axis line. They are,
+            betweenTicks - Render the label between the ticks.
+            onTicks - Render the label on the ticks.
+            auto - Render the label between or on the tick based on data.
+            </summary>
+            <value>
+            The default value is NavigatorPlacement.Auto
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.LabelPosition">
+            <summary>
+            Label positions for the axis.
+            </summary>
+            <value>
+            The default value is AxisPosition.Outside
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.LabelStyle">
+            <summary>
+            Label style for the labels.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.LogBase">
+            <summary>
+            base value for log axis.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.MajorGridLines">
+            <summary>
+            MajorGridLines
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.MajorTickLines">
+            <summary>
+            MajorTickLines
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.Margin">
+            <summary>
+            Margin for the range navigator
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.Maximum">
+            <summary>
+            Maximum value for the axis
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.Minimum">
+            <summary>
+            Minimum value for the axis
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.NavigatorBorder">
+            <summary>
+            Options for customizing the color and width of the chart border.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.NavigatorStyleSettings">
+            <summary>
+            Navigator style settings
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.PeriodSelectorSettings">
+            <summary>
+            Period selector settings
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.Query">
+            <summary>
+            It defines the query for the data source.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.SecondaryLabelAlignment">
+            <summary>
+            It specifies the label alignment for secondary axis labels
+            </summary>
+            <value>
+            The default value is LabelAlignment.Middle
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.Series">
+            <summary>
+            It defines the configuration of series in the range navigator
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.Skeleton">
+            <summary>
+            Specifies the skeleton format in which the dateTime format will process.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.SkeletonType">
+            <summary>
+            It specifies the type of format to be used in dateTime format process.
+            </summary>
+            <value>
+            The default value is SkeletonType.DateTime
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.Theme">
+            <summary>
+            Specifies the theme for the range navigator.
+            </summary>
+            <value>
+            The default value is ChartTheme.Material
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.TickPosition">
+            <summary>
+            Tick Position for the axis
+            </summary>
+            <value>
+            The default value is AxisPosition.Outside
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.Tooltip">
+            <summary>
+            Options for customizing the tooltip of the chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.UseGroupingSeparator">
+            <summary>
+            Specifies whether a grouping separator should be used for a number.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.Value">
+            <summary>
+            Selected range for range navigator.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.ValueType">
+            <summary>
+            Specifies the data types that the axis can handle:
+             Double: This type is used for rendering a numeric axis to accommodate numeric data.
+             DateTime: This type is utilized for rendering a date-time axis to manage date-time data.
+             Logarithmic: This type is applied for rendering a logarithmic axis to handle a wide range of values.
+             DateTimeCategory: This type is used to render a date time category axis for managing business days.
+            </summary>
+            <value>
+            The default value is RangeValueType.Double
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.Width">
+            <summary>
+            The width of the range navigator as a string accepts input as both like '100px' or '100%'.
+            If specified as '100%, range navigator renders to the full width of its parent element.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.XName">
+            <summary>
+            It defines the xName for the range navigator.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.YName">
+            <summary>
+            It defines the yName for the range navigator.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.BeforePrint">
+            <summary>
+            Triggers before the prints gets started.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.BeforeResize">
+            <summary>
+            Triggers before window resize.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.Changed">
+            <summary>
+            Triggers after change the slider.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.LabelRender">
+            <summary>
+            Triggers before the label rendering.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.Load">
+            <summary>
+            Triggers before the range navigator rendering.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.Loaded">
+            <summary>
+            Triggers after the range navigator rendering.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.Resized">
+            <summary>
+            Triggers after the range navigator resized
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.SelectorRender">
+            <summary>
+            Triggers before the range navigator selector rendering.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigator.TooltipRender">
+            <summary>
+            Triggers before the tooltip for series is rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorAnimationBuilder.Delay(System.Double)">
+            <summary>
+            The option to delay the animation of the series, specified in milliseconds.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorAnimationBuilder.Duration(System.Double)">
+            <summary>
+            The duration of the animation in milliseconds.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorAnimationBuilder.Enable(System.Boolean)">
+            <summary>
+            If set to true, the series will be animated on initial loading.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBorderBuilder.Color(System.String)">
+            <summary>
+            Specifies the color of the border, accepting values in hex or RGBA as valid CSS color strings.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBorderBuilder.DashArray(System.String)">
+            <summary>
+            Sets the length of dashes in the stroke of border.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBorderBuilder.Width(System.Double)">
+            <summary>
+            The width of the border in pixels.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Charts.RangeNavigatorBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.AllowIntervalData(System.Boolean)">
+            <summary>
+            Allow the data to be selected for that particular interval while clicking the particular label.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.AllowSnapping(System.Boolean)">
+            <summary>
+            Enable snapping for range navigator sliders.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.AnimationDuration(System.Double)">
+            <summary>
+            Duration of the animation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.Background(System.String)">
+            <summary>
+            The background color of the chart that accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.DataSource(System.Object)">
+            <summary>
+            It defines the data source for a range navigator.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.DisableRangeSelector(System.Boolean)">
+            <summary>
+            To render the period selector with out range navigator.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.EnableDeferredUpdate(System.Boolean)">
+            <summary>
+            Enable deferred update for the range navigator.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.EnableGrouping(System.Boolean)">
+            <summary>
+            Enable grouping for the labels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.GroupBy(Syncfusion.EJ2.Charts.RangeIntervalType)">
+            <summary>
+            GroupBy property for the axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.Height(System.String)">
+            <summary>
+            The height of the chart as a string accepts input both as '100px' or '100%'.
+            If specified as '100%, range navigator renders to the full height of its parent element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.Interval(System.Double)">
+            <summary>
+            interval value for the axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.IntervalType(Syncfusion.EJ2.Charts.RangeIntervalType)">
+            <summary>
+            IntervalType for the dateTime axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.LabelFormat(System.String)">
+            <summary>
+            Used to format the axis label that accepts any global string format like 'C', 'n1', 'P' etc.
+            It also accepts placeholder like '{value}°C' in which value represent the axis label, e.g, 20°C.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.LabelIntersectAction(Syncfusion.EJ2.Charts.RangeLabelIntersectAction)">
+            <summary>
+            Specifies, when the axis labels intersect with each other.They are,
+             None: Shows all the labels.
+             Hide: Hides the label when it intersects.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.LabelPlacement(Syncfusion.EJ2.Charts.NavigatorPlacement)">
+            <summary>
+            Specifies the placement of labels to the axis line. They are,
+            betweenTicks - Render the label between the ticks.
+            onTicks - Render the label on the ticks.
+            auto - Render the label between or on the tick based on data.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.LabelPosition(Syncfusion.EJ2.Charts.AxisPosition)">
+            <summary>
+            Label positions for the axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.LabelStyle(Syncfusion.EJ2.Charts.RangeNavigatorFont)">
+            <summary>
+            Label style for the labels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.LogBase(System.Double)">
+            <summary>
+            base value for log axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.MajorGridLines(Syncfusion.EJ2.Charts.RangeNavigatorMajorGridLines)">
+            <summary>
+            MajorGridLines
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.MajorTickLines(Syncfusion.EJ2.Charts.RangeNavigatorMajorTickLines)">
+            <summary>
+            MajorTickLines
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.Margin(Syncfusion.EJ2.Charts.RangeNavigatorMargin)">
+            <summary>
+            Margin for the range navigator
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.Maximum(System.String)">
+            <summary>
+            Maximum value for the axis
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.Maximum(System.Double)">
+            <summary>
+            Maximum value for the axis
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.Minimum(System.String)">
+            <summary>
+            Minimum value for the axis
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.Minimum(System.Double)">
+            <summary>
+            Minimum value for the axis
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.NavigatorBorder(Syncfusion.EJ2.Charts.RangeNavigatorBorder)">
+            <summary>
+            Options for customizing the color and width of the chart border.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.NavigatorStyleSettings(Syncfusion.EJ2.Charts.RangeNavigatorStyleSettings)">
+            <summary>
+            Navigator style settings
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.PeriodSelectorSettings(Syncfusion.EJ2.Charts.RangeNavigatorPeriodSelectorSettings)">
+            <summary>
+            Period selector settings
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.Query(System.String)">
+            <summary>
+            It defines the query for the data source.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.SecondaryLabelAlignment(Syncfusion.EJ2.Charts.LabelAlignment)">
+            <summary>
+            It specifies the label alignment for secondary axis labels
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.Series(System.Collections.Generic.List{Syncfusion.EJ2.Charts.RangeNavigatorRangenavigatorSeries})">
+            <summary>
+            It defines the configuration of series in the range navigator
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.Skeleton(System.String)">
+            <summary>
+            Specifies the skeleton format in which the dateTime format will process.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.SkeletonType(Syncfusion.EJ2.Charts.SkeletonType)">
+            <summary>
+            It specifies the type of format to be used in dateTime format process.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.Theme(Syncfusion.EJ2.Charts.ChartTheme)">
+            <summary>
+            Specifies the theme for the range navigator.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.TickPosition(Syncfusion.EJ2.Charts.AxisPosition)">
+            <summary>
+            Tick Position for the axis
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.Tooltip(Syncfusion.EJ2.Charts.RangeNavigatorRangeTooltipSettings)">
+            <summary>
+            Options for customizing the tooltip of the chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.UseGroupingSeparator(System.Boolean)">
+            <summary>
+            Specifies whether a grouping separator should be used for a number.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.Value(System.Object)">
+            <summary>
+            Selected range for range navigator.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.Value(System.Double[])">
+            <summary>
+            Selected range for range navigator.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.ValueType(Syncfusion.EJ2.Charts.RangeValueType)">
+            <summary>
+            Specifies the data types that the axis can handle:
+             Double: This type is used for rendering a numeric axis to accommodate numeric data.
+             DateTime: This type is utilized for rendering a date-time axis to manage date-time data.
+             Logarithmic: This type is applied for rendering a logarithmic axis to handle a wide range of values.
+             DateTimeCategory: This type is used to render a date time category axis for managing business days.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.Width(System.String)">
+            <summary>
+            The width of the range navigator as a string accepts input as both like '100px' or '100%'.
+            If specified as '100%, range navigator renders to the full width of its parent element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.XName(System.String)">
+            <summary>
+            It defines the xName for the range navigator.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.YName(System.String)">
+            <summary>
+            It defines the yName for the range navigator.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.BeforePrint(System.String)">
+            <summary>
+            Triggers before the prints gets started.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.BeforeResize(System.String)">
+            <summary>
+            Triggers before window resize.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.Changed(System.String)">
+            <summary>
+            Triggers after change the slider.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.LabelRender(System.String)">
+            <summary>
+            Triggers before the label rendering.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.Load(System.String)">
+            <summary>
+            Triggers before the range navigator rendering.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.Loaded(System.String)">
+            <summary>
+            Triggers after the range navigator rendering.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.Resized(System.String)">
+            <summary>
+            Triggers after the range navigator resized
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.SelectorRender(System.String)">
+            <summary>
+            Triggers before the range navigator selector rendering.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorBuilder.TooltipRender(System.String)">
+            <summary>
+            Triggers before the tooltip for series is rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorFontBuilder.Color(System.String)">
+            <summary>
+            Specifies the color of the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorFontBuilder.FontFamily(System.String)">
+            <summary>
+            Specifies the font family for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorFontBuilder.FontStyle(System.String)">
+            <summary>
+            Specifies the style of the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorFontBuilder.FontWeight(System.String)">
+            <summary>
+            Specifies the font weight of the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorFontBuilder.Opacity(System.Double)">
+            <summary>
+            Specifies the opacity level for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorFontBuilder.Size(System.String)">
+            <summary>
+            Specifies the size of the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorFontBuilder.TextAlignment(Syncfusion.EJ2.Charts.Alignment)">
+            <summary>
+            Specifies the alignment of the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorFontBuilder.TextOverflow(Syncfusion.EJ2.Charts.TextOverflow)">
+            <summary>
+            Specifies how the chart title text should handle overflow.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorMajorGridLinesBuilder.Color(System.String)">
+            <summary>
+            Specifies the color of the major grid line, accepting hex and rgba values as valid CSS color strings.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorMajorGridLinesBuilder.DashArray(System.String)">
+            <summary>
+            The dash array of the grid lines, defining the pattern of dashes and gaps for the major grid lines on the axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorMajorGridLinesBuilder.Width(System.Double)">
+            <summary>
+            The width of the major grid lines in pixels, determining the thickness of the lines on the axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorMajorTickLinesBuilder.Color(System.String)">
+            <summary>
+            Specifies the color of the major tick line, accepting hex and rgba values as valid CSS color strings.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorMajorTickLinesBuilder.Height(System.Double)">
+            <summary>
+            The height of the ticks in pixels, which defines their length on the axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorMajorTickLinesBuilder.Width(System.Double)">
+            <summary>
+            The width of the major tick lines in pixels, determining the thickness of the lines on the axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorMarginBuilder.Bottom(System.Double)">
+            <summary>
+            The bottom margin of the chart, specified in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorMarginBuilder.Left(System.Double)">
+            <summary>
+            The left margin of the chart, specified in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorMarginBuilder.Right(System.Double)">
+            <summary>
+            The right margin of the chart, specified in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorMarginBuilder.Top(System.Double)">
+            <summary>
+            The top margin of the chart, specified in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorPeriodBuilder.Interval(System.Double)">
+            <summary>
+            Count value for the button.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorPeriodBuilder.IntervalType(Syncfusion.EJ2.Charts.RangeIntervalType)">
+            <summary>
+            IntervalType of button.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorPeriodBuilder.Selected(System.Boolean)">
+            <summary>
+            To select the default period.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorPeriodBuilder.Text(System.String)">
+            <summary>
+            Text to be displayed on the button.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorPeriodSelectorSettingsBuilder.Height(System.Double)">
+            <summary>
+            Height for the period selector.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorPeriodSelectorSettingsBuilder.Periods(System.Collections.Generic.List{Syncfusion.EJ2.Charts.RangeNavigatorPeriod})">
+            <summary>
+            Specify the attributes of each period.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorPeriodSelectorSettingsBuilder.Position(Syncfusion.EJ2.Charts.PeriodSelectorPosition)">
+            <summary>
+            Vertical position of the period selector.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorRangenavigatorSeriesBuilder.Animation(Syncfusion.EJ2.Charts.RangeNavigatorAnimation)">
+            <summary>
+            Options to customizing animation for the series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorRangenavigatorSeriesBuilder.Border(Syncfusion.EJ2.Charts.RangeNavigatorBorder)">
+            <summary>
+            Options for customizing the color and width of the series border.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorRangenavigatorSeriesBuilder.DashArray(System.String)">
+            <summary>
+            Defines the pattern of dashes and gaps to stroke the lines in `Line` type series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorRangenavigatorSeriesBuilder.DataSource(System.Object)">
+            <summary>
+            It defines the data source for a series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorRangenavigatorSeriesBuilder.Fill(System.String)">
+            <summary>
+            The fill color for the series that accepts value in hex and rgba as a valid CSS color string.
+            It also represents the color of the signal lines in technical indicators.
+            For technical indicators, the default value is 'blue' and for series, it has null.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorRangenavigatorSeriesBuilder.Opacity(System.Double)">
+            <summary>
+            The opacity for the background.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorRangenavigatorSeriesBuilder.Query(System.String)">
+            <summary>
+            It defines the query for the data source.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorRangenavigatorSeriesBuilder.Type(Syncfusion.EJ2.Charts.RangeNavigatorType)">
+            <summary>
+            It defines the series type of the range navigator.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorRangenavigatorSeriesBuilder.Width(System.Double)">
+            <summary>
+            The stroke width for the series that is applicable only for `Line` type series.
+            It also represents the stroke width of the signal lines in technical indicators.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorRangenavigatorSeriesBuilder.XName(System.String)">
+            <summary>
+            It defines the xName for the series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorRangenavigatorSeriesBuilder.YName(System.String)">
+            <summary>
+            It defines the yName for the series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorRangeTooltipSettingsBuilder.Border(Syncfusion.EJ2.Charts.RangeNavigatorBorder)">
+            <summary>
+            Options to customize tooltip borders.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorRangeTooltipSettingsBuilder.DisplayMode(Syncfusion.EJ2.Charts.TooltipDisplayMode)">
+            <summary>
+            It defines display mode for tooltip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorRangeTooltipSettingsBuilder.Enable(System.Boolean)">
+            <summary>
+            Enables / Disables the visibility of the tooltip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorRangeTooltipSettingsBuilder.Fill(System.String)">
+            <summary>
+            The fill color of the tooltip that accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorRangeTooltipSettingsBuilder.Format(System.String)">
+            <summary>
+            Format the ToolTip content.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorRangeTooltipSettingsBuilder.Opacity(System.Double)">
+            <summary>
+            The fill color of the tooltip that accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorRangeTooltipSettingsBuilder.Template(System.String)">
+            <summary>
+            Custom template to format the ToolTip content. Use ${value} as the placeholder text to display the corresponding data point.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorRangeTooltipSettingsBuilder.TextStyle(Syncfusion.EJ2.Charts.RangeNavigatorFont)">
+            <summary>
+            Options to customize the ToolTip text.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorRangenavigatorSeries.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorRangenavigatorSeries.Animation">
+            <summary>
+            Options to customizing animation for the series.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorRangenavigatorSeries.Border">
+            <summary>
+            Options for customizing the color and width of the series border.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorRangenavigatorSeries.DashArray">
+            <summary>
+            Defines the pattern of dashes and gaps to stroke the lines in `Line` type series.
+            </summary>
+            <value>
+            The default value is "0"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorRangenavigatorSeries.DataSource">
+            <summary>
+            It defines the data source for a series.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <!-- Badly formed XML comment ignored for member "P:Syncfusion.EJ2.Charts.RangeNavigatorRangenavigatorSeries.Fill" -->
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorRangenavigatorSeries.Opacity">
+            <summary>
+            The opacity for the background.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorRangenavigatorSeries.Query">
+            <summary>
+            It defines the query for the data source.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorRangenavigatorSeries.Type">
+            <summary>
+            It defines the series type of the range navigator.
+            </summary>
+            <value>
+            The default value is RangeNavigatorType.Line
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorRangenavigatorSeries.Width">
+            <summary>
+            The stroke width for the series that is applicable only for `Line` type series.
+            It also represents the stroke width of the signal lines in technical indicators.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorRangenavigatorSeries.XName">
+            <summary>
+            It defines the xName for the series.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorRangenavigatorSeries.YName">
+            <summary>
+            It defines the yName for the series.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorRangenavigatorSeriesCollection.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorRangenavigatorSeriesCollection.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorRangenavigatorSeriesCollection.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorStyleSettingsBuilder.SelectedRegionColor(System.String)">
+            <summary>
+            Selected region color.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorStyleSettingsBuilder.Thumb(Syncfusion.EJ2.Charts.RangeNavigatorThumbSettings)">
+            <summary>
+            thumb settings.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorStyleSettingsBuilder.UnselectedRegionColor(System.String)">
+            <summary>
+            Un Selected region color.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorThumbSettingsBuilder.Border(Syncfusion.EJ2.Charts.RangeNavigatorBorder)">
+            <summary>
+            border for the thumb.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorThumbSettingsBuilder.Fill(System.String)">
+            <summary>
+            fill color for the thumb.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorThumbSettingsBuilder.Height(System.Double)">
+            <summary>
+            height of thumb.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorThumbSettingsBuilder.Type(Syncfusion.EJ2.Charts.ThumbType)">
+            <summary>
+            type of thumb.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.RangeNavigatorThumbSettingsBuilder.Width(System.Double)">
+            <summary>
+            width of thumb.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorRangeTooltipSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorRangeTooltipSettings.Border">
+            <summary>
+            Options to customize tooltip borders.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorRangeTooltipSettings.DisplayMode">
+            <summary>
+            It defines display mode for tooltip.
+            </summary>
+            <value>
+            The default value is TooltipDisplayMode.OnDemand
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorRangeTooltipSettings.Enable">
+            <summary>
+            Enables / Disables the visibility of the tooltip.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorRangeTooltipSettings.Fill">
+            <summary>
+            The fill color of the tooltip that accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorRangeTooltipSettings.Format">
+            <summary>
+            Format the ToolTip content.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorRangeTooltipSettings.Opacity">
+            <summary>
+            The fill color of the tooltip that accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorRangeTooltipSettings.Template">
+            <summary>
+            Custom template to format the ToolTip content. Use ${value} as the placeholder text to display the corresponding data point.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorRangeTooltipSettings.TextStyle">
+            <summary>
+            Options to customize the ToolTip text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorRangeTooltipSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorRangeTooltipSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorStyleSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorStyleSettings.SelectedRegionColor">
+            <summary>
+            Selected region color.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorStyleSettings.Thumb">
+            <summary>
+            thumb settings.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorStyleSettings.UnselectedRegionColor">
+            <summary>
+            Un Selected region color.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorStyleSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorStyleSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorThumbSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorThumbSettings.Border">
+            <summary>
+            border for the thumb.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorThumbSettings.Fill">
+            <summary>
+            fill color for the thumb.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorThumbSettings.Height">
+            <summary>
+            height of thumb.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorThumbSettings.Type">
+            <summary>
+            type of thumb.
+            </summary>
+            <value>
+            The default value is ThumbType.Circle
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorThumbSettings.Width">
+            <summary>
+            width of thumb.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorThumbSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.RangeNavigatorThumbSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="T:Syncfusion.EJ2.EJ2">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.RangeNavigator(System.String)">
+            <summary>
+             RangeNavigator Component 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.RangeNavigator(System.String,Syncfusion.EJ2.Charts.RangeNavigator)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.RangeNavigator(System.String,Syncfusion.EJ2.Charts.RangeNavigator,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+    </members>
+</doc>

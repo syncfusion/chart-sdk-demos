@@ -1,0 +1,2307 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.AspNetMvc.LinearGauge</name>
+    </assembly>
+    <members>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeAnnotation.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeAnnotation.AxisIndex">
+            <summary>
+            Sets and gets the axis index which places the annotation in the specified axis in the linear gauge.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeAnnotation.AxisValue">
+            <summary>
+            Sets and gets the value of axis which places the annotation near the specified axis value.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeAnnotation.Content">
+            <summary>
+            Sets and gets the content for the annotation.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeAnnotation.Font">
+            <summary>
+            Sets and gets the options to customize the font of the annotation in linear gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeAnnotation.HorizontalAlignment">
+            <summary>
+            Sets and gets the horizontal alignment of annotation.
+            </summary>
+            <value>
+            The default value is Placement.None
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeAnnotation.VerticalAlignment">
+            <summary>
+            Sets and gets the vertical alignment of annotation.
+            </summary>
+            <value>
+            The default value is Placement.None
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeAnnotation.X">
+            <summary>
+            Sets and gets the x position for the annotation in linear gauge.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeAnnotation.Y">
+            <summary>
+            Sets and gets the y position for the annotation in linear gauge.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeAnnotation.ZIndex">
+            <summary>
+            Sets and gets the z-index of the annotation.
+            </summary>
+            <value>
+            The default value is "-1"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeAnnotations.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeAnnotations.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeAnnotations.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeAxis.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeAxis.IsInversed">
+            <summary>
+            Enables or disables the inversed axis.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeAxis.LabelStyle">
+            <summary>
+            Sets and gets the options for customizing the appearance of the label in axis.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeAxis.Line">
+            <summary>
+            Sets and gets the options for customizing the appearance of the axis line.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeAxis.MajorTicks">
+            <summary>
+            Sets and gets the options for customizing the major tick lines.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeAxis.Maximum">
+            <summary>
+            Sets and gets the maximum value for the axis.
+            </summary>
+            <value>
+            The default value is 100
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeAxis.Minimum">
+            <summary>
+            Sets and gets the minimum value for the axis.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeAxis.MinorTicks">
+            <summary>
+            Sets and gets the options for customizing the minor tick lines.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeAxis.OpposedPosition">
+            <summary>
+            Enables or disables the opposed position of the axis in the linear gauge.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeAxis.Pointers">
+            <summary>
+            Sets and gets the options for customizing the pointers of an axis.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeAxis.Ranges">
+            <summary>
+            Sets and gets the options for customizing the ranges of an axis.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeAxis.ShowLastLabel">
+            <summary>
+            Shows or hides the last label in the axis of the linear gauge.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeAxes.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeAxes.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeAxes.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeBorder.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeBorder.Color">
+            <summary>
+            Sets and gets the color of the border. This property accepts value in hex code, rgba string as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeBorder.DashArray">
+            <summary>
+            Sets and gets the dash-array of the border.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeBorder.Width">
+            <summary>
+            Sets and gets the width of the border.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeBorder.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeBorder.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeColorStop.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeColorStop.Color">
+            <summary>
+            Specifies the color of the gradient.
+            </summary>
+            <value>
+            The default value is "#000000"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeColorStop.Offset">
+            <summary>
+            Specifies the offset of the gradient.
+            </summary>
+            <value>
+            The default value is "0%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeColorStop.Opacity">
+            <summary>
+            Specifies the opacity of the gradient.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeColorStop.Style">
+            <summary>
+            Specifies the style of the gradient.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeColorStops.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeColorStops.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeColorStops.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeContainer.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeContainer.BackgroundColor">
+            <summary>
+            Sets and gets the background color of the container in linear gauge.
+            </summary>
+            <value>
+            The default value is "transparent"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeContainer.Border">
+            <summary>
+            Sets and gets the options to customize the border of container.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeContainer.Height">
+            <summary>
+            Sets and gets the height of the container in linear gauge.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeContainer.Offset">
+            <summary>
+            Sets and gets the offset value from where the container must be placed in the linear gauge.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeContainer.RoundedCornerRadius">
+            <summary>
+            Sets and gets the corner radius for the rounded rectangle container in linear gauge.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeContainer.Type">
+            <summary>
+            Sets and gets the type of container in linear gauge.
+            </summary>
+            <value>
+            The default value is ContainerType.Normal
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeContainer.Width">
+            <summary>
+            Sets and gets the width of the container in linear gauge.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeContainer.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeContainer.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeFont.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeFont.Color">
+            <summary>
+            Sets and gets the font color for text.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeFont.FontFamily">
+            <summary>
+            Sets and gets the font-family for text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeFont.FontStyle">
+            <summary>
+            Sets and gets the font style for the text.
+            </summary>
+            <value>
+            The default value is "Normal"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeFont.FontWeight">
+            <summary>
+            Sets and gets the font weight of the text.
+            </summary>
+            <value>
+            The default value is "Regular"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeFont.Opacity">
+            <summary>
+            Sets and gets the opacity of the text.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeFont.Size">
+            <summary>
+            Sets and gets the size of the font in text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeFont.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeFont.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeGradientPosition.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeGradientPosition.X">
+            <summary>
+            Specifies the horizontal position of the gradient.
+            </summary>
+            <value>
+            The default value is "0%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeGradientPosition.Y">
+            <summary>
+            Specifies the vertical position of the gradient.
+            </summary>
+            <value>
+            The default value is "0%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeGradientPosition.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeGradientPosition.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeLabel.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeLabel.Font">
+            <summary>
+            Sets and gets the options for customizing the style of the text in axis labels.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeLabel.Format">
+            <summary>
+            Sets and gets the format for the axis label. This property accepts any global format string like 'C', 'n1', 'P' etc.
+            Also accepts placeholder like '{value}°C' in which value represent the axis label e.g. 20°C.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeLabel.Offset">
+            <summary>
+            Sets and gets the offset value from where the labels must be placed from the axis in linear gauge.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeLabel.Position">
+            <summary>
+            Sets and gets the position of the axis label in linear gauge.
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.LinearGauge.Position.Auto
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeLabel.UseRangeColor">
+            <summary>
+            Enables or disables to use the color of the ranges in the labels of the linear gauge.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeLabel.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeLabel.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeLine.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeLine.Color">
+            <summary>
+            Sets and gets the color for the axis line.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeLine.DashArray">
+            <summary>
+            Sets and gets the dash-array of the axis line.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeLine.Height">
+            <summary>
+            Sets and gets the height of the axis line.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeLine.Offset">
+            <summary>
+            Sets and gets the offset value from where the axis line must be placed in linear gauge.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeLine.Width">
+            <summary>
+            Sets and gets the width of the axis line.
+            </summary>
+            <value>
+            The default value is 2
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeLine.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeLine.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.AllowImageExport">
+            <summary>
+            Enables or disables the export to image functionality in linear gauge.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.AllowMargin">
+            <summary>
+            Enables or disables the ability of the gauge to be rendered to the complete width. The left, right, top and bottom spacing will not be considered in the gauge when this property is disabled.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.AllowPdfExport">
+            <summary>
+            Enables or disables the export to PDF functionality in linear gauge.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.AllowPrint">
+            <summary>
+            Enables or disables the print functionality in linear gauge.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.AnimationDuration">
+            <summary>
+            Defines the duration of the loading animation in linear gauge, which animates the
+            axis line, ticks, axis labels, ranges, pointers, and annotations. The value of this property will be in milliseconds.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.Annotations">
+            <summary>
+            Specifies the options for customizing the annotation of linear gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.Axes">
+            <summary>
+            Specifies the options for customizing the axis in linear gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.Background">
+            <summary>
+            Specifies the background color of the gauge. This property accepts value in hex code, rgba string as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is "transparent"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.Border">
+            <summary>
+            Specifies the options for customizing the style properties of the border for linear gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.Container">
+            <summary>
+            Specifies the options for customizing the container in linear gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.Description">
+            <summary>
+            Sets and gets the information about gauge for assistive technology.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.EdgeLabelPlacement">
+            <summary>
+            Specifies the placement of the label in linear gauge.
+            </summary>
+            <value>
+            The default value is LabelPlacement.None
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.Format">
+            <summary>
+            Specifies the format to apply for internationalization in linear gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.Height">
+            <summary>
+            Specifies the height of the linear gauge as a string in order to provide input as both like '100px' or '100%'.
+            If specified as '100%, gauge will render to the full height of its parent element.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.Margin">
+            <summary>
+            Specifies the options to customize the margins of the linear gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.Orientation">
+            <summary>
+            Specifies the orientation of the rendering of the linear gauge.
+            </summary>
+            <value>
+            The default value is Orientation.Vertical
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.RangePalettes">
+            <summary>
+            Specifies the color palette for axis ranges in linear gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.TabIndex">
+            <summary>
+            Specifies the tab index value for the linear gauge.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.Theme">
+            <summary>
+            Sets and gets the theme styles supported for linear gauge. When the theme is set, the styles associated with the theme will be set in the gauge.
+            </summary>
+            <value>
+            The default value is LinearGaugeTheme.Material
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.Title">
+            <summary>
+            Specifies the title for linear gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.TitleStyle">
+            <summary>
+            Specifies the options for customizing the appearance of title for linear gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.Tooltip">
+            <summary>
+            Specifies the options for customizing the tooltip in linear gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.UseGroupingSeparator">
+            <summary>
+            Enables or disables a grouping separator should be used for a number.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.Width">
+            <summary>
+            Specifies the width of the linear gauge as a string in order to provide input as both like '100px' or '100%'.
+            If specified as '100%, gauge will render to the full width of its parent element.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.AnimationComplete">
+            <summary>
+            Triggers after completing the animation for pointer.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.AnnotationRender">
+            <summary>
+            Triggers before each annotation gets rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.AxisLabelRender">
+            <summary>
+            Triggers before each axis label gets rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.BeforePrint">
+            <summary>
+            Triggers before the print functionality gets started.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.DragEnd">
+            <summary>
+            Triggers after the pointer is dragged.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.DragMove">
+            <summary>
+            Triggers while dragging the pointers.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.DragStart">
+            <summary>
+            Triggers before the pointer is dragged.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.GaugeMouseDown">
+            <summary>
+            Triggers when performing the mouse down operation on gauge area.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.GaugeMouseLeave">
+            <summary>
+            Triggers when performing the mouse leave operation from the gauge area.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.GaugeMouseMove">
+            <summary>
+            Triggers when performing the mouse move operation on gauge area.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.GaugeMouseUp">
+            <summary>
+            Triggers when performing mouse up operation on gauge area.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.Load">
+            <summary>
+            Triggers before the gauge gets rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.Loaded">
+            <summary>
+            Triggers after the gauge gets rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.Resized">
+            <summary>
+            Triggers to notify the resize of the linear gauge when the window is resized.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.TooltipRender">
+            <summary>
+            Triggers before the tooltip get rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGauge.ValueChange">
+            <summary>
+            Triggers while changing the value of the pointer by UI interaction.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeAnnotationBuilder.AxisIndex(System.Double)">
+            <summary>
+            Sets and gets the axis index which places the annotation in the specified axis in the linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeAnnotationBuilder.AxisValue(System.Double)">
+            <summary>
+            Sets and gets the value of axis which places the annotation near the specified axis value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeAnnotationBuilder.Content(System.String)">
+            <summary>
+            Sets and gets the content for the annotation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeAnnotationBuilder.Font(Syncfusion.EJ2.LinearGauge.LinearGaugeFont)">
+            <summary>
+            Sets and gets the options to customize the font of the annotation in linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeAnnotationBuilder.HorizontalAlignment(Syncfusion.EJ2.LinearGauge.Placement)">
+            <summary>
+            Sets and gets the horizontal alignment of annotation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeAnnotationBuilder.VerticalAlignment(Syncfusion.EJ2.LinearGauge.Placement)">
+            <summary>
+            Sets and gets the vertical alignment of annotation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeAnnotationBuilder.X(System.Double)">
+            <summary>
+            Sets and gets the x position for the annotation in linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeAnnotationBuilder.Y(System.Double)">
+            <summary>
+            Sets and gets the y position for the annotation in linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeAnnotationBuilder.ZIndex(System.String)">
+            <summary>
+            Sets and gets the z-index of the annotation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeAxisBuilder.IsInversed(System.Boolean)">
+            <summary>
+            Enables or disables the inversed axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeAxisBuilder.LabelStyle(Syncfusion.EJ2.LinearGauge.LinearGaugeLabel)">
+            <summary>
+            Sets and gets the options for customizing the appearance of the label in axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeAxisBuilder.Line(Syncfusion.EJ2.LinearGauge.LinearGaugeLine)">
+            <summary>
+            Sets and gets the options for customizing the appearance of the axis line.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeAxisBuilder.MajorTicks(Syncfusion.EJ2.LinearGauge.LinearGaugeTick)">
+            <summary>
+            Sets and gets the options for customizing the major tick lines.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeAxisBuilder.Maximum(System.Double)">
+            <summary>
+            Sets and gets the maximum value for the axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeAxisBuilder.Minimum(System.Double)">
+            <summary>
+            Sets and gets the minimum value for the axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeAxisBuilder.MinorTicks(Syncfusion.EJ2.LinearGauge.LinearGaugeTick)">
+            <summary>
+            Sets and gets the options for customizing the minor tick lines.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeAxisBuilder.OpposedPosition(System.Boolean)">
+            <summary>
+            Enables or disables the opposed position of the axis in the linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeAxisBuilder.Pointers(System.Collections.Generic.List{Syncfusion.EJ2.LinearGauge.LinearGaugePointer})">
+            <summary>
+            Sets and gets the options for customizing the pointers of an axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeAxisBuilder.Ranges(System.Collections.Generic.List{Syncfusion.EJ2.LinearGauge.LinearGaugeRange})">
+            <summary>
+            Sets and gets the options for customizing the ranges of an axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeAxisBuilder.ShowLastLabel(System.Boolean)">
+            <summary>
+            Shows or hides the last label in the axis of the linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBorderBuilder.Color(System.String)">
+            <summary>
+            Sets and gets the color of the border. This property accepts value in hex code, rgba string as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBorderBuilder.DashArray(System.String)">
+            <summary>
+            Sets and gets the dash-array of the border.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBorderBuilder.Width(System.Double)">
+            <summary>
+            Sets and gets the width of the border.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.AllowImageExport(System.Boolean)">
+            <summary>
+            Enables or disables the export to image functionality in linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.AllowMargin(System.Boolean)">
+            <summary>
+            Enables or disables the ability of the gauge to be rendered to the complete width. The left, right, top and bottom spacing will not be considered in the gauge when this property is disabled.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.AllowPdfExport(System.Boolean)">
+            <summary>
+            Enables or disables the export to PDF functionality in linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.AllowPrint(System.Boolean)">
+            <summary>
+            Enables or disables the print functionality in linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.AnimationDuration(System.Double)">
+            <summary>
+            Defines the duration of the loading animation in linear gauge, which animates the
+            axis line, ticks, axis labels, ranges, pointers, and annotations. The value of this property will be in milliseconds.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.Annotations(System.Collections.Generic.List{Syncfusion.EJ2.LinearGauge.LinearGaugeAnnotation})">
+            <summary>
+            Specifies the options for customizing the annotation of linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.Axes(System.Collections.Generic.List{Syncfusion.EJ2.LinearGauge.LinearGaugeAxis})">
+            <summary>
+            Specifies the options for customizing the axis in linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.Background(System.String)">
+            <summary>
+            Specifies the background color of the gauge. This property accepts value in hex code, rgba string as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.Border(Syncfusion.EJ2.LinearGauge.LinearGaugeBorder)">
+            <summary>
+            Specifies the options for customizing the style properties of the border for linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.Container(Syncfusion.EJ2.LinearGauge.LinearGaugeContainer)">
+            <summary>
+            Specifies the options for customizing the container in linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.Description(System.String)">
+            <summary>
+            Sets and gets the information about gauge for assistive technology.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.EdgeLabelPlacement(Syncfusion.EJ2.LinearGauge.LabelPlacement)">
+            <summary>
+            Specifies the placement of the label in linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.Format(System.String)">
+            <summary>
+            Specifies the format to apply for internationalization in linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.Height(System.String)">
+            <summary>
+            Specifies the height of the linear gauge as a string in order to provide input as both like '100px' or '100%'.
+            If specified as '100%, gauge will render to the full height of its parent element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.Margin(Syncfusion.EJ2.LinearGauge.LinearGaugeMargin)">
+            <summary>
+            Specifies the options to customize the margins of the linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.Orientation(Syncfusion.EJ2.LinearGauge.Orientation)">
+            <summary>
+            Specifies the orientation of the rendering of the linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.RangePalettes(System.String[])">
+            <summary>
+            Specifies the color palette for axis ranges in linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.TabIndex(System.Double)">
+            <summary>
+            Specifies the tab index value for the linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.Theme(Syncfusion.EJ2.LinearGauge.LinearGaugeTheme)">
+            <summary>
+            Sets and gets the theme styles supported for linear gauge. When the theme is set, the styles associated with the theme will be set in the gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.Title(System.String)">
+            <summary>
+            Specifies the title for linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.TitleStyle(Syncfusion.EJ2.LinearGauge.LinearGaugeFont)">
+            <summary>
+            Specifies the options for customizing the appearance of title for linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.Tooltip(Syncfusion.EJ2.LinearGauge.LinearGaugeTooltipSettings)">
+            <summary>
+            Specifies the options for customizing the tooltip in linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.UseGroupingSeparator(System.Boolean)">
+            <summary>
+            Enables or disables a grouping separator should be used for a number.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.Width(System.String)">
+            <summary>
+            Specifies the width of the linear gauge as a string in order to provide input as both like '100px' or '100%'.
+            If specified as '100%, gauge will render to the full width of its parent element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.AnimationComplete(System.String)">
+            <summary>
+            Triggers after completing the animation for pointer.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.AnnotationRender(System.String)">
+            <summary>
+            Triggers before each annotation gets rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.AxisLabelRender(System.String)">
+            <summary>
+            Triggers before each axis label gets rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.BeforePrint(System.String)">
+            <summary>
+            Triggers before the print functionality gets started.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.DragEnd(System.String)">
+            <summary>
+            Triggers after the pointer is dragged.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.DragMove(System.String)">
+            <summary>
+            Triggers while dragging the pointers.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.DragStart(System.String)">
+            <summary>
+            Triggers before the pointer is dragged.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.GaugeMouseDown(System.String)">
+            <summary>
+            Triggers when performing the mouse down operation on gauge area.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.GaugeMouseLeave(System.String)">
+            <summary>
+            Triggers when performing the mouse leave operation from the gauge area.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.GaugeMouseMove(System.String)">
+            <summary>
+            Triggers when performing the mouse move operation on gauge area.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.GaugeMouseUp(System.String)">
+            <summary>
+            Triggers when performing mouse up operation on gauge area.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.Load(System.String)">
+            <summary>
+            Triggers before the gauge gets rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.Loaded(System.String)">
+            <summary>
+            Triggers after the gauge gets rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.Resized(System.String)">
+            <summary>
+            Triggers to notify the resize of the linear gauge when the window is resized.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.TooltipRender(System.String)">
+            <summary>
+            Triggers before the tooltip get rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeBuilder.ValueChange(System.String)">
+            <summary>
+            Triggers while changing the value of the pointer by UI interaction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeColorStopBuilder.Color(System.String)">
+            <summary>
+            Specifies the color of the gradient.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeColorStopBuilder.Offset(System.String)">
+            <summary>
+            Specifies the offset of the gradient.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeColorStopBuilder.Opacity(System.Double)">
+            <summary>
+            Specifies the opacity of the gradient.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeColorStopBuilder.Style(System.String)">
+            <summary>
+            Specifies the style of the gradient.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeContainerBuilder.BackgroundColor(System.String)">
+            <summary>
+            Sets and gets the background color of the container in linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeContainerBuilder.Border(Syncfusion.EJ2.LinearGauge.LinearGaugeBorder)">
+            <summary>
+            Sets and gets the options to customize the border of container.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeContainerBuilder.Height(System.Double)">
+            <summary>
+            Sets and gets the height of the container in linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeContainerBuilder.Offset(System.Double)">
+            <summary>
+            Sets and gets the offset value from where the container must be placed in the linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeContainerBuilder.RoundedCornerRadius(System.Double)">
+            <summary>
+            Sets and gets the corner radius for the rounded rectangle container in linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeContainerBuilder.Type(Syncfusion.EJ2.LinearGauge.ContainerType)">
+            <summary>
+            Sets and gets the type of container in linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeContainerBuilder.Width(System.Double)">
+            <summary>
+            Sets and gets the width of the container in linear gauge.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.LinearGauge.LabelPlacement">
+            <summary>
+            Defines the placement of the label in linear gauge.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.LinearGauge.Orientation">
+            <summary>
+            Defines the type of gauge orientation.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.LinearGauge.LinearGaugeTheme">
+            <summary>
+            Defines theme supported for the linear gauge.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.LinearGauge.Position">
+            <summary>
+            Defines the position of ticks, labels, pointers, and ranges.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.LinearGauge.MarkerType">
+            <summary>
+            Defines the type of marker.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.LinearGauge.Placement">
+            <summary>
+            Defines the place of the pointer.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.LinearGauge.Point">
+            <summary>
+            Defines type of pointer in linear gauge.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.LinearGauge.ContainerType">
+            <summary>
+            Defines the container type.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.LinearGauge.TooltipPosition">
+            <summary>
+            Specifies the tooltip position for the range in linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeFontBuilder.Color(System.String)">
+            <summary>
+            Sets and gets the font color for text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeFontBuilder.FontFamily(System.String)">
+            <summary>
+            Sets and gets the font-family for text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeFontBuilder.FontStyle(System.String)">
+            <summary>
+            Sets and gets the font style for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeFontBuilder.FontWeight(System.String)">
+            <summary>
+            Sets and gets the font weight of the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeFontBuilder.Opacity(System.Double)">
+            <summary>
+            Sets and gets the opacity of the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeFontBuilder.Size(System.String)">
+            <summary>
+            Sets and gets the size of the font in text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeGradientPositionBuilder.X(System.String)">
+            <summary>
+            Specifies the horizontal position of the gradient.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeGradientPositionBuilder.Y(System.String)">
+            <summary>
+            Specifies the vertical position of the gradient.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeLabelBuilder.Font(Syncfusion.EJ2.LinearGauge.LinearGaugeFont)">
+            <summary>
+            Sets and gets the options for customizing the style of the text in axis labels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeLabelBuilder.Format(System.String)">
+            <summary>
+            Sets and gets the format for the axis label. This property accepts any global format string like 'C', 'n1', 'P' etc.
+            Also accepts placeholder like '{value}°C' in which value represent the axis label e.g. 20°C.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeLabelBuilder.Offset(System.Double)">
+            <summary>
+            Sets and gets the offset value from where the labels must be placed from the axis in linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeLabelBuilder.Position(Syncfusion.EJ2.LinearGauge.Position)">
+            <summary>
+            Sets and gets the position of the axis label in linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeLabelBuilder.UseRangeColor(System.Boolean)">
+            <summary>
+            Enables or disables to use the color of the ranges in the labels of the linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeLinearGradientBuilder.ColorStop(System.Collections.Generic.List{Syncfusion.EJ2.LinearGauge.LinearGaugeColorStop})">
+            <summary>
+            Specifies the color, opacity, offset and style of the linear gradient.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeLinearGradientBuilder.EndValue(System.String)">
+            <summary>
+            Specifies the end value of the linear gradient.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeLinearGradientBuilder.StartValue(System.String)">
+            <summary>
+            Specifies the start value of the linear gradient.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeLineBuilder.Color(System.String)">
+            <summary>
+            Sets and gets the color for the axis line.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeLineBuilder.DashArray(System.String)">
+            <summary>
+            Sets and gets the dash-array of the axis line.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeLineBuilder.Height(System.Double)">
+            <summary>
+            Sets and gets the height of the axis line.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeLineBuilder.Offset(System.Double)">
+            <summary>
+            Sets and gets the offset value from where the axis line must be placed in linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeLineBuilder.Width(System.Double)">
+            <summary>
+            Sets and gets the width of the axis line.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeMarginBuilder.Bottom(System.Double)">
+            <summary>
+            Sets and gets the bottom margin for linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeMarginBuilder.Left(System.Double)">
+            <summary>
+            Sets and gets the left margin for linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeMarginBuilder.Right(System.Double)">
+            <summary>
+            Sets and gets the right margin for linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeMarginBuilder.Top(System.Double)">
+            <summary>
+            Sets and gets the top margin for linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugePointerBuilder.AnimationDuration(System.Double)">
+            <summary>
+            Sets and gets the duration of animation in pointer.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugePointerBuilder.Border(Syncfusion.EJ2.LinearGauge.LinearGaugeBorder)">
+            <summary>
+            Sets and gets the options to customize the style properties of the border for pointers.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugePointerBuilder.Color(System.String)">
+            <summary>
+            Sets and gets the color of the pointer.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugePointerBuilder.Description(System.String)">
+            <summary>
+            Sets and gets the description for the pointer.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugePointerBuilder.EnableDrag(System.Boolean)">
+            <summary>
+            Enables or disables the drag movement of pointer to update the pointer value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugePointerBuilder.Height(System.Double)">
+            <summary>
+            Sets and gets the height of the pointer.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugePointerBuilder.ImageUrl(System.String)">
+            <summary>
+            Sets and gets the URL path for the image in marker when the marker type is set as image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugePointerBuilder.LinearGradient(Syncfusion.EJ2.LinearGauge.LinearGaugeLinearGradient)">
+            <summary>
+            Sets and gets the properties to render a linear gradient for the pointer.
+            If both linear and radial gradient is set, then the linear gradient will be rendered in the pointer.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugePointerBuilder.MarkerType(Syncfusion.EJ2.LinearGauge.MarkerType)">
+            <summary>
+            Sets and gets the type of the marker for pointers in axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugePointerBuilder.Offset(System.String)">
+            <summary>
+            Sets and gets the value to position the pointer from the axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugePointerBuilder.Offset(System.Double)">
+            <summary>
+            Sets and gets the value to position the pointer from the axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugePointerBuilder.Opacity(System.Double)">
+            <summary>
+            Sets and gets the opacity of pointer in linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugePointerBuilder.Placement(Syncfusion.EJ2.LinearGauge.Placement)">
+            <summary>
+            Sets and gets the place of the pointer.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugePointerBuilder.Position(Syncfusion.EJ2.LinearGauge.Position)">
+            <summary>
+            Sets and gets the position of the pointer.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugePointerBuilder.RadialGradient(Syncfusion.EJ2.LinearGauge.LinearGaugeRadialGradient)">
+            <summary>
+            Sets and gets the properties to render a radial gradient for the pointer.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugePointerBuilder.RoundedCornerRadius(System.Double)">
+            <summary>
+            Sets and gets the corner radius for pointer.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugePointerBuilder.Text(System.String)">
+            <summary>
+            Specifies the text that will be displayed as the pointer in Linear Gauge. To display the text pointer, the `markerType` property must be set to `Text`.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugePointerBuilder.TextStyle(System.Object)">
+            <summary>
+            Defines the font properties such as font-size, font family and others for the text pointer.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugePointerBuilder.Type(Syncfusion.EJ2.LinearGauge.Point)">
+            <summary>
+            Sets and gets the type of pointer in axis. There are two types of pointers: Marker and Bar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugePointerBuilder.Value(System.Double)">
+            <summary>
+            Sets and gets the value of the pointer in axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugePointerBuilder.Width(System.Double)">
+            <summary>
+            Sets and gets the width of the pointer.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeRadialGradientBuilder.ColorStop(System.Collections.Generic.List{Syncfusion.EJ2.LinearGauge.LinearGaugeColorStop})">
+            <summary>
+            Specifies the color, opacity, offset and style of the radial gradient.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeRadialGradientBuilder.InnerPosition(Syncfusion.EJ2.LinearGauge.LinearGaugeGradientPosition)">
+            <summary>
+            Specifies the inner position of the radial gradient.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeRadialGradientBuilder.OuterPosition(Syncfusion.EJ2.LinearGauge.LinearGaugeGradientPosition)">
+            <summary>
+            Specifies the outer position of the radial gradient.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeRadialGradientBuilder.Radius(System.String)">
+            <summary>
+            Specifies the radius of the radial gradient.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeRangeBuilder.Border(Syncfusion.EJ2.LinearGauge.LinearGaugeBorder)">
+            <summary>
+            Sets and gets the options to customize the style properties of the border for the axis range.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeRangeBuilder.Color(System.String)">
+            <summary>
+            Sets and gets the color of the axis range.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeRangeBuilder.End(System.Double)">
+            <summary>
+            Sets and gets the end value for the range in axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeRangeBuilder.EndWidth(System.Double)">
+            <summary>
+            Sets and gets the width for the end of the range in axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeRangeBuilder.LinearGradient(Syncfusion.EJ2.LinearGauge.LinearGaugeLinearGradient)">
+            <summary>
+            Sets and gets the properties to render a linear gradient for the range.
+            If both linear and radial gradient is set, then the linear gradient will be rendered in the range.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeRangeBuilder.Offset(System.String)">
+            <summary>
+            Sets and gets the offset value from where the range must be placed from the axis in linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeRangeBuilder.Offset(System.Double)">
+            <summary>
+            Sets and gets the offset value from where the range must be placed from the axis in linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeRangeBuilder.Position(Syncfusion.EJ2.LinearGauge.Position)">
+            <summary>
+            Sets and gets the position to place the ranges in the axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeRangeBuilder.RadialGradient(Syncfusion.EJ2.LinearGauge.LinearGaugeRadialGradient)">
+            <summary>
+            Sets and gets the properties to render a radial gradient for the range.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeRangeBuilder.Start(System.Double)">
+            <summary>
+            Sets and gets the start value for the range in axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeRangeBuilder.StartWidth(System.Double)">
+            <summary>
+            Sets and gets the width for the start of the range in axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeTickBuilder.Color(System.String)">
+            <summary>
+            Sets and gets the color for the major or minor tick line. This property accepts value in hex code,
+            rgba string as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeTickBuilder.Height(System.Double)">
+            <summary>
+            Sets and gets the height of the tick line in the axis. The default value is 20 for major ticks and 10 for minor ticks.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeTickBuilder.Interval(System.Double)">
+            <summary>
+            Sets and gets the gap between the ticks in the axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeTickBuilder.Offset(System.Double)">
+            <summary>
+            Sets and gets the offset value from where the ticks must be placed from the axis in linear gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeTickBuilder.Position(Syncfusion.EJ2.LinearGauge.Position)">
+            <summary>
+            Sets and gets the value to place the ticks in the axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeTickBuilder.Width(System.Double)">
+            <summary>
+            Sets and gets the width of the tick line in the axis. The default value is 2 for major ticks and 1 for minor ticks.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeTooltipSettingsBuilder.Border(Syncfusion.EJ2.LinearGauge.LinearGaugeBorder)">
+            <summary>
+            Sets and gets the options to customize the border for tooltip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeTooltipSettingsBuilder.Enable(System.Boolean)">
+            <summary>
+            Enables or disables the visibility of tooltip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeTooltipSettingsBuilder.EnableAnimation(System.Boolean)">
+            <summary>
+            Enables or disables the animation for the tooltip while moving from one place to another.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeTooltipSettingsBuilder.Fill(System.String)">
+            <summary>
+            Sets and gets the color of the tooltip. This property accepts value in hex code, rgba string as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeTooltipSettingsBuilder.Format(System.String)">
+            <summary>
+            Sets and gets the format of the tooltip content in linear gauge. Use "{value}" as a placeholder
+            text to display the corresponding pointer value of in the tooltip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeTooltipSettingsBuilder.Position(Syncfusion.EJ2.LinearGauge.TooltipPosition)">
+            <summary>
+            Sets and gets the position type to place the tooltip in the axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeTooltipSettingsBuilder.RangeSettings(System.Object)">
+            <summary>
+            Sets and gets the options to customize the range tooltip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeTooltipSettingsBuilder.ShowAtMousePosition(System.Boolean)">
+            <summary>
+            Enables and disables to show the tooltip of the pointer at mouse position. When set as false which is the default value, the tooltip will be displayed over the axis line.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeTooltipSettingsBuilder.Template(System.String)">
+            <summary>
+            Sets and gets the custom template to format the tooltip content.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeTooltipSettingsBuilder.TextStyle(Syncfusion.EJ2.LinearGauge.LinearGaugeFont)">
+            <summary>
+            Sets and gets the options to customize the text in tooltip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeTooltipSettingsBuilder.Type(System.String[])">
+            <summary>
+            Sets and gets the option to display the tooltip for range and pointer.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeLinearGradient.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeLinearGradient.ColorStop">
+            <summary>
+            Specifies the color, opacity, offset and style of the linear gradient.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeLinearGradient.EndValue">
+            <summary>
+            Specifies the end value of the linear gradient.
+            </summary>
+            <value>
+            The default value is "100%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeLinearGradient.StartValue">
+            <summary>
+            Specifies the start value of the linear gradient.
+            </summary>
+            <value>
+            The default value is "0%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeLinearGradient.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeLinearGradient.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeMargin.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeMargin.Bottom">
+            <summary>
+            Sets and gets the bottom margin for linear gauge.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeMargin.Left">
+            <summary>
+            Sets and gets the left margin for linear gauge.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeMargin.Right">
+            <summary>
+            Sets and gets the right margin for linear gauge.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeMargin.Top">
+            <summary>
+            Sets and gets the top margin for linear gauge.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeMargin.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeMargin.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugePointer.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugePointer.AnimationDuration">
+            <summary>
+            Sets and gets the duration of animation in pointer.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugePointer.Border">
+            <summary>
+            Sets and gets the options to customize the style properties of the border for pointers.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugePointer.Color">
+            <summary>
+            Sets and gets the color of the pointer.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugePointer.Description">
+            <summary>
+            Sets and gets the description for the pointer.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugePointer.EnableDrag">
+            <summary>
+            Enables or disables the drag movement of pointer to update the pointer value.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugePointer.Height">
+            <summary>
+            Sets and gets the height of the pointer.
+            </summary>
+            <value>
+            The default value is 20
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugePointer.ImageUrl">
+            <summary>
+            Sets and gets the URL path for the image in marker when the marker type is set as image.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugePointer.LinearGradient">
+            <summary>
+            Sets and gets the properties to render a linear gradient for the pointer.
+            If both linear and radial gradient is set, then the linear gradient will be rendered in the pointer.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugePointer.MarkerType">
+            <summary>
+            Sets and gets the type of the marker for pointers in axis.
+            </summary>
+            <value>
+            The default value is MarkerType.InvertedTriangle
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugePointer.Offset">
+            <summary>
+            Sets and gets the value to position the pointer from the axis.
+            </summary>
+            <value>
+            The default value is "0"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugePointer.Opacity">
+            <summary>
+            Sets and gets the opacity of pointer in linear gauge.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugePointer.Placement">
+            <summary>
+            Sets and gets the place of the pointer.
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.LinearGauge.Placement.Far
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugePointer.Position">
+            <summary>
+            Sets and gets the position of the pointer.
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.LinearGauge.Position.Auto
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugePointer.RadialGradient">
+            <summary>
+            Sets and gets the properties to render a radial gradient for the pointer.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugePointer.RoundedCornerRadius">
+            <summary>
+            Sets and gets the corner radius for pointer.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugePointer.Text">
+            <summary>
+            Specifies the text that will be displayed as the pointer in Linear Gauge. To display the text pointer, the `markerType` property must be set to `Text`.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugePointer.TextStyle">
+            <summary>
+            Defines the font properties such as font-size, font family and others for the text pointer.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugePointer.Type">
+            <summary>
+            Sets and gets the type of pointer in axis. There are two types of pointers: Marker and Bar.
+            </summary>
+            <value>
+            The default value is Point.Marker
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugePointer.Value">
+            <summary>
+            Sets and gets the value of the pointer in axis.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugePointer.Width">
+            <summary>
+            Sets and gets the width of the pointer.
+            </summary>
+            <value>
+            The default value is 20
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugePointers.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugePointers.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugePointers.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeRadialGradient.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeRadialGradient.ColorStop">
+            <summary>
+            Specifies the color, opacity, offset and style of the radial gradient.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeRadialGradient.InnerPosition">
+            <summary>
+            Specifies the inner position of the radial gradient.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeRadialGradient.OuterPosition">
+            <summary>
+            Specifies the outer position of the radial gradient.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeRadialGradient.Radius">
+            <summary>
+            Specifies the radius of the radial gradient.
+            </summary>
+            <value>
+            The default value is "0%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeRadialGradient.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeRadialGradient.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeRange.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeRange.Border">
+            <summary>
+            Sets and gets the options to customize the style properties of the border for the axis range.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeRange.Color">
+            <summary>
+            Sets and gets the color of the axis range.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeRange.End">
+            <summary>
+            Sets and gets the end value for the range in axis.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeRange.EndWidth">
+            <summary>
+            Sets and gets the width for the end of the range in axis.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeRange.LinearGradient">
+            <summary>
+            Sets and gets the properties to render a linear gradient for the range.
+            If both linear and radial gradient is set, then the linear gradient will be rendered in the range.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeRange.Offset">
+            <summary>
+            Sets and gets the offset value from where the range must be placed from the axis in linear gauge.
+            </summary>
+            <value>
+            The default value is "0"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeRange.Position">
+            <summary>
+            Sets and gets the position to place the ranges in the axis.
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.LinearGauge.Position.Outside
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeRange.RadialGradient">
+            <summary>
+            Sets and gets the properties to render a radial gradient for the range.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeRange.Start">
+            <summary>
+            Sets and gets the start value for the range in axis.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeRange.StartWidth">
+            <summary>
+            Sets and gets the width for the start of the range in axis.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeRanges.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGauge.LinearGaugeRanges.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeRanges.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeTick.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeTick.Color">
+            <summary>
+            Sets and gets the color for the major or minor tick line. This property accepts value in hex code,
+            rgba string as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeTick.Height">
+            <summary>
+            Sets and gets the height of the tick line in the axis. The default value is 20 for major ticks and 10 for minor ticks.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeTick.Interval">
+            <summary>
+            Sets and gets the gap between the ticks in the axis.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeTick.Offset">
+            <summary>
+            Sets and gets the offset value from where the ticks must be placed from the axis in linear gauge.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeTick.Position">
+            <summary>
+            Sets and gets the value to place the ticks in the axis.
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.LinearGauge.Position.Auto
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeTick.Width">
+            <summary>
+            Sets and gets the width of the tick line in the axis. The default value is 2 for major ticks and 1 for minor ticks.
+            </summary>
+            <value>
+            The default value is 2
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeTick.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeTick.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeTooltipSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeTooltipSettings.Border">
+            <summary>
+            Sets and gets the options to customize the border for tooltip.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeTooltipSettings.Enable">
+            <summary>
+            Enables or disables the visibility of tooltip.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeTooltipSettings.EnableAnimation">
+            <summary>
+            Enables or disables the animation for the tooltip while moving from one place to another.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeTooltipSettings.Fill">
+            <summary>
+            Sets and gets the color of the tooltip. This property accepts value in hex code, rgba string as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeTooltipSettings.Format">
+            <summary>
+            Sets and gets the format of the tooltip content in linear gauge. Use "{value}" as a placeholder
+            text to display the corresponding pointer value of in the tooltip.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeTooltipSettings.Position">
+            <summary>
+            Sets and gets the position type to place the tooltip in the axis.
+            </summary>
+            <value>
+            The default value is TooltipPosition.End
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeTooltipSettings.RangeSettings">
+            <summary>
+            Sets and gets the options to customize the range tooltip.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeTooltipSettings.ShowAtMousePosition">
+            <summary>
+            Enables and disables to show the tooltip of the pointer at mouse position. When set as false which is the default value, the tooltip will be displayed over the axis line.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeTooltipSettings.Template">
+            <summary>
+            Sets and gets the custom template to format the tooltip content.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeTooltipSettings.TextStyle">
+            <summary>
+            Sets and gets the options to customize the text in tooltip.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeTooltipSettings.Type">
+            <summary>
+            Sets and gets the option to display the tooltip for range and pointer.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeTooltipSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.LinearGauge.LinearGaugeTooltipSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="T:Syncfusion.EJ2.EJ2">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.LinearGauge(System.String)">
+            <summary>
+             Represents the Angular Linear Gauge Component. This tag is used to customize the properties of the linear gauge to visualize the data in linear scale. 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.LinearGauge(System.String,Syncfusion.EJ2.LinearGauge.LinearGauge)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.LinearGauge(System.String,Syncfusion.EJ2.LinearGauge.LinearGauge,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.LinearGaugeExtensions">
+            <summary>
+            Extension methods for LinearGauge components.
+            Resolves Html.EJS().X() calls after the project split by targeting EJ2Base,
+            which EJ2For&lt;TModel&gt; inherits — no view changes required.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGaugeExtensions.LinearGauge(Syncfusion.EJ2.EJ2Base,System.String)">
+            <summary>LinearGauge component — id only.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGaugeExtensions.LinearGauge(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.LinearGauge.LinearGauge)">
+            <summary>LinearGauge component — id + Model.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LinearGaugeExtensions.LinearGauge(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.LinearGauge.LinearGauge,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>LinearGauge component — id + Model + htmlAttr.</summary>
+        </member>
+    </members>
+</doc>

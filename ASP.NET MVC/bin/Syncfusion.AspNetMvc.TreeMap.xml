@@ -1,0 +1,2436 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.AspNetMvc.TreeMap</name>
+    </assembly>
+    <members>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapBorder.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapBorder.Color">
+            <summary>
+            Sets and gets the color of the border. This property accepts the value in hex code and rgba string as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is "#808080"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapBorder.Width">
+            <summary>
+            Defines the width of the border in the treemap.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapBorder.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapBorder.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapColorMapping.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapColorMapping.Color">
+            <summary>
+            Sets and gets the color for the color-mapping in treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapColorMapping.From">
+            <summary>
+            Sets and gets the value from which the range of color mapping starts.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapColorMapping.Label">
+            <summary>
+            Sets and gets the label text for the legend when it is rendered based on color mapping.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapColorMapping.MaxOpacity">
+            <summary>
+            Sets and gets the maximum opacity for the color-mapping in the treemap.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapColorMapping.MinOpacity">
+            <summary>
+            Sets and gets the minimum opacity for the color-mapping in the treemap.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapColorMapping.ShowLegend">
+            <summary>
+            Enables or disables the visibility of the legend for color mapping in the treemap.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapColorMapping.To">
+            <summary>
+            Sets and gets the value to which the range of color mapping ends.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapColorMapping.Value">
+            <summary>
+            Sets and gets the value for the color-mapping from the data source.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapColorMappings.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapColorMappings.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapColorMappings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapCommonTitleSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapCommonTitleSettings.Description">
+            <summary>
+            Define the description of the title for the accessibility in the treemap.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapCommonTitleSettings.Text">
+            <summary>
+            Sets and gets the text for the title in the treemap.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapCommonTitleSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapCommonTitleSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapFont.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapFont.Color">
+            <summary>
+            Sets and gets the color for the text in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapFont.FontFamily">
+            <summary>
+            Sets and gets the font family for the text in the treemap.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapFont.FontStyle">
+            <summary>
+            Sets and gets the font style for the text in the treemap.
+            </summary>
+            <value>
+            The default value is "Normal"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapFont.FontWeight">
+            <summary>
+            Sets and gets the font weight for the text in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapFont.Opacity">
+            <summary>
+            Sets and gets the opacity of the text in the treemap.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapFont.Size">
+            <summary>
+            Sets and gets the size for the text in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapFont.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapFont.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapHighlightSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapHighlightSettings.Border">
+            <summary>
+            Sets and gets the options for customizing the color and width of the border of the
+            highlighted item in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapHighlightSettings.Enable">
+            <summary>
+            Enables or disables the highlight functionality of the treemap.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapHighlightSettings.Fill">
+            <summary>
+            Sets and gets the highlight color of the treemap.
+            </summary>
+            <value>
+            The default value is "#808080"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapHighlightSettings.Mode">
+            <summary>
+            Sets and gets the element in which highlight must be done in the treemap.
+            </summary>
+            <value>
+            The default value is HighLightMode.Item
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapHighlightSettings.Opacity">
+            <summary>
+            Sets and gets the opacity of the treemap.
+            </summary>
+            <value>
+            The default value is "0.5"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapHighlightSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapHighlightSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapInitialDrillSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapInitialDrillSettings.GroupIndex">
+            <summary>
+            Sets and gets the initial rendering level index in the treemap.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapInitialDrillSettings.GroupName">
+            <summary>
+            Sets and gets the initial rendering level name in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapInitialDrillSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapInitialDrillSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettings.AutoFill">
+            <summary>
+            Enables or disables automatic filling of colors from the palette in the leaf items of the treemap.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettings.Border">
+            <summary>
+            Sets and gets the options for customizing the color and width of the border of the leaf item in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettings.ColorMapping">
+            <summary>
+            Sets and gets the options to customize color-mapping of the treemap leaf items.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettings.Fill">
+            <summary>
+            Sets and gets the fill color of leaf items in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettings.Gap">
+            <summary>
+            Sets and gets the gap between the leaf item in the treemap.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettings.InterSectAction">
+            <summary>
+            Sets and gets the actions to perform when labels intersects with other labels in a treemap leaf item.
+            </summary>
+            <value>
+            The default value is LabelAlignment.Trim
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettings.LabelFormat">
+            <summary>
+            Sets and gets the string to format the label text of leaf item in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettings.LabelPath">
+            <summary>
+            Sets and gets the value path from the data source for label of leaf item in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettings.LabelPosition">
+            <summary>
+            Sets and gets the position of the labels in the treemap.
+            </summary>
+            <value>
+            The default value is LabelPosition.TopLeft
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettings.LabelStyle">
+            <summary>
+            Sets and gets the options to customize the style of the labels of treemap leaf item.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettings.LabelTemplate">
+            <summary>
+            Sets and gets the label template of leaf item in the treemap to render custom elements in the labels.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettings.Opacity">
+            <summary>
+            Sets and gets the opacity of leaf item in the treemap.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettings.Padding">
+            <summary>
+            Sets and gets the padding of leaf item in the treemap.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettings.ShowLabels">
+            <summary>
+            Shows or hides the labels in the treemap.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettings.TemplatePosition">
+            <summary>
+            Sets and gets the position of the label template of treemap leaf item.
+            </summary>
+            <value>
+            The default value is LabelPosition.Center
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLegendSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLegendSettings.Alignment">
+            <summary>
+            Sets and gets the alignment of legend in the treemap.
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.TreeMap.Alignment.Center
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLegendSettings.Background">
+            <summary>
+            Sets and gets the background color of legend in the treemap.
+            </summary>
+            <value>
+            The default value is "transparent"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLegendSettings.Border">
+            <summary>
+            Sets and gets the options for customizing the color and width of the border of the legend in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLegendSettings.Fill">
+            <summary>
+            Sets and gets the shape color of legend in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLegendSettings.Height">
+            <summary>
+            Sets and gets the height of legend in the treemap.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLegendSettings.ImageUrl">
+            <summary>
+            Sets and gets the URL path of the legend shapes that is set as image.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLegendSettings.InvertedPointer">
+            <summary>
+            Enables or disables the pointer for interactive legend in the treemap.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLegendSettings.LabelDisplayMode">
+            <summary>
+            Sets and gets the action of legend item text when they intersect with each other.
+            </summary>
+            <value>
+            The default value is LabelIntersectAction.None
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLegendSettings.LabelPosition">
+            <summary>
+            Sets and gets the label position for interactive legend in the treemap.
+            </summary>
+            <value>
+            The default value is LabelPlacement.After
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLegendSettings.Location">
+            <summary>
+            Sets and gets the location to place the legend in a custom location in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLegendSettings.Mode">
+            <summary>
+            Sets and gets the mode of legend in the treemap. The modes available are default and interactive modes.
+            </summary>
+            <value>
+            The default value is LegendMode.Default
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLegendSettings.Opacity">
+            <summary>
+            Sets and gets the opacity of the legend in the treemap.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLegendSettings.Orientation">
+            <summary>
+            Sets and gets the orientation of legend in the treemap.
+            </summary>
+            <value>
+            The default value is LegendOrientation.None
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLegendSettings.Position">
+            <summary>
+            Sets and gets the position of legend in the treemap.
+            </summary>
+            <value>
+            The default value is LegendPosition.Bottom
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLegendSettings.RemoveDuplicateLegend">
+            <summary>
+            Enables or disables to remove the duplicate legend item.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLegendSettings.Shape">
+            <summary>
+            Sets and gets the shape of legend in the treemap.
+            </summary>
+            <value>
+            The default value is LegendShape.Circle
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLegendSettings.ShapeBorder">
+            <summary>
+            Sets and gets the options for customizing the color and width of the border of the legend shape in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLegendSettings.ShapeHeight">
+            <summary>
+            Sets and gets the height of the shapes of legend in the treemap.
+            </summary>
+            <value>
+            The default value is 15
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLegendSettings.ShapePadding">
+            <summary>
+            Sets and gets the shape padding of legend in the treemap.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLegendSettings.ShapeWidth">
+            <summary>
+            Sets and gets the width of the shapes in legend in the treemap.
+            </summary>
+            <value>
+            The default value is 15
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLegendSettings.ShowLegendPath">
+            <summary>
+            Sets and gets the value path from the data source for the visibility state of the legend item in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLegendSettings.TextStyle">
+            <summary>
+            Sets and gets the options to customize the text style of legend in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLegendSettings.Title">
+            <summary>
+            Sets and gets the options to customize the title of the legend in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLegendSettings.TitleStyle">
+            <summary>
+            Sets and gets the options to customize the text style of the legend item text in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLegendSettings.ValuePath">
+            <summary>
+            Sets and gets the value path from the data source to render legend in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLegendSettings.Visible">
+            <summary>
+            Enables or disables the visibility of legend in the treemap.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLegendSettings.Width">
+            <summary>
+            Sets and gets the width of legend in the treemap.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLegendSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLegendSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLevel.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLevel.AutoFill">
+            <summary>
+            Enables or disables the automatic filling of the colors from the palette in the items of the treemap.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLevel.Border">
+            <summary>
+            Sets and gets the options for customizing the color and width of the border of
+            the level leaf items of the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLevel.ColorMapping">
+            <summary>
+            Sets and gets the options for customizing the color-mapping of the level leaf items in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLevel.Fill">
+            <summary>
+            Sets and gets the fill color of the level leaf item in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLevel.GroupGap">
+            <summary>
+            Sets and gets the gap between the level leaf items in the treemap.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLevel.GroupPadding">
+            <summary>
+            Sets and gets the padding of level leaf items in the treemap.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLevel.GroupPath">
+            <summary>
+            Sets and gets the value path from the data source in the treemap to render the item.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLevel.HeaderAlignment">
+            <summary>
+            Sets and gets the alignment of the header of the treemap.
+            </summary>
+            <value>
+            The default value is Alignment.Near
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLevel.HeaderFormat">
+            <summary>
+            Sets and gets the string to format the header label of the level leaf items in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLevel.HeaderHeight">
+            <summary>
+            Sets and gets the height of header in the treemap.
+            </summary>
+            <value>
+            The default value is 20
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLevel.HeaderStyle">
+            <summary>
+            Sets and gets the options for customizing the text style of header label of the level leaf item.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLevel.HeaderTemplate">
+            <summary>
+            Sets and gets the template for header in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLevel.Opacity">
+            <summary>
+            Sets and gets the opacity in the level leaf item of the treemap.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLevel.ShowHeader">
+            <summary>
+            Shows or hides the header in level leaf item of the treemap.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLevel.TemplatePosition">
+            <summary>
+            Sets and gets the options for customizing the template position of the treemap.
+            </summary>
+            <value>
+            The default value is LabelPosition.TopLeft
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLevels.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLevels.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapLevels.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapMargin.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapMargin.Bottom">
+            <summary>
+            Sets and gets the bottom margin for the treemap.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapMargin.Left">
+            <summary>
+            Sets and gets the left margin for the treemap.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapMargin.Right">
+            <summary>
+            Sets and gets the right margin for the treemap.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapMargin.Top">
+            <summary>
+            Sets and gets the top margin for the treemap.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapMargin.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapMargin.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapSelectionSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapSelectionSettings.Border">
+            <summary>
+            Sets and gets the options to customize the border of the selected items in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapSelectionSettings.Enable">
+            <summary>
+            Enables or disables the selection functionality in the treemap.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapSelectionSettings.Fill">
+            <summary>
+            Sets and gets the color of the selection when the leaf item is selected in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapSelectionSettings.Mode">
+            <summary>
+            Sets and gets the type of the elements in which selection must be done in the treemap.
+            </summary>
+            <value>
+            The default value is SelectionMode.Item
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapSelectionSettings.Opacity">
+            <summary>
+            Sets and gets the opacity of the selection when the leaf item is selected in the treemap.
+            </summary>
+            <value>
+            The default value is "0.5"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapSelectionSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapSelectionSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapSubTitleSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapSubTitleSettings.Alignment">
+            <summary>
+            Sets and gets the alignment of the subtitle text in the treemap.
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.TreeMap.Alignment.Center
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapSubTitleSettings.Description">
+            <summary>
+            Define the description of the title for the accessibility in the treemap.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapSubTitleSettings.Text">
+            <summary>
+            Sets and gets the text for the title in the treemap.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapSubTitleSettings.TextStyle">
+            <summary>
+            Sets and gets the options to customize the text style for the subtitle in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapSubTitleSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapSubTitleSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapTitleSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapTitleSettings.Alignment">
+            <summary>
+            Sets and gets the text position of the title text in the treemap.
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.TreeMap.Alignment.Center
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapTitleSettings.Description">
+            <summary>
+            Define the description of the title for the accessibility in the treemap.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapTitleSettings.SubtitleSettings">
+            <summary>
+            Sets and gets the options to customize the subtitle for the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapTitleSettings.Text">
+            <summary>
+            Sets and gets the text for the title in the treemap.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapTitleSettings.TextStyle">
+            <summary>
+            Sets and gets the options to customize the text style of the title of the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapTitleSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapTitleSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapTooltipSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapTooltipSettings.Border">
+            <summary>
+            Sets and gets the options for customizing the color and width of the border of the tooltip.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapTooltipSettings.Fill">
+            <summary>
+            Sets and gets the background color of tooltip in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapTooltipSettings.Format">
+            <summary>
+            Sets and gets the string to format the tooltip in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapTooltipSettings.Opacity">
+            <summary>
+            Sets and gets the opacity of tooltip in the treemap.
+            </summary>
+            <value>
+            The default value is 0.75
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapTooltipSettings.Template">
+            <summary>
+            Sets and gets the template for tooltip in the treemap.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapTooltipSettings.TextStyle">
+            <summary>
+            Sets and gets the options for customizing the text style of tooltip of the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapTooltipSettings.Visible">
+            <summary>
+            Enables or disables the visibility of the tooltip in the treemap.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapTooltipSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMapTooltipSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.AllowImageExport">
+            <summary>
+            Enables and disables the export to image functionality in treemap.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.AllowPdfExport">
+            <summary>
+            Enables and disables the export to pdf functionality in treemap.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.AllowPrint">
+            <summary>
+            Enables and disables the print functionality in treemap.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.Background">
+            <summary>
+            Sets and gets the background color of the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.Border">
+            <summary>
+            Sets and gets the options for customizing the color and width of the treemap border.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.BreadcrumbConnector">
+            <summary>
+            Specifies the symbol to show connection between the two words in the header of the treemap during drill down.
+            </summary>
+            <value>
+            The default value is " - "
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.ColorValuePath">
+            <summary>
+            Sets and gets the value path from the data source, based on it color is filled in treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.DataSource">
+            <summary>
+            Sets and gets the data source for the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.Description">
+            <summary>
+            Sets and gets the description for treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.DrillDownView">
+            <summary>
+            Enables or disables the initial drill in the treemap.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.EnableBreadcrumb">
+            <summary>
+            Enables or disables the connection text in the header of the treemap when drill down is enabled.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.EnableDrillDown">
+            <summary>
+            Enables or disables the drill down functionality in treemap.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.EnableHtmlSanitizer">
+            <summary>
+            Specifies whether to enable the rendering of untrusted HTML values in the TreeMap. If `enableHtmlSanitizer` set to true, the component will sanitize any suspected untrusted strings and scripts before rendering them.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.EqualColorValuePath">
+            <summary>
+            Sets and gets the value path from the data source, based on it color is filled in treemap.
+            This property is used when equal color mapping is set in the treemap.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.Format">
+            <summary>
+            Sets and gets format for the texts in the treemap. This property accepts any global string format like 'C', 'N1', 'P' etc.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.Height">
+            <summary>
+            Sets and gets the height of the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.HighlightSettings">
+            <summary>
+            Sets and gets the options to customize the highlight functionality of the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.InitialDrillDown">
+            <summary>
+            Specifies the options for customizing the initial drill down in treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.LayoutType">
+            <summary>
+            Specifies the rendering type for the layout of the treemap.
+            </summary>
+            <value>
+            The default value is LayoutMode.Squarified
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.LeafItemSettings">
+            <summary>
+            Sets and gets the options for customizing the leaf item of the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.LegendSettings">
+            <summary>
+            Sets and gets the options for customizing the legend of the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.Levels">
+            <summary>
+            Sets and gets the options to configure and customize the levels of treemap items.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.Margin">
+            <summary>
+            Sets and gets the options for customizing the margin in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.Palette">
+            <summary>
+            Sets and gets a set of colors to apply in the treemap items.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.Query">
+            <summary>
+            Sets and gets the query to select particular data from the shape data.
+            This property is applicable only when the data source is created by data manager.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.RangeColorValuePath">
+            <summary>
+            Sets and gets the value path from the data source, based on it color is filled in treemap.
+            This property is used when range color mapping is set in the treemap.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.RenderDirection">
+            <summary>
+            Specifies the rendering direction of layout of the treemap items.
+            </summary>
+            <value>
+            The default value is RenderingMode.TopLeftBottomRight
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.SelectionSettings">
+            <summary>
+            Sets and gets the options for customizing the selection functionality of the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.TabIndex">
+            <summary>
+            Sets and gets the tab index value for treemap.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.Theme">
+            <summary>
+            Sets and gets the theme styles supported for treemap. When the theme is set, the styles associated with the theme will be set in the treemap.
+            </summary>
+            <value>
+            The default value is TreeMapTheme.Material
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.TitleSettings">
+            <summary>
+            Sets and gets the options for customizing the title of the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.TooltipSettings">
+            <summary>
+            Sets and gets the options for customizing the tooltip of the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.UseGroupingSeparator">
+            <summary>
+            Enables or disables the visibility state of the separator for grouping.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.WeightValuePath">
+            <summary>
+            Sets and gets the value path of the weight from the data source, based on which the treemap item is rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.Width">
+            <summary>
+            Sets and gets the width of the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.BeforePrint">
+            <summary>
+            Triggers before the print gets started.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.Click">
+            <summary>
+            Triggers after clicking on the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.DoubleClick">
+            <summary>
+            Triggers after double clicking on the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.DrillEnd">
+            <summary>
+            Triggers after drill down functionality gets completed in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.DrillStart">
+            <summary>
+            Triggers on performing drill down functionality in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.ItemClick">
+            <summary>
+            Triggers after clicking an item in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.ItemHighlight">
+            <summary>
+            Triggers after highlighting on the treemap item.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.ItemMove">
+            <summary>
+            Triggers after mouse hover on the treemap item.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.ItemRendering">
+            <summary>
+            Triggers before item rendering in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.ItemSelected">
+            <summary>
+            Triggers after selecting a treemap item.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.LegendItemRendering">
+            <summary>
+            Triggers before rendering each legend item in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.LegendRendering">
+            <summary>
+            Triggers before rendering the legend items in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.Load">
+            <summary>
+            Triggers before the treemap is rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.Loaded">
+            <summary>
+            Triggers after treemap is rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.MouseMove">
+            <summary>
+            Triggers after mouse hover on the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.Resize">
+            <summary>
+            Triggers to notify the resize of the treemap when the window is resized.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.RightClick">
+            <summary>
+            Triggers after right clicking on the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.TreeMap.TreeMap.TooltipRendering">
+            <summary>
+            Triggers on rendering of the tooltip in the treemap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBorderBuilder.Color(System.String)">
+            <summary>
+            Sets and gets the color of the border. This property accepts the value in hex code and rgba string as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBorderBuilder.Width(System.Double)">
+            <summary>
+            Defines the width of the border in the treemap.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.TreeMap.TreeMapBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.AllowImageExport(System.Boolean)">
+            <summary>
+            Enables and disables the export to image functionality in treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.AllowPdfExport(System.Boolean)">
+            <summary>
+            Enables and disables the export to pdf functionality in treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.AllowPrint(System.Boolean)">
+            <summary>
+            Enables and disables the print functionality in treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.Background(System.String)">
+            <summary>
+            Sets and gets the background color of the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.Border(Syncfusion.EJ2.TreeMap.TreeMapBorder)">
+            <summary>
+            Sets and gets the options for customizing the color and width of the treemap border.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.BreadcrumbConnector(System.String)">
+            <summary>
+            Specifies the symbol to show connection between the two words in the header of the treemap during drill down.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.ColorValuePath(System.String)">
+            <summary>
+            Sets and gets the value path from the data source, based on it color is filled in treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.DataSource(System.Object)">
+            <summary>
+            Sets and gets the data source for the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.Description(System.String)">
+            <summary>
+            Sets and gets the description for treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.DrillDownView(System.Boolean)">
+            <summary>
+            Enables or disables the initial drill in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.EnableBreadcrumb(System.Boolean)">
+            <summary>
+            Enables or disables the connection text in the header of the treemap when drill down is enabled.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.EnableDrillDown(System.Boolean)">
+            <summary>
+            Enables or disables the drill down functionality in treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.EnableHtmlSanitizer(System.Boolean)">
+            <summary>
+            Specifies whether to enable the rendering of untrusted HTML values in the TreeMap. If `enableHtmlSanitizer` set to true, the component will sanitize any suspected untrusted strings and scripts before rendering them.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.EqualColorValuePath(System.String)">
+            <summary>
+            Sets and gets the value path from the data source, based on it color is filled in treemap.
+            This property is used when equal color mapping is set in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.Format(System.String)">
+            <summary>
+            Sets and gets format for the texts in the treemap. This property accepts any global string format like 'C', 'N1', 'P' etc.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.Height(System.String)">
+            <summary>
+            Sets and gets the height of the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.HighlightSettings(Syncfusion.EJ2.TreeMap.TreeMapHighlightSettings)">
+            <summary>
+            Sets and gets the options to customize the highlight functionality of the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.InitialDrillDown(Syncfusion.EJ2.TreeMap.TreeMapInitialDrillSettings)">
+            <summary>
+            Specifies the options for customizing the initial drill down in treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.LayoutType(Syncfusion.EJ2.TreeMap.LayoutMode)">
+            <summary>
+            Specifies the rendering type for the layout of the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.LeafItemSettings(Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettings)">
+            <summary>
+            Sets and gets the options for customizing the leaf item of the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.LegendSettings(Syncfusion.EJ2.TreeMap.TreeMapLegendSettings)">
+            <summary>
+            Sets and gets the options for customizing the legend of the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.Levels(System.Collections.Generic.List{Syncfusion.EJ2.TreeMap.TreeMapLevel})">
+            <summary>
+            Sets and gets the options to configure and customize the levels of treemap items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.Margin(Syncfusion.EJ2.TreeMap.TreeMapMargin)">
+            <summary>
+            Sets and gets the options for customizing the margin in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.Palette(System.String[])">
+            <summary>
+            Sets and gets a set of colors to apply in the treemap items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.Query(System.String)">
+            <summary>
+            Sets and gets the query to select particular data from the shape data.
+            This property is applicable only when the data source is created by data manager.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.RangeColorValuePath(System.String)">
+            <summary>
+            Sets and gets the value path from the data source, based on it color is filled in treemap.
+            This property is used when range color mapping is set in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.RenderDirection(Syncfusion.EJ2.TreeMap.RenderingMode)">
+            <summary>
+            Specifies the rendering direction of layout of the treemap items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.SelectionSettings(Syncfusion.EJ2.TreeMap.TreeMapSelectionSettings)">
+            <summary>
+            Sets and gets the options for customizing the selection functionality of the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.TabIndex(System.Double)">
+            <summary>
+            Sets and gets the tab index value for treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.Theme(Syncfusion.EJ2.TreeMap.TreeMapTheme)">
+            <summary>
+            Sets and gets the theme styles supported for treemap. When the theme is set, the styles associated with the theme will be set in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.TitleSettings(Syncfusion.EJ2.TreeMap.TreeMapTitleSettings)">
+            <summary>
+            Sets and gets the options for customizing the title of the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.TooltipSettings(Syncfusion.EJ2.TreeMap.TreeMapTooltipSettings)">
+            <summary>
+            Sets and gets the options for customizing the tooltip of the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.UseGroupingSeparator(System.Boolean)">
+            <summary>
+            Enables or disables the visibility state of the separator for grouping.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.WeightValuePath(System.String)">
+            <summary>
+            Sets and gets the value path of the weight from the data source, based on which the treemap item is rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.Width(System.String)">
+            <summary>
+            Sets and gets the width of the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.BeforePrint(System.String)">
+            <summary>
+            Triggers before the print gets started.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.Click(System.String)">
+            <summary>
+            Triggers after clicking on the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.DoubleClick(System.String)">
+            <summary>
+            Triggers after double clicking on the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.DrillEnd(System.String)">
+            <summary>
+            Triggers after drill down functionality gets completed in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.DrillStart(System.String)">
+            <summary>
+            Triggers on performing drill down functionality in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.ItemClick(System.String)">
+            <summary>
+            Triggers after clicking an item in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.ItemHighlight(System.String)">
+            <summary>
+            Triggers after highlighting on the treemap item.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.ItemMove(System.String)">
+            <summary>
+            Triggers after mouse hover on the treemap item.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.ItemRendering(System.String)">
+            <summary>
+            Triggers before item rendering in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.ItemSelected(System.String)">
+            <summary>
+            Triggers after selecting a treemap item.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.LegendItemRendering(System.String)">
+            <summary>
+            Triggers before rendering each legend item in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.LegendRendering(System.String)">
+            <summary>
+            Triggers before rendering the legend items in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.Load(System.String)">
+            <summary>
+            Triggers before the treemap is rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.Loaded(System.String)">
+            <summary>
+            Triggers after treemap is rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.MouseMove(System.String)">
+            <summary>
+            Triggers after mouse hover on the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.Resize(System.String)">
+            <summary>
+            Triggers to notify the resize of the treemap when the window is resized.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.RightClick(System.String)">
+            <summary>
+            Triggers after right clicking on the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapBuilder.TooltipRendering(System.String)">
+            <summary>
+            Triggers on rendering of the tooltip in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapColorMappingBuilder.Color(System.Object)">
+            <summary>
+            Sets and gets the color for the color-mapping in treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapColorMappingBuilder.Color(System.String)">
+            <summary>
+            Sets and gets the color for the color-mapping in treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapColorMappingBuilder.Color(System.String[])">
+            <summary>
+            Sets and gets the color for the color-mapping in treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapColorMappingBuilder.From(System.Double)">
+            <summary>
+            Sets and gets the value from which the range of color mapping starts.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapColorMappingBuilder.Label(System.String)">
+            <summary>
+            Sets and gets the label text for the legend when it is rendered based on color mapping.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapColorMappingBuilder.MaxOpacity(System.Double)">
+            <summary>
+            Sets and gets the maximum opacity for the color-mapping in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapColorMappingBuilder.MinOpacity(System.Double)">
+            <summary>
+            Sets and gets the minimum opacity for the color-mapping in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapColorMappingBuilder.ShowLegend(System.Boolean)">
+            <summary>
+            Enables or disables the visibility of the legend for color mapping in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapColorMappingBuilder.To(System.Double)">
+            <summary>
+            Sets and gets the value to which the range of color mapping ends.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapColorMappingBuilder.Value(System.String)">
+            <summary>
+            Sets and gets the value for the color-mapping from the data source.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapColorMappingBuilder.Value(System.Double)">
+            <summary>
+            Sets and gets the value for the color-mapping from the data source.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapCommonTitleSettingsBuilder.Description(System.String)">
+            <summary>
+            Define the description of the title for the accessibility in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapCommonTitleSettingsBuilder.Text(System.String)">
+            <summary>
+            Sets and gets the text for the title in the treemap.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.TreeMap.LayoutMode">
+            <summary>
+            Specifies the layout rendering mode of the treemap.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.TreeMap.RenderingMode">
+            <summary>
+            Defines the rendering directions to render the treemap items in the treemap.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.TreeMap.TreeMapTheme">
+            <summary>
+            Defines the theme supported for treemap.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.TreeMap.Alignment">
+            <summary>
+            Specifies the alignment of the elements in the treemap.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.TreeMap.LabelPosition">
+            <summary>
+            Defines the position of the label in treemap leaf node.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.TreeMap.HighLightMode">
+            <summary>
+            Specifies the element which must be highlighted when mouse over is performed in treemap.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.TreeMap.SelectionMode">
+            <summary>
+            Specifies the element which must be selected when click event is performed in treemap.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.TreeMap.LabelIntersectAction">
+            <summary>
+            Defines the action to perform when the labels intersect each other in the treemap.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.TreeMap.LabelPlacement">
+            <summary>
+            Defines the placement type of the label.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.TreeMap.LegendMode">
+            <summary>
+            Defines the modes for rendering the legend.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.TreeMap.LegendOrientation">
+            <summary>
+            Specifies the orientation of the legend in the treemap.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.TreeMap.LegendPosition">
+            <summary>
+            Defines the position of the legend in the treemap.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.TreeMap.LegendShape">
+            <summary>
+            Defines the shape of legend item in the treemap.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.TreeMap.LabelAlignment">
+            <summary>
+            Defines the action of the label to be placed within the defined margins.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapFontBuilder.Color(System.String)">
+            <summary>
+            Sets and gets the color for the text in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapFontBuilder.FontFamily(System.String)">
+            <summary>
+            Sets and gets the font family for the text in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapFontBuilder.FontStyle(System.String)">
+            <summary>
+            Sets and gets the font style for the text in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapFontBuilder.FontWeight(System.String)">
+            <summary>
+            Sets and gets the font weight for the text in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapFontBuilder.Opacity(System.Double)">
+            <summary>
+            Sets and gets the opacity of the text in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapFontBuilder.Size(System.String)">
+            <summary>
+            Sets and gets the size for the text in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapHighlightSettingsBuilder.Border(Syncfusion.EJ2.TreeMap.TreeMapBorder)">
+            <summary>
+            Sets and gets the options for customizing the color and width of the border of the
+            highlighted item in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapHighlightSettingsBuilder.Enable(System.Boolean)">
+            <summary>
+            Enables or disables the highlight functionality of the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapHighlightSettingsBuilder.Fill(System.String)">
+            <summary>
+            Sets and gets the highlight color of the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapHighlightSettingsBuilder.Mode(Syncfusion.EJ2.TreeMap.HighLightMode)">
+            <summary>
+            Sets and gets the element in which highlight must be done in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapHighlightSettingsBuilder.Opacity(System.String)">
+            <summary>
+            Sets and gets the opacity of the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapInitialDrillSettingsBuilder.GroupIndex(System.Double)">
+            <summary>
+            Sets and gets the initial rendering level index in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapInitialDrillSettingsBuilder.GroupName(System.String)">
+            <summary>
+            Sets and gets the initial rendering level name in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettingsBuilder.AutoFill(System.Boolean)">
+            <summary>
+            Enables or disables automatic filling of colors from the palette in the leaf items of the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettingsBuilder.Border(Syncfusion.EJ2.TreeMap.TreeMapBorder)">
+            <summary>
+            Sets and gets the options for customizing the color and width of the border of the leaf item in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettingsBuilder.ColorMapping(System.Collections.Generic.List{Syncfusion.EJ2.TreeMap.TreeMapColorMapping})">
+            <summary>
+            Sets and gets the options to customize color-mapping of the treemap leaf items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettingsBuilder.Fill(System.String)">
+            <summary>
+            Sets and gets the fill color of leaf items in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettingsBuilder.Gap(System.Double)">
+            <summary>
+            Sets and gets the gap between the leaf item in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettingsBuilder.InterSectAction(Syncfusion.EJ2.TreeMap.LabelAlignment)">
+            <summary>
+            Sets and gets the actions to perform when labels intersects with other labels in a treemap leaf item.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettingsBuilder.LabelFormat(System.String)">
+            <summary>
+            Sets and gets the string to format the label text of leaf item in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettingsBuilder.LabelPath(System.String)">
+            <summary>
+            Sets and gets the value path from the data source for label of leaf item in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettingsBuilder.LabelPosition(Syncfusion.EJ2.TreeMap.LabelPosition)">
+            <summary>
+            Sets and gets the position of the labels in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettingsBuilder.LabelStyle(Syncfusion.EJ2.TreeMap.TreeMapFont)">
+            <summary>
+            Sets and gets the options to customize the style of the labels of treemap leaf item.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettingsBuilder.LabelTemplate(System.String)">
+            <summary>
+            Sets and gets the label template of leaf item in the treemap to render custom elements in the labels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettingsBuilder.Opacity(System.Double)">
+            <summary>
+            Sets and gets the opacity of leaf item in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettingsBuilder.Padding(System.Double)">
+            <summary>
+            Sets and gets the padding of leaf item in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettingsBuilder.ShowLabels(System.Boolean)">
+            <summary>
+            Shows or hides the labels in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLeafItemSettingsBuilder.TemplatePosition(Syncfusion.EJ2.TreeMap.LabelPosition)">
+            <summary>
+            Sets and gets the position of the label template of treemap leaf item.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLegendSettingsBuilder.Alignment(Syncfusion.EJ2.TreeMap.Alignment)">
+            <summary>
+            Sets and gets the alignment of legend in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLegendSettingsBuilder.Background(System.String)">
+            <summary>
+            Sets and gets the background color of legend in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLegendSettingsBuilder.Border(Syncfusion.EJ2.TreeMap.TreeMapBorder)">
+            <summary>
+            Sets and gets the options for customizing the color and width of the border of the legend in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLegendSettingsBuilder.Fill(System.String)">
+            <summary>
+            Sets and gets the shape color of legend in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLegendSettingsBuilder.Height(System.String)">
+            <summary>
+            Sets and gets the height of legend in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLegendSettingsBuilder.ImageUrl(System.String)">
+            <summary>
+            Sets and gets the URL path of the legend shapes that is set as image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLegendSettingsBuilder.InvertedPointer(System.Boolean)">
+            <summary>
+            Enables or disables the pointer for interactive legend in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLegendSettingsBuilder.LabelDisplayMode(Syncfusion.EJ2.TreeMap.LabelIntersectAction)">
+            <summary>
+            Sets and gets the action of legend item text when they intersect with each other.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLegendSettingsBuilder.LabelPosition(Syncfusion.EJ2.TreeMap.LabelPlacement)">
+            <summary>
+            Sets and gets the label position for interactive legend in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLegendSettingsBuilder.Location(System.Object)">
+            <summary>
+            Sets and gets the location to place the legend in a custom location in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLegendSettingsBuilder.Mode(Syncfusion.EJ2.TreeMap.LegendMode)">
+            <summary>
+            Sets and gets the mode of legend in the treemap. The modes available are default and interactive modes.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLegendSettingsBuilder.Opacity(System.Double)">
+            <summary>
+            Sets and gets the opacity of the legend in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLegendSettingsBuilder.Orientation(Syncfusion.EJ2.TreeMap.LegendOrientation)">
+            <summary>
+            Sets and gets the orientation of legend in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLegendSettingsBuilder.Position(Syncfusion.EJ2.TreeMap.LegendPosition)">
+            <summary>
+            Sets and gets the position of legend in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLegendSettingsBuilder.RemoveDuplicateLegend(System.Boolean)">
+            <summary>
+            Enables or disables to remove the duplicate legend item.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLegendSettingsBuilder.Shape(Syncfusion.EJ2.TreeMap.LegendShape)">
+            <summary>
+            Sets and gets the shape of legend in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLegendSettingsBuilder.ShapeBorder(Syncfusion.EJ2.TreeMap.TreeMapBorder)">
+            <summary>
+            Sets and gets the options for customizing the color and width of the border of the legend shape in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLegendSettingsBuilder.ShapeHeight(System.Double)">
+            <summary>
+            Sets and gets the height of the shapes of legend in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLegendSettingsBuilder.ShapePadding(System.Double)">
+            <summary>
+            Sets and gets the shape padding of legend in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLegendSettingsBuilder.ShapeWidth(System.Double)">
+            <summary>
+            Sets and gets the width of the shapes in legend in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLegendSettingsBuilder.ShowLegendPath(System.String)">
+            <summary>
+            Sets and gets the value path from the data source for the visibility state of the legend item in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLegendSettingsBuilder.TextStyle(Syncfusion.EJ2.TreeMap.TreeMapFont)">
+            <summary>
+            Sets and gets the options to customize the text style of legend in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLegendSettingsBuilder.Title(Syncfusion.EJ2.TreeMap.TreeMapCommonTitleSettings)">
+            <summary>
+            Sets and gets the options to customize the title of the legend in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLegendSettingsBuilder.TitleStyle(Syncfusion.EJ2.TreeMap.TreeMapFont)">
+            <summary>
+            Sets and gets the options to customize the text style of the legend item text in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLegendSettingsBuilder.ValuePath(System.String)">
+            <summary>
+            Sets and gets the value path from the data source to render legend in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLegendSettingsBuilder.Visible(System.Boolean)">
+            <summary>
+            Enables or disables the visibility of legend in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLegendSettingsBuilder.Width(System.String)">
+            <summary>
+            Sets and gets the width of legend in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLevelBuilder.AutoFill(System.Boolean)">
+            <summary>
+            Enables or disables the automatic filling of the colors from the palette in the items of the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLevelBuilder.Border(Syncfusion.EJ2.TreeMap.TreeMapBorder)">
+            <summary>
+            Sets and gets the options for customizing the color and width of the border of
+            the level leaf items of the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLevelBuilder.ColorMapping(System.Collections.Generic.List{Syncfusion.EJ2.TreeMap.TreeMapColorMapping})">
+            <summary>
+            Sets and gets the options for customizing the color-mapping of the level leaf items in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLevelBuilder.Fill(System.String)">
+            <summary>
+            Sets and gets the fill color of the level leaf item in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLevelBuilder.GroupGap(System.Double)">
+            <summary>
+            Sets and gets the gap between the level leaf items in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLevelBuilder.GroupPadding(System.Double)">
+            <summary>
+            Sets and gets the padding of level leaf items in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLevelBuilder.GroupPath(System.String)">
+            <summary>
+            Sets and gets the value path from the data source in the treemap to render the item.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLevelBuilder.HeaderAlignment(Syncfusion.EJ2.TreeMap.Alignment)">
+            <summary>
+            Sets and gets the alignment of the header of the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLevelBuilder.HeaderFormat(System.String)">
+            <summary>
+            Sets and gets the string to format the header label of the level leaf items in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLevelBuilder.HeaderHeight(System.Double)">
+            <summary>
+            Sets and gets the height of header in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLevelBuilder.HeaderStyle(Syncfusion.EJ2.TreeMap.TreeMapFont)">
+            <summary>
+            Sets and gets the options for customizing the text style of header label of the level leaf item.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLevelBuilder.HeaderTemplate(System.String)">
+            <summary>
+            Sets and gets the template for header in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLevelBuilder.Opacity(System.Double)">
+            <summary>
+            Sets and gets the opacity in the level leaf item of the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLevelBuilder.ShowHeader(System.Boolean)">
+            <summary>
+            Shows or hides the header in level leaf item of the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapLevelBuilder.TemplatePosition(Syncfusion.EJ2.TreeMap.LabelPosition)">
+            <summary>
+            Sets and gets the options for customizing the template position of the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapMarginBuilder.Bottom(System.Double)">
+            <summary>
+            Sets and gets the bottom margin for the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapMarginBuilder.Left(System.Double)">
+            <summary>
+            Sets and gets the left margin for the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapMarginBuilder.Right(System.Double)">
+            <summary>
+            Sets and gets the right margin for the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapMarginBuilder.Top(System.Double)">
+            <summary>
+            Sets and gets the top margin for the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapSelectionSettingsBuilder.Border(Syncfusion.EJ2.TreeMap.TreeMapBorder)">
+            <summary>
+            Sets and gets the options to customize the border of the selected items in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapSelectionSettingsBuilder.Enable(System.Boolean)">
+            <summary>
+            Enables or disables the selection functionality in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapSelectionSettingsBuilder.Fill(System.String)">
+            <summary>
+            Sets and gets the color of the selection when the leaf item is selected in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapSelectionSettingsBuilder.Mode(Syncfusion.EJ2.TreeMap.SelectionMode)">
+            <summary>
+            Sets and gets the type of the elements in which selection must be done in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapSelectionSettingsBuilder.Opacity(System.String)">
+            <summary>
+            Sets and gets the opacity of the selection when the leaf item is selected in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapSubTitleSettingsBuilder.Alignment(Syncfusion.EJ2.TreeMap.Alignment)">
+            <summary>
+            Sets and gets the alignment of the subtitle text in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapSubTitleSettingsBuilder.Description(System.String)">
+            <summary>
+            Define the description of the title for the accessibility in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapSubTitleSettingsBuilder.Text(System.String)">
+            <summary>
+            Sets and gets the text for the title in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapSubTitleSettingsBuilder.TextStyle(Syncfusion.EJ2.TreeMap.TreeMapFont)">
+            <summary>
+            Sets and gets the options to customize the text style for the subtitle in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapTitleSettingsBuilder.Alignment(Syncfusion.EJ2.TreeMap.Alignment)">
+            <summary>
+            Sets and gets the text position of the title text in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapTitleSettingsBuilder.Description(System.String)">
+            <summary>
+            Define the description of the title for the accessibility in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapTitleSettingsBuilder.SubtitleSettings(Syncfusion.EJ2.TreeMap.TreeMapSubTitleSettings)">
+            <summary>
+            Sets and gets the options to customize the subtitle for the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapTitleSettingsBuilder.Text(System.String)">
+            <summary>
+            Sets and gets the text for the title in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapTitleSettingsBuilder.TextStyle(Syncfusion.EJ2.TreeMap.TreeMapFont)">
+            <summary>
+            Sets and gets the options to customize the text style of the title of the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapTooltipSettingsBuilder.Border(Syncfusion.EJ2.TreeMap.TreeMapBorder)">
+            <summary>
+            Sets and gets the options for customizing the color and width of the border of the tooltip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapTooltipSettingsBuilder.Fill(System.String)">
+            <summary>
+            Sets and gets the background color of tooltip in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapTooltipSettingsBuilder.Format(System.String)">
+            <summary>
+            Sets and gets the string to format the tooltip in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapTooltipSettingsBuilder.Opacity(System.Double)">
+            <summary>
+            Sets and gets the opacity of tooltip in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapTooltipSettingsBuilder.Template(System.String)">
+            <summary>
+            Sets and gets the template for tooltip in the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapTooltipSettingsBuilder.TextStyle(Syncfusion.EJ2.TreeMap.TreeMapFont)">
+            <summary>
+            Sets and gets the options for customizing the text style of tooltip of the treemap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMap.TreeMapTooltipSettingsBuilder.Visible(System.Boolean)">
+            <summary>
+            Enables or disables the visibility of the tooltip in the treemap.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.EJ2">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.TreeMap(System.String)">
+            <summary>
+             Represents the Angular TreeMap component. It is used to visualize both hierarchical and flat data. 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.TreeMap(System.String,Syncfusion.EJ2.TreeMap.TreeMap)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.TreeMap(System.String,Syncfusion.EJ2.TreeMap.TreeMap,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.TreeMapExtensions">
+            <summary>
+            Extension methods for TreeMap components.
+            Resolves Html.EJS().X() calls after the project split by targeting EJ2Base,
+            which EJ2For&lt;TModel&gt; inherits — no view changes required.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMapExtensions.TreeMap(Syncfusion.EJ2.EJ2Base,System.String)">
+            <summary>TreeMap component — id only.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMapExtensions.TreeMap(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.TreeMap.TreeMap)">
+            <summary>TreeMap component — id + Model.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.TreeMapExtensions.TreeMap(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.TreeMap.TreeMap,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>TreeMap component — id + Model + htmlAttr.</summary>
+        </member>
+    </members>
+</doc>

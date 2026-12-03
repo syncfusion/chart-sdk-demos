@@ -1,0 +1,2565 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.AspNetMvc.CircularChart3D</name>
+    </assembly>
+    <members>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DAnimation.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DAnimation.Delay">
+            <summary>
+            The option to delay the animation of the series, specified in milliseconds.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DAnimation.Duration">
+            <summary>
+            The duration of the animation in milliseconds.
+            </summary>
+            <value>
+            The default value is 1000
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DAnimation.Enable">
+            <summary>
+            If set to true, the series will be animated on initial loading.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DAnimation.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DAnimation.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DBorder.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DBorder.Color">
+            <summary>
+            Specifies the color of the border, accepting values in hex or RGBA as valid CSS color strings.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DBorder.DashArray">
+            <summary>
+            Sets the length of dashes in the stroke of border.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DBorder.Width">
+            <summary>
+            The width of the border in pixels.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DBorder.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DBorder.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.Background">
+            <summary>
+            The background color of the circular 3D chart, which accepts a value in hex, rgba as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.BackgroundImage">
+            <summary>
+            The background image of the chart, specified as a URL link or the location of an image.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.Border">
+            <summary>
+            Options for customizing the color and width of the circular 3D chart border.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.DataSource">
+            <summary>
+            Specifies the dataSource for the circular 3D chart. It can be an array of JSON objects or an instance of DataManager.
+            
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.Depth">
+            <summary>
+            Specifies the depth of the circular 3D chart.
+            </summary>
+            <value>
+            The default value is 50
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.EnableAnimation">
+            <summary>
+            If set true, enables the animation for circular 3D chart.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.EnableExport">
+            <summary>
+            Enables or disables the export feature in the circular 3D chart.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.EnableRotation">
+            <summary>
+            Enables or disables rotation in the circular 3D chart.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.Height">
+            <summary>
+            The height of the chart as a string, accepting input as both '100px' or '100%'.
+            If specified as '100%', the chart renders to the full height of its parent element.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.HighlightColor">
+            <summary>
+            Defines the color for the highlighted data point.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.HighlightMode">
+            <summary>
+            Specifies whether a point has to be highlighted or not.
+            Takes values: 'None' or 'Point'.
+             None: Disables the highlight.
+             Point: Highlights a point.
+            </summary>
+            <value>
+            The default value is CircularChart3DHighlightMode.None
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.HighlightPattern">
+            <summary>
+            Specifies the highlight pattern for series or data points in the circular 3D chart. Options include:
+             none: No specific selection pattern.
+             chessboard: Chessboard pattern.
+             dots: Dots pattern.
+             diagonalForward: Diagonal forward pattern.
+             crosshatch: Crosshatch pattern.
+             pacman: Pacman pattern.
+             diagonalbackward: Diagonal backward pattern.
+             grid: Grid pattern.
+             turquoise: Turquoise pattern.
+             star: Star pattern.
+             triangle: Triangle pattern.
+             circle: Circle pattern.
+             tile: Tile pattern.
+             horizontaldash: Horizontal dash pattern.
+             verticaldash: Vertical dash pattern.
+             rectangle: Rectangle pattern.
+             box: Box pattern.
+             verticalstripe: Vertical stripe pattern.
+             horizontalstripe: Horizontal stripe pattern.
+             bubble: Bubble pattern.
+            </summary>
+            <value>
+            The default value is SelectionPattern.None
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.IsMultiSelect">
+            <summary>
+            Enables or disables multi-selection in the circular 3D chart.
+            If set true, enables the multi selection in circular 3D chart. It requires `selectionMode` to be `Point`.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.LegendSettings">
+            <summary>
+            Options for customizing the legend of the circular 3D chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.Margin">
+            <summary>
+            Options to customize the left, right, top, and bottom margins of the circular 3D chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.Rotation">
+            <summary>
+            Defines the rotation angle for the circular 3D chart.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.SelectedDataIndexes">
+            <summary>
+            Specifies the point indexes to be selected while loading a circular 3D chart.
+            It requires `selectionMode` to be `Point`.
+            
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.SelectionMode">
+            <summary>
+            Specifies whether a point has to be selected or not.
+            Takes values: 'None' or 'Point'.
+             None: Disables the selection.
+             Point: Selects a point.
+            </summary>
+            <value>
+            The default value is CircularChart3DSelectionMode.None
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.SelectionPattern">
+            <summary>
+            Specifies the selection pattern for series or data points in the circular 3D chart. Options include:
+             none: No specific selection pattern.
+             chessboard: Chessboard pattern.
+             dots: Dots pattern.
+             diagonalForward: Diagonal forward pattern.
+             crosshatch: Crosshatch pattern.
+             pacman: Pacman pattern.
+             diagonalbackward: Diagonal backward pattern.
+             grid: Grid pattern.
+             turquoise: Turquoise pattern.
+             star: Star pattern.
+             triangle: Triangle pattern.
+             circle: Circle pattern.
+             tile: Tile pattern.
+             horizontaldash: Horizontal dash pattern.
+             verticaldash: Vertical dash pattern.
+             rectangle: Rectangle pattern.
+             box: Box pattern.
+             verticalstripe: Vertical stripe pattern.
+             horizontalstripe: Horizontal stripe pattern.
+             bubble: Bubble pattern.
+            </summary>
+            <value>
+            The default value is SelectionPattern.None
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.Series">
+            <summary>
+            The configuration for series in circular 3D chart.
+            The `series` property allows you to define an array of circular 3D series, each with its own settings and data.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.SubTitle">
+            <summary>
+            Represents the subtitle for the circular 3D chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.SubTitleStyle">
+            <summary>
+            Options for customizing the subtitle of the circular 3D Chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.Theme">
+            <summary>
+            Specifies the theme for the circular 3D chart.
+            </summary>
+            <value>
+            The default value is CircularChart3DTheme.Material
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.Tilt">
+            <summary>
+            Defines the slope angle for the circular 3D chart.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.Title">
+            <summary>
+            Represents the title for the circular 3D chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.TitleStyle">
+            <summary>
+            Options for customizing the title of the circular 3D chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.Tooltip">
+            <summary>
+            Options for customizing the tooltip of the circular 3D chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.UseGroupingSeparator">
+            <summary>
+            Specifies whether a grouping separator should be used for numbers.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.Width">
+            <summary>
+            The width of the chart as a string, accepting input as both '100px' or '100%'
+            If specified as '100%', the chart renders to the full width of its parent element.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.AfterExport">
+            <summary>
+            Triggers after the export is completed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.BeforeExport">
+            <summary>
+            Triggers before the export starts.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.BeforePrint">
+            <summary>
+            Triggers before printing starts.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.BeforeResize">
+            <summary>
+            Triggered before resizing the chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.CircularChart3DMouseClick">
+            <summary>
+            Triggered when the user clicks on a circular 3D chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.CircularChart3DMouseDown">
+            <summary>
+            Triggered when the mouse is pressed down on a circular 3D chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.CircularChart3DMouseLeave">
+            <summary>
+            Triggered when the cursor leaves a circular 3D chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.CircularChart3DMouseMove">
+            <summary>
+            Triggered when the user hovers over a circular 3D chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.CircularChart3DMouseUp">
+            <summary>
+            Triggered when the mouse button is released on a circular 3D chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.LegendClick">
+            <summary>
+            Triggers after a legend is clicked.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.LegendRender">
+            <summary>
+            Triggers before the legend is rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.Load">
+            <summary>
+            Triggered before the circular 3D is loaded.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.Loaded">
+            <summary>
+            Triggers after the circular 3D chart is loaded.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.PointClick">
+            <summary>
+            Triggered when the user clicks on data points.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.PointMove">
+            <summary>
+            Triggered when the user hovers over data points.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.PointRender">
+            <summary>
+            Triggers before each point for a series is rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.Resized">
+            <summary>
+            Triggered after the chart is resized.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.SelectionComplete">
+            <summary>
+            Triggers after the selection is completed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.SeriesRender">
+            <summary>
+            Triggers before a series is rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.TextRender">
+            <summary>
+            Triggers before the data label for a series is rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3D.TooltipRender">
+            <summary>
+            Triggered when the tooltip is ready to render on the screen.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DAnimationBuilder.Delay(System.Double)">
+            <summary>
+            The option to delay the animation of the series, specified in milliseconds.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DAnimationBuilder.Duration(System.Double)">
+            <summary>
+            The duration of the animation in milliseconds.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DAnimationBuilder.Enable(System.Boolean)">
+            <summary>
+            If set to true, the series will be animated on initial loading.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBorderBuilder.Color(System.String)">
+            <summary>
+            Specifies the color of the border, accepting values in hex or RGBA as valid CSS color strings.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBorderBuilder.DashArray(System.String)">
+            <summary>
+            Sets the length of dashes in the stroke of border.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBorderBuilder.Width(System.Double)">
+            <summary>
+            The width of the border in pixels.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Charts.CircularChart3DBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.Background(System.String)">
+            <summary>
+            The background color of the circular 3D chart, which accepts a value in hex, rgba as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.BackgroundImage(System.String)">
+            <summary>
+            The background image of the chart, specified as a URL link or the location of an image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.Border(Syncfusion.EJ2.Charts.CircularChart3DContainerBorder)">
+            <summary>
+            Options for customizing the color and width of the circular 3D chart border.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.DataSource(System.Object)">
+            <summary>
+            Specifies the dataSource for the circular 3D chart. It can be an array of JSON objects or an instance of DataManager.
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.Depth(System.Double)">
+            <summary>
+            Specifies the depth of the circular 3D chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.EnableAnimation(System.Boolean)">
+            <summary>
+            If set true, enables the animation for circular 3D chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.EnableExport(System.Boolean)">
+            <summary>
+            Enables or disables the export feature in the circular 3D chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.EnableRotation(System.Boolean)">
+            <summary>
+            Enables or disables rotation in the circular 3D chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.Height(System.String)">
+            <summary>
+            The height of the chart as a string, accepting input as both '100px' or '100%'.
+            If specified as '100%', the chart renders to the full height of its parent element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.HighlightColor(System.String)">
+            <summary>
+            Defines the color for the highlighted data point.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.HighlightMode(Syncfusion.EJ2.Charts.CircularChart3DHighlightMode)">
+            <summary>
+            Specifies whether a point has to be highlighted or not.
+            Takes values: 'None' or 'Point'.
+             None: Disables the highlight.
+             Point: Highlights a point.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.HighlightPattern(Syncfusion.EJ2.Charts.SelectionPattern)">
+            <summary>
+            Specifies the highlight pattern for series or data points in the circular 3D chart. Options include:
+             none: No specific selection pattern.
+             chessboard: Chessboard pattern.
+             dots: Dots pattern.
+             diagonalForward: Diagonal forward pattern.
+             crosshatch: Crosshatch pattern.
+             pacman: Pacman pattern.
+             diagonalbackward: Diagonal backward pattern.
+             grid: Grid pattern.
+             turquoise: Turquoise pattern.
+             star: Star pattern.
+             triangle: Triangle pattern.
+             circle: Circle pattern.
+             tile: Tile pattern.
+             horizontaldash: Horizontal dash pattern.
+             verticaldash: Vertical dash pattern.
+             rectangle: Rectangle pattern.
+             box: Box pattern.
+             verticalstripe: Vertical stripe pattern.
+             horizontalstripe: Horizontal stripe pattern.
+             bubble: Bubble pattern.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.IsMultiSelect(System.Boolean)">
+            <summary>
+            Enables or disables multi-selection in the circular 3D chart.
+            If set true, enables the multi selection in circular 3D chart. It requires `selectionMode` to be `Point`.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.LegendSettings(Syncfusion.EJ2.Charts.CircularChart3DLegendSettings)">
+            <summary>
+            Options for customizing the legend of the circular 3D chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.Margin(Syncfusion.EJ2.Charts.CircularChart3DMargin)">
+            <summary>
+            Options to customize the left, right, top, and bottom margins of the circular 3D chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.Rotation(System.Double)">
+            <summary>
+            Defines the rotation angle for the circular 3D chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.SelectedDataIndexes(System.Collections.Generic.List{Syncfusion.EJ2.Charts.CircularChart3DSelectedDataIndex})">
+            <summary>
+            Specifies the point indexes to be selected while loading a circular 3D chart.
+            It requires `selectionMode` to be `Point`.
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.SelectionMode(Syncfusion.EJ2.Charts.CircularChart3DSelectionMode)">
+            <summary>
+            Specifies whether a point has to be selected or not.
+            Takes values: 'None' or 'Point'.
+             None: Disables the selection.
+             Point: Selects a point.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.SelectionPattern(Syncfusion.EJ2.Charts.SelectionPattern)">
+            <summary>
+            Specifies the selection pattern for series or data points in the circular 3D chart. Options include:
+             none: No specific selection pattern.
+             chessboard: Chessboard pattern.
+             dots: Dots pattern.
+             diagonalForward: Diagonal forward pattern.
+             crosshatch: Crosshatch pattern.
+             pacman: Pacman pattern.
+             diagonalbackward: Diagonal backward pattern.
+             grid: Grid pattern.
+             turquoise: Turquoise pattern.
+             star: Star pattern.
+             triangle: Triangle pattern.
+             circle: Circle pattern.
+             tile: Tile pattern.
+             horizontaldash: Horizontal dash pattern.
+             verticaldash: Vertical dash pattern.
+             rectangle: Rectangle pattern.
+             box: Box pattern.
+             verticalstripe: Vertical stripe pattern.
+             horizontalstripe: Horizontal stripe pattern.
+             bubble: Bubble pattern.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.Series(System.Collections.Generic.List{Syncfusion.EJ2.Charts.CircularChart3DSeries})">
+            <summary>
+            The configuration for series in circular 3D chart.
+            The `series` property allows you to define an array of circular 3D series, each with its own settings and data.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.SubTitle(System.String)">
+            <summary>
+            Represents the subtitle for the circular 3D chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.SubTitleStyle(Syncfusion.EJ2.Charts.CircularChart3DFont)">
+            <summary>
+            Options for customizing the subtitle of the circular 3D Chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.Theme(Syncfusion.EJ2.Charts.CircularChart3DTheme)">
+            <summary>
+            Specifies the theme for the circular 3D chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.Tilt(System.Double)">
+            <summary>
+            Defines the slope angle for the circular 3D chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.Title(System.String)">
+            <summary>
+            Represents the title for the circular 3D chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.TitleStyle(Syncfusion.EJ2.Charts.CircularChart3DFont)">
+            <summary>
+            Options for customizing the title of the circular 3D chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.Tooltip(Syncfusion.EJ2.Charts.CircularChart3DTooltipSettings)">
+            <summary>
+            Options for customizing the tooltip of the circular 3D chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.UseGroupingSeparator(System.Boolean)">
+            <summary>
+            Specifies whether a grouping separator should be used for numbers.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.Width(System.String)">
+            <summary>
+            The width of the chart as a string, accepting input as both '100px' or '100%'
+            If specified as '100%', the chart renders to the full width of its parent element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.AfterExport(System.String)">
+            <summary>
+            Triggers after the export is completed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.BeforeExport(System.String)">
+            <summary>
+            Triggers before the export starts.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.BeforePrint(System.String)">
+            <summary>
+            Triggers before printing starts.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.BeforeResize(System.String)">
+            <summary>
+            Triggered before resizing the chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.CircularChart3DMouseClick(System.String)">
+            <summary>
+            Triggered when the user clicks on a circular 3D chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.CircularChart3DMouseDown(System.String)">
+            <summary>
+            Triggered when the mouse is pressed down on a circular 3D chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.CircularChart3DMouseLeave(System.String)">
+            <summary>
+            Triggered when the cursor leaves a circular 3D chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.CircularChart3DMouseMove(System.String)">
+            <summary>
+            Triggered when the user hovers over a circular 3D chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.CircularChart3DMouseUp(System.String)">
+            <summary>
+            Triggered when the mouse button is released on a circular 3D chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.LegendClick(System.String)">
+            <summary>
+            Triggers after a legend is clicked.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.LegendRender(System.String)">
+            <summary>
+            Triggers before the legend is rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.Load(System.String)">
+            <summary>
+            Triggered before the circular 3D is loaded.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.Loaded(System.String)">
+            <summary>
+            Triggers after the circular 3D chart is loaded.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.PointClick(System.String)">
+            <summary>
+            Triggered when the user clicks on data points.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.PointMove(System.String)">
+            <summary>
+            Triggered when the user hovers over data points.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.PointRender(System.String)">
+            <summary>
+            Triggers before each point for a series is rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.Resized(System.String)">
+            <summary>
+            Triggered after the chart is resized.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.SelectionComplete(System.String)">
+            <summary>
+            Triggers after the selection is completed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.SeriesRender(System.String)">
+            <summary>
+            Triggers before a series is rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.TextRender(System.String)">
+            <summary>
+            Triggers before the data label for a series is rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DBuilder.TooltipRender(System.String)">
+            <summary>
+            Triggered when the tooltip is ready to render on the screen.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DConnector.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DConnector.Color">
+            <summary>
+            Specifies the color of the connector line.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DConnector.DashArray">
+            <summary>
+            Specifies the dash array pattern for the connector line.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DConnector.Length">
+            <summary>
+            Specifies the length of the connector line in pixels.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DConnector.Width">
+            <summary>
+            Specifies the width of the connector line in pixels.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DConnector.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DConnector.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DConnectorBuilder.Color(System.String)">
+            <summary>
+            Specifies the color of the connector line.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DConnectorBuilder.DashArray(System.String)">
+            <summary>
+            Specifies the dash array pattern for the connector line.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DConnectorBuilder.Length(System.String)">
+            <summary>
+            Specifies the length of the connector line in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DConnectorBuilder.Width(System.Double)">
+            <summary>
+            Specifies the width of the connector line in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DContainerPaddingBuilder.Bottom(System.Double)">
+            <summary>
+            Defines the bottom padding for the legend container in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DContainerPaddingBuilder.Left(System.Double)">
+            <summary>
+            Defines the left padding for the legend container in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DContainerPaddingBuilder.Right(System.Double)">
+            <summary>
+            Defines the right padding for the legend container in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DContainerPaddingBuilder.Top(System.Double)">
+            <summary>
+            Defines the top padding for the legend container in pixels.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DDataLabelFont.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DDataLabelFont.Color">
+            <summary>
+            Specifies the color for the text.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DDataLabelFont.FontFamily">
+            <summary>
+            Specifies the font family for the text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DDataLabelFont.FontStyle">
+            <summary>
+            Specifies the font style for the text.
+            </summary>
+            <value>
+            The default value is "Normal"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DDataLabelFont.FontWeight">
+            <summary>
+            Specifies the font weight for the text.
+            </summary>
+            <value>
+            The default value is "Normal"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DDataLabelFont.Opacity">
+            <summary>
+            Specifies the opacity for the text.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DDataLabelFont.Size">
+            <summary>
+            Specifies the font size for the text.
+            </summary>
+            <value>
+            The default value is "16px"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DDataLabelFont.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DDataLabelFont.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DDataLabelFontBuilder.Color(System.String)">
+            <summary>
+            Specifies the color for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DDataLabelFontBuilder.FontFamily(System.String)">
+            <summary>
+            Specifies the font family for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DDataLabelFontBuilder.FontStyle(System.String)">
+            <summary>
+            Specifies the font style for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DDataLabelFontBuilder.FontWeight(System.String)">
+            <summary>
+            Specifies the font weight for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DDataLabelFontBuilder.Opacity(System.Double)">
+            <summary>
+            Specifies the opacity for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DDataLabelFontBuilder.Size(System.String)">
+            <summary>
+            Specifies the font size for the text.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DDataLabelSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DDataLabelSettings.Angle">
+            <summary>
+            Specifies angle for data label.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DDataLabelSettings.Border">
+            <summary>
+            Options for customizing the border lines.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DDataLabelSettings.ConnectorStyle">
+            <summary>
+            Options for customize the connector line in series.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DDataLabelSettings.EnableRotation">
+            <summary>
+            Specifies whether rotation is enabled for data labels.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DDataLabelSettings.Fill">
+            <summary>
+            The background color of the data label, which accepts value in hex, rgba as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is "transparent"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DDataLabelSettings.Font">
+            <summary>
+            Options for customizing the data label text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DDataLabelSettings.Format">
+            <summary>
+            Used to format the data label that accepts any global string format like 'C', 'n1', 'P' etc.
+            It also accepts placeholder like '{value}°C' in which value represent the data label, e.g, 20°C.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DDataLabelSettings.Name">
+            <summary>
+            The DataSource field which contains the data label value.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DDataLabelSettings.Position">
+            <summary>
+            Specifies the position of data label. They are.
+             Outside - Places label outside the point.
+             Inside - Places label inside the point.
+            </summary>
+            <value>
+            The default value is CircularChart3DLabelPosition.Inside
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DDataLabelSettings.Template">
+            <summary>
+            Custom template to format the data label content. Use ${point.x} and ${point.y} as a placeholder
+            text to display the corresponding data point.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DDataLabelSettings.Visible">
+            <summary>
+            If set true, data label for series gets render.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DDataLabelSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DDataLabelSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DDataLabelSettingsBuilder.Angle(System.Double)">
+            <summary>
+            Specifies angle for data label.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DDataLabelSettingsBuilder.Border(Syncfusion.EJ2.Charts.CircularChart3DBorder)">
+            <summary>
+            Options for customizing the border lines.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DDataLabelSettingsBuilder.ConnectorStyle(Syncfusion.EJ2.Charts.CircularChart3DConnector)">
+            <summary>
+            Options for customize the connector line in series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DDataLabelSettingsBuilder.EnableRotation(System.Boolean)">
+            <summary>
+            Specifies whether rotation is enabled for data labels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DDataLabelSettingsBuilder.Fill(System.String)">
+            <summary>
+            The background color of the data label, which accepts value in hex, rgba as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DDataLabelSettingsBuilder.Font(Syncfusion.EJ2.Charts.CircularChart3DDataLabelFont)">
+            <summary>
+            Options for customizing the data label text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DDataLabelSettingsBuilder.Format(System.String)">
+            <summary>
+            Used to format the data label that accepts any global string format like 'C', 'n1', 'P' etc.
+            It also accepts placeholder like '{value}°C' in which value represent the data label, e.g, 20°C.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DDataLabelSettingsBuilder.Name(System.String)">
+            <summary>
+            The DataSource field which contains the data label value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DDataLabelSettingsBuilder.Position(Syncfusion.EJ2.Charts.CircularChart3DLabelPosition)">
+            <summary>
+            Specifies the position of data label. They are.
+             Outside - Places label outside the point.
+             Inside - Places label inside the point.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DDataLabelSettingsBuilder.Template(System.String)">
+            <summary>
+            Custom template to format the data label content. Use ${point.x} and ${point.y} as a placeholder
+            text to display the corresponding data point.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DDataLabelSettingsBuilder.Visible(System.Boolean)">
+            <summary>
+            If set true, data label for series gets render.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DEmptyPointSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DEmptyPointSettings.Fill">
+            <summary>
+            Customize the fill color of empty points.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DEmptyPointSettings.Mode">
+            <summary>
+            Customize the mode of empty points.
+            </summary>
+            <value>
+            The default value is EmptyPointMode.Gap
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DEmptyPointSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DEmptyPointSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DEmptyPointSettingsBuilder.Fill(System.String)">
+            <summary>
+            Customize the fill color of empty points.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DEmptyPointSettingsBuilder.Mode(Syncfusion.EJ2.Charts.EmptyPointMode)">
+            <summary>
+            Customize the mode of empty points.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DFontBuilder.Color(System.String)">
+            <summary>
+            Specifies the color of the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DFontBuilder.FontFamily(System.String)">
+            <summary>
+            Specifies the font family for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DFontBuilder.FontStyle(System.String)">
+            <summary>
+            Specifies the style of the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DFontBuilder.FontWeight(System.String)">
+            <summary>
+            Specifies the font weight of the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DFontBuilder.Opacity(System.Double)">
+            <summary>
+            Specifies the opacity level for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DFontBuilder.Size(System.String)">
+            <summary>
+            Specifies the size of the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DFontBuilder.TextAlignment(Syncfusion.EJ2.Charts.Alignment)">
+            <summary>
+            Specifies the alignment of the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DFontBuilder.TextOverflow(Syncfusion.EJ2.Charts.TextOverflow)">
+            <summary>
+            Specifies how the chart title text should handle overflow.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DSelectedDataIndexBuilder.Point(System.Int32)">
+            <summary>
+            Specifies the index of the data point within the series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DSelectedDataIndexBuilder.Series(System.Int32)">
+            <summary>
+            Specifies the index of the series.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.Alignment">
+            <summary>
+            Legend in chart can be aligned as follows:
+             Near: Aligns the legend to the left of the chart.
+             Center: Aligns the legend to the center of the chart.
+             Far: Aligns the legend to the right of the chart.
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.Charts.Alignment.Center
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.Background">
+            <summary>
+            The background color of the legend that accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is "transparent"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.Border">
+            <summary>
+            Options to customize the border of the legend.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.ContainerPadding">
+            <summary>
+             Options to customize left, right, top and bottom padding for legend container of the chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.Description">
+            <summary>
+            Description for legends.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.EnableHighlight">
+            <summary>
+            If set to true, the series get highlighted, while hovering the legend.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.EnablePages">
+            <summary>
+            If set to true, legend will be visible using pages.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.Height">
+            <summary>
+            The height of the legend in pixels.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.IsInversed">
+            <summary>
+            If `isInversed` set to true, then it inverses legend item content (image and text).
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.ItemPadding">
+            <summary>
+            Option to customize the padding between legend items.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.Location">
+            <summary>
+            Specifies the location of the legend, relative to the chart.
+            If x is 20, legend moves by 20 pixels to the right of the chart. It requires the `position` to be `Custom`.
+            
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.Margin">
+            <summary>
+             Options to customize left, right, top and bottom margins of the chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.MaximumLabelWidth">
+            <summary>
+            Minimum label width for the legend text.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.MaximumTitleWidth">
+            <summary>
+            Maximum width for the legend title.
+            </summary>
+            <value>
+            The default value is 100
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.Opacity">
+            <summary>
+            Opacity of the legend.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.Padding">
+            <summary>
+            Option to customize the padding around the legend items.
+            </summary>
+            <value>
+            The default value is 8
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.Position">
+            <summary>
+            Position of the legend in the chart. Available options include:
+             Auto: Places the legend based on the area type.
+             Top: Displays the legend at the top of the chart.
+             Left: Displays the legend at the left of the chart.
+             Bottom: Displays the legend at the bottom of the chart.
+             Right: Displays the legend at the right of the chart.
+             Custom: Displays the legend based on the given x and y values.
+            </summary>
+            <value>
+            The default value is LegendPosition.Auto
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.Reverse">
+            <summary>
+            If `reverse` is set to true, it reverses the order of legend items.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.ShapeHeight">
+            <summary>
+            Shape height of the legend in pixels.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.ShapePadding">
+            <summary>
+            Padding between the legend shape and text.
+            </summary>
+            <value>
+            The default value is 8
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.ShapeWidth">
+            <summary>
+            Shape width of the legend in pixels.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.TabIndex">
+            <summary>
+            TabIndex value for the legend.
+            </summary>
+            <value>
+            The default value is 3
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.TextOverflow">
+            <summary>
+            Defines the text overflow behavior to employ when the individual legend text overflows
+             `Clip`: Specifies the text is clipped and not accessible.
+             `Ellipsis`: Specifies an ellipsis (“...”) to the clipped text.
+            </summary>
+            <value>
+            The default value is LabelOverflow.Ellipsis
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.TextStyle">
+            <summary>
+            Options to customize the legend text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.TextWrap">
+            <summary>
+            Defines the text wrap behavior to employ when the individual legend text overflows.
+             `Normal`: Specifies to break words only at allowed break points.
+             `Wrap`: Specifies to break a word once it is too long to fit on a line by itself.
+             `AnyWhere`: Specifies to break a word at any point if there are no otherwise-acceptable break points in the line.
+            </summary>
+            <value>
+            The default value is TextWrap.Normal
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.Title">
+            <summary>
+            Title for legends.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.TitlePosition">
+            <summary>
+            Legend title position.
+            </summary>
+            <value>
+            The default value is LegendTitlePosition.Top
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.TitleStyle">
+            <summary>
+            Options to customize the legend title.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.ToggleVisibility">
+            <summary>
+            If set to true, series visibility collapses based on the legend visibility.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.Visible">
+            <summary>
+            If set to true, the legend will be displayed for the chart.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.Width">
+            <summary>
+            The width of the legend in pixels.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLegendSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.Alignment(Syncfusion.EJ2.Charts.Alignment)">
+            <summary>
+            Legend in chart can be aligned as follows:
+             Near: Aligns the legend to the left of the chart.
+             Center: Aligns the legend to the center of the chart.
+             Far: Aligns the legend to the right of the chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.Background(System.String)">
+            <summary>
+            The background color of the legend that accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.Border(Syncfusion.EJ2.Charts.CircularChart3DBorder)">
+            <summary>
+            Options to customize the border of the legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.ContainerPadding(Syncfusion.EJ2.Charts.CircularChart3DContainerPadding)">
+            <summary>
+             Options to customize left, right, top and bottom padding for legend container of the chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.Description(System.String)">
+            <summary>
+            Description for legends.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.EnableHighlight(System.Boolean)">
+            <summary>
+            If set to true, the series get highlighted, while hovering the legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.EnablePages(System.Boolean)">
+            <summary>
+            If set to true, legend will be visible using pages.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.Height(System.String)">
+            <summary>
+            The height of the legend in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.IsInversed(System.Boolean)">
+            <summary>
+            If `isInversed` set to true, then it inverses legend item content (image and text).
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.ItemPadding(System.Double)">
+            <summary>
+            Option to customize the padding between legend items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.Location(Syncfusion.EJ2.Charts.CircularChart3DLocation)">
+            <summary>
+            Specifies the location of the legend, relative to the chart.
+            If x is 20, legend moves by 20 pixels to the right of the chart. It requires the `position` to be `Custom`.
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.Margin(Syncfusion.EJ2.Charts.CircularChart3DMargin)">
+            <summary>
+             Options to customize left, right, top and bottom margins of the chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.MaximumLabelWidth(System.Double)">
+            <summary>
+            Minimum label width for the legend text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.MaximumTitleWidth(System.Double)">
+            <summary>
+            Maximum width for the legend title.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.Opacity(System.Double)">
+            <summary>
+            Opacity of the legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.Padding(System.Double)">
+            <summary>
+            Option to customize the padding around the legend items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.Position(Syncfusion.EJ2.Charts.LegendPosition)">
+            <summary>
+            Position of the legend in the chart. Available options include:
+             Auto: Places the legend based on the area type.
+             Top: Displays the legend at the top of the chart.
+             Left: Displays the legend at the left of the chart.
+             Bottom: Displays the legend at the bottom of the chart.
+             Right: Displays the legend at the right of the chart.
+             Custom: Displays the legend based on the given x and y values.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.Reverse(System.Boolean)">
+            <summary>
+            If `reverse` is set to true, it reverses the order of legend items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.ShapeHeight(System.Double)">
+            <summary>
+            Shape height of the legend in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.ShapePadding(System.Double)">
+            <summary>
+            Padding between the legend shape and text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.ShapeWidth(System.Double)">
+            <summary>
+            Shape width of the legend in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.TabIndex(System.Double)">
+            <summary>
+            TabIndex value for the legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.TextOverflow(Syncfusion.EJ2.Charts.LabelOverflow)">
+            <summary>
+            Defines the text overflow behavior to employ when the individual legend text overflows
+             `Clip`: Specifies the text is clipped and not accessible.
+             `Ellipsis`: Specifies an ellipsis (“...”) to the clipped text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.TextStyle(Syncfusion.EJ2.Charts.CircularChart3DFont)">
+            <summary>
+            Options to customize the legend text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.TextWrap(Syncfusion.EJ2.Charts.TextWrap)">
+            <summary>
+            Defines the text wrap behavior to employ when the individual legend text overflows.
+             `Normal`: Specifies to break words only at allowed break points.
+             `Wrap`: Specifies to break a word once it is too long to fit on a line by itself.
+             `AnyWhere`: Specifies to break a word at any point if there are no otherwise-acceptable break points in the line.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.Title(System.String)">
+            <summary>
+            Title for legends.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.TitlePosition(Syncfusion.EJ2.Charts.LegendTitlePosition)">
+            <summary>
+            Legend title position.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.TitleStyle(Syncfusion.EJ2.Charts.CircularChart3DFont)">
+            <summary>
+            Options to customize the legend title.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.ToggleVisibility(System.Boolean)">
+            <summary>
+            If set to true, series visibility collapses based on the legend visibility.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.Visible(System.Boolean)">
+            <summary>
+            If set to true, the legend will be displayed for the chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLegendSettingsBuilder.Width(System.String)">
+            <summary>
+            The width of the legend in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLocationBuilder.X(System.Double)">
+            <summary>
+            Specifies the X coordinate position of the legend or tooltip in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DLocationBuilder.Y(System.Double)">
+            <summary>
+            Specifies the Y coordinate position of the legend or tooltip in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DMarginBuilder.Bottom(System.Double)">
+            <summary>
+            The bottom margin of the chart, specified in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DMarginBuilder.Left(System.Double)">
+            <summary>
+            The left margin of the chart, specified in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DMarginBuilder.Right(System.Double)">
+            <summary>
+            The right margin of the chart, specified in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DMarginBuilder.Top(System.Double)">
+            <summary>
+            The top margin of the chart, specified in pixels.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DSeries.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DSeries.Animation">
+            <summary>
+            Options for customizing the animation of the series.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DSeries.DataLabel">
+            <summary>
+            The data label settings for the circular 3D series.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DSeries.DataSource">
+            <summary>
+            Specifies the dataSource for the series. It can be an array of JSON objects or an instance of DataManager.
+            
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DSeries.EmptyPointSettings">
+            <summary>
+            Options to customize the appearance of empty points in the circular 3D series.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DSeries.EnableTooltip">
+            <summary>
+            Specifies whether the tooltip is enabled or disabled for the circular 3D series.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DSeries.Explode">
+            <summary>
+            If set true, series points will be exploded on mouse click or touch.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DSeries.ExplodeAll">
+            <summary>
+            If set true, all the points in the series will get exploded on load.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <!-- Badly formed XML comment ignored for member "P:Syncfusion.EJ2.Charts.CircularChart3DSeries.ExplodeIndex" -->
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DSeries.ExplodeOffset">
+            <summary>
+            Distance of the point from the center, which takes values in both pixels and percentage.
+            </summary>
+            <value>
+            The default value is "30%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DSeries.InnerRadius">
+            <summary>
+            When the innerRadius value is greater than 0 percentage, a donut will appear in the pie series. It takes values only in percentage.
+            </summary>
+            <value>
+            The default value is "0"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DSeries.LegendImageUrl">
+            <summary>
+            The URL for the image that is to be displayed as a legend icon. It requires `legendShape` value to be an `Image`.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DSeries.LegendShape">
+            <summary>
+            The shape of the legend. Each series has its own legend shape. Available shapes:
+             Circle - Renders a circle.
+             Rectangle - Renders a rectangle.
+             Triangle - Renders a triangle.
+             Diamond - Renders a diamond.
+             Cross - Renders a cross.
+             HorizontalLine - Renders a horizontal line.
+             VerticalLine - Renders a vertical line.
+             Pentagon - Renders a pentagon.
+             InvertedTriangle - Renders an inverted triangle.
+             SeriesType -Render a legend shape based on series type.
+             Image - Render an image. 
+            </summary>
+            <value>
+            The default value is LegendShape.SeriesType
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DSeries.Name">
+            <summary>
+            The name of the series as displayed in the legend.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DSeries.Opacity">
+            <summary>
+            The opacity of the series.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DSeries.Palettes">
+            <summary>
+            Palette configuration for the points in the circular 3D series.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DSeries.PointColorMapping">
+            <summary>
+            The DataSource field that contains the point colors.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DSeries.Query">
+            <summary>
+            Specifies the query to select data from the dataSource. This property is applicable only when the dataSource is `ej.DataManager`.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <!-- Badly formed XML comment ignored for member "P:Syncfusion.EJ2.Charts.CircularChart3DSeries.Radius" -->
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DSeries.TooltipMappingName">
+            <summary>
+            The data source field that contains the tooltip value.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DSeries.Visible">
+            <summary>
+            Specifies the visibility of the series.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DSeries.XName">
+            <summary>
+            The DataSource field that contains the x value
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DSeries.YName">
+            <summary>
+            The DataSource field that contains the y value.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DSeriesCollection.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DSeriesCollection.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DSeriesCollection.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DSeriesBuilder.Animation(Syncfusion.EJ2.Charts.CircularChart3DAnimation)">
+            <summary>
+            Options for customizing the animation of the series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DSeriesBuilder.DataLabel(Syncfusion.EJ2.Charts.CircularChart3DDataLabelSettings)">
+            <summary>
+            The data label settings for the circular 3D series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DSeriesBuilder.DataSource(System.Object)">
+            <summary>
+            Specifies the dataSource for the series. It can be an array of JSON objects or an instance of DataManager.
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DSeriesBuilder.EmptyPointSettings(Syncfusion.EJ2.Charts.CircularChart3DEmptyPointSettings)">
+            <summary>
+            Options to customize the appearance of empty points in the circular 3D series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DSeriesBuilder.EnableTooltip(System.Boolean)">
+            <summary>
+            Specifies whether the tooltip is enabled or disabled for the circular 3D series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DSeriesBuilder.Explode(System.Boolean)">
+            <summary>
+            If set true, series points will be exploded on mouse click or touch.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DSeriesBuilder.ExplodeAll(System.Boolean)">
+            <summary>
+            If set true, all the points in the series will get exploded on load.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DSeriesBuilder.ExplodeIndex(System.Double)">
+            <summary>
+            Index of the point to be exploded on load. Set to `null` for no explosion.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DSeriesBuilder.ExplodeOffset(System.String)">
+            <summary>
+            Distance of the point from the center, which takes values in both pixels and percentage.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DSeriesBuilder.InnerRadius(System.String)">
+            <summary>
+            When the innerRadius value is greater than 0 percentage, a donut will appear in the pie series. It takes values only in percentage.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DSeriesBuilder.LegendImageUrl(System.String)">
+            <summary>
+            The URL for the image that is to be displayed as a legend icon. It requires `legendShape` value to be an `Image`.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DSeriesBuilder.LegendShape(Syncfusion.EJ2.Charts.LegendShape)">
+            <summary>
+            The shape of the legend. Each series has its own legend shape. Available shapes:
+             Circle - Renders a circle.
+             Rectangle - Renders a rectangle.
+             Triangle - Renders a triangle.
+             Diamond - Renders a diamond.
+             Cross - Renders a cross.
+             HorizontalLine - Renders a horizontal line.
+             VerticalLine - Renders a vertical line.
+             Pentagon - Renders a pentagon.
+             InvertedTriangle - Renders an inverted triangle.
+             SeriesType -Render a legend shape based on series type.
+             Image - Render an image. 
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DSeriesBuilder.Name(System.String)">
+            <summary>
+            The name of the series as displayed in the legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DSeriesBuilder.Opacity(System.Double)">
+            <summary>
+            The opacity of the series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DSeriesBuilder.Palettes(System.String[])">
+            <summary>
+            Palette configuration for the points in the circular 3D series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DSeriesBuilder.PointColorMapping(System.String)">
+            <summary>
+            The DataSource field that contains the point colors.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DSeriesBuilder.Query(System.String)">
+            <summary>
+            Specifies the query to select data from the dataSource. This property is applicable only when the dataSource is `ej.DataManager`.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DSeriesBuilder.Radius(System.String)">
+            <summary>
+            Specifies the radius of the pie series in percentage. Set to `null` for default.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DSeriesBuilder.TooltipMappingName(System.String)">
+            <summary>
+            The data source field that contains the tooltip value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DSeriesBuilder.Visible(System.Boolean)">
+            <summary>
+            Specifies the visibility of the series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DSeriesBuilder.XName(System.String)">
+            <summary>
+            The DataSource field that contains the x value
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DSeriesBuilder.YName(System.String)">
+            <summary>
+            The DataSource field that contains the y value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettings.Border">
+            <summary>
+            Options for customizing the tooltip borders.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettings.Duration">
+            <summary>
+            Duration for the tooltip animation.
+            </summary>
+            <value>
+            The default value is 300
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettings.Enable">
+            <summary>
+            If set to true, enables the tooltip for the data points.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettings.EnableAnimation">
+            <summary>
+            If set to true, tooltip will animate while moving from one point to another.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettings.EnableMarker">
+            <summary>
+            If set to true, enables the marker in the chart tooltip.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettings.EnableTextWrap">
+            <summary>
+            To wrap the tooltip long text based on available space.
+            This is only application for chart tooltip.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettings.FadeOutDuration">
+            <summary>
+            Duration of the fade-out animation for hiding the tooltip.
+            </summary>
+            <value>
+            The default value is 700
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettings.Fill">
+            <summary>
+            The fill color of the tooltip, specified as a valid CSS color string in hex or rgba format.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettings.Format">
+            <summary>
+            The format for customizing the tooltip content.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettings.Header">
+            <summary>
+            The header text for the tooltip. By default, it displays the series name.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettings.Location">
+            <summary>
+            Specifies the location of the tooltip, relative to the chart.
+            If x is 20, tooltip moves by 20 pixels to the right of the chart
+            
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettings.Opacity">
+            <summary>
+            The opacity of the tooltip, expressed as a numerical value.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettings.Template">
+            <summary>
+            A custom template used to format the tooltip content. You can use ${x} and ${y} as placeholder text to display the corresponding data points.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettings.TextStyle">
+            <summary>
+            Options for customizing the tooltip text appearance.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettingsBuilder.Border(Syncfusion.EJ2.Charts.CircularChart3DTooltipBorder)">
+            <summary>
+            Options for customizing the tooltip borders.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettingsBuilder.Duration(System.Double)">
+            <summary>
+            Duration for the tooltip animation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettingsBuilder.Enable(System.Boolean)">
+            <summary>
+            If set to true, enables the tooltip for the data points.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettingsBuilder.EnableAnimation(System.Boolean)">
+            <summary>
+            If set to true, tooltip will animate while moving from one point to another.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettingsBuilder.EnableMarker(System.Boolean)">
+            <summary>
+            If set to true, enables the marker in the chart tooltip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettingsBuilder.EnableTextWrap(System.Boolean)">
+            <summary>
+            To wrap the tooltip long text based on available space.
+            This is only application for chart tooltip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettingsBuilder.FadeOutDuration(System.Double)">
+            <summary>
+            Duration of the fade-out animation for hiding the tooltip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettingsBuilder.Fill(System.String)">
+            <summary>
+            The fill color of the tooltip, specified as a valid CSS color string in hex or rgba format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettingsBuilder.Format(System.String)">
+            <summary>
+            The format for customizing the tooltip content.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettingsBuilder.Header(System.String)">
+            <summary>
+            The header text for the tooltip. By default, it displays the series name.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettingsBuilder.Location(Syncfusion.EJ2.Charts.CircularChart3DLocation)">
+            <summary>
+            Specifies the location of the tooltip, relative to the chart.
+            If x is 20, tooltip moves by 20 pixels to the right of the chart
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettingsBuilder.Opacity(System.Double)">
+            <summary>
+            The opacity of the tooltip, expressed as a numerical value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettingsBuilder.Template(System.String)">
+            <summary>
+            A custom template used to format the tooltip content. You can use ${x} and ${y} as placeholder text to display the corresponding data points.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DTooltipSettingsBuilder.TextStyle(Syncfusion.EJ2.Charts.CircularChart3DTooltipTextStyle)">
+            <summary>
+            Options for customizing the tooltip text appearance.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DContainerPadding.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DContainerPadding.Bottom">
+            <summary>
+            Defines the bottom padding for the legend container in pixels.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DContainerPadding.Left">
+            <summary>
+            Defines the left padding for the legend container in pixels.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DContainerPadding.Right">
+            <summary>
+            Defines the right padding for the legend container in pixels.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DContainerPadding.Top">
+            <summary>
+            Defines the top padding for the legend container in pixels.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DContainerPadding.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DContainerPadding.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DFont.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DFont.Color">
+            <summary>
+            Specifies the color of the text.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DFont.FontFamily">
+            <summary>
+            Specifies the font family for the text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DFont.FontStyle">
+            <summary>
+            Specifies the style of the text.
+            </summary>
+            <value>
+            The default value is "Normal"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DFont.FontWeight">
+            <summary>
+            Specifies the font weight of the text.
+            </summary>
+            <value>
+            The default value is "Normal"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DFont.Opacity">
+            <summary>
+            Specifies the opacity level for the text.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DFont.Size">
+            <summary>
+            Specifies the size of the text.
+            </summary>
+            <value>
+            The default value is "16px"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DFont.TextAlignment">
+            <summary>
+            Specifies the alignment of the text.
+            </summary>
+            <value>
+            The default value is Alignment.Center
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DFont.TextOverflow">
+            <summary>
+            Specifies how the chart title text should handle overflow.
+            </summary>
+            <value>
+            The default value is TextOverflow.Wrap
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DFont.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DFont.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DSelectedDataIndex.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DSelectedDataIndex.Point">
+            <summary>
+            Specifies the index of the data point within the series.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DSelectedDataIndex.Series">
+            <summary>
+            Specifies the index of the series.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DSelectedDataIndexes.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.CircularChart3DSelectedDataIndexes.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DSelectedDataIndexes.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLocation.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLocation.X">
+            <summary>
+            Specifies the X coordinate position of the legend or tooltip in pixels.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLocation.Y">
+            <summary>
+            Specifies the Y coordinate position of the legend or tooltip in pixels.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLocation.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DLocation.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DMargin.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DMargin.Bottom">
+            <summary>
+            The bottom margin of the chart, specified in pixels.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DMargin.Left">
+            <summary>
+            The left margin of the chart, specified in pixels.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DMargin.Right">
+            <summary>
+            The right margin of the chart, specified in pixels.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DMargin.Top">
+            <summary>
+            The top margin of the chart, specified in pixels.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DMargin.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.CircularChart3DMargin.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="T:Syncfusion.EJ2.EJ2">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.CircularChart3D(System.String)">
+            <summary>
+             CircularChart3D Component 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.CircularChart3D(System.String,Syncfusion.EJ2.Charts.CircularChart3D)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.CircularChart3D(System.String,Syncfusion.EJ2.Charts.CircularChart3D,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+    </members>
+</doc>

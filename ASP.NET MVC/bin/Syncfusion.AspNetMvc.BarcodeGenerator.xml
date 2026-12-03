@@ -1,0 +1,1894 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.AspNetMvc.BarcodeGenerator</name>
+    </assembly>
+    <members>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGenerator.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGenerator.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGenerator.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGenerator.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGenerator.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGenerator.BackgroundColor">
+            <summary>
+            Defines the background color of the barcode.
+            </summary>
+            <value>
+            The default value is "white"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGenerator.DisplayText">
+            <summary>
+            Defines the text properties for the barcode.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGenerator.EnableCheckSum">
+            <summary>
+            Defines the checksum for the barcode.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGenerator.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGenerator.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGenerator.ForeColor">
+            <summary>
+            Defines the forecolor of the barcode.
+            </summary>
+            <value>
+            The default value is "black"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGenerator.Height">
+            <summary>
+            Defines the height of the barcode model.
+            
+            </summary>
+            <value>
+            The default value is "100"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGenerator.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGenerator.Margin">
+            <summary>
+            Defines the margin properties for the barcode.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGenerator.Mode">
+            <summary>
+            Defines the barcode rendering mode.
+             SVG - Renders the bar-code objects as SVG elements
+             Canvas - Renders the bar-code in a canvas
+            </summary>
+            <value>
+            The default value is RenderingMode.SVG
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGenerator.Type">
+            <summary>
+            Defines the type of barcode to be rendered.
+            </summary>
+            <value>
+            The default value is BarcodeType.Code128
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGenerator.Value">
+            <summary>
+            Defines the value of the barcode to be rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGenerator.Width">
+            <summary>
+            Defines the width of the barcode model.
+            
+            </summary>
+            <value>
+            The default value is "100%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGenerator.Invalid">
+            <summary>
+            Triggers if you enter any invalid character.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="T:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorBuilder.BackgroundColor(System.String)">
+            <summary>
+            Defines the background color of the barcode.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorBuilder.DisplayText(Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorDisplayText)">
+            <summary>
+            Defines the text properties for the barcode.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorBuilder.EnableCheckSum(System.Boolean)">
+            <summary>
+            Defines the checksum for the barcode.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorBuilder.ForeColor(System.String)">
+            <summary>
+            Defines the forecolor of the barcode.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorBuilder.Height(System.String)">
+            <summary>
+            Defines the height of the barcode model.
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorBuilder.Height(System.Double)">
+            <summary>
+            Defines the height of the barcode model.
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorBuilder.Margin(Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorMargin)">
+            <summary>
+            Defines the margin properties for the barcode.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorBuilder.Mode(Syncfusion.EJ2.BarcodeGenerator.RenderingMode)">
+            <summary>
+            Defines the barcode rendering mode.
+             SVG - Renders the bar-code objects as SVG elements
+             Canvas - Renders the bar-code in a canvas
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorBuilder.Type(Syncfusion.EJ2.BarcodeGenerator.BarcodeType)">
+            <summary>
+            Defines the type of barcode to be rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorBuilder.Value(System.String)">
+            <summary>
+            Defines the value of the barcode to be rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorBuilder.Width(System.String)">
+            <summary>
+            Defines the width of the barcode model.
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorBuilder.Width(System.Double)">
+            <summary>
+            Defines the width of the barcode model.
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorBuilder.Invalid(System.String)">
+            <summary>
+            Triggers if you enter any invalid character.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorDisplayTextBuilder.Alignment(Syncfusion.EJ2.BarcodeGenerator.Alignment)">
+            <summary>
+            Defines the horizontal alignment of the text.
+             Left - Aligns the text at the left
+             Right - Aligns the text at the Right
+             Center - Aligns the text at the Center
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorDisplayTextBuilder.Font(System.String)">
+            <summary>
+            Defines the font style of the text
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorDisplayTextBuilder.Margin(Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorMargin)">
+            <summary>
+            Sets the space to be left between the text and its barcode.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorDisplayTextBuilder.Position(Syncfusion.EJ2.BarcodeGenerator.TextPosition)">
+            <summary>
+            Defines the position of the text.
+             Bottom - Position the text at the Bottom
+             Top - Position the text at the Top
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorDisplayTextBuilder.Size(System.Double)">
+            <summary>
+            Defines the size of the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorDisplayTextBuilder.Text(System.String)">
+            <summary>
+            Sets the textual description of the barcode.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorDisplayTextBuilder.Visibility(System.Boolean)">
+            <summary>
+            Defines the visibility of the text.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.BarcodeGenerator.RenderingMode">
+            <summary>
+            Defines the rendering mode of the barcode. They are
+             SVG
+             Canvas
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.BarcodeGenerator.BarcodeType">
+            <summary>
+            Defines the type of the barcode to be generated. The barcode types are
+             Code39
+             Code128
+             Code128A
+             Code128B
+             Code128C
+             Codabar
+             Ean8
+             Ean13
+             UpcA
+             UpcE
+             Code11
+             Code93
+             Code93Extension
+             Code39Extension
+             Code32
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.BarcodeGenerator.Alignment">
+            <summary>
+            Defines the text alignment for the text to be rendered in the barcode. The text alignment types are
+             Left
+             Right
+             Center
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.BarcodeGenerator.TextPosition">
+            <summary>
+            Defines the text position for the text to be rendered in the barcode. The text positions are
+             Bottom
+             Top
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.BarcodeGenerator.ErrorCorrectionLevel">
+            <summary>
+            Indicated the recovery capacity of the qrcode. The default capacity levels are
+             Low
+             Medium
+             Quartile
+             High
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.ErrorCorrectionLevel.High">
+            <summary>
+            The Recovery capacity is 30%(approx.)
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.ErrorCorrectionLevel.Low">
+            <summary>
+            The Recovery capacity is 7%(approx.)
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.ErrorCorrectionLevel.Medium">
+            <summary>
+            The Recovery capacity is 15%(approx.)
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.ErrorCorrectionLevel.Quartile">
+            <summary>
+            The Recovery capacity is 25%(approx.)
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion">
+            <summary>
+            Defines the Qrcode QRCodeVersion. They are
+             Auto
+             Version01
+             Version02
+             Version03
+             Version04
+             Version05
+             Version06
+             Version07
+             Version08
+             Version09
+             Version10
+             Version11
+             Version12
+             Version13
+             Version14
+             Version15
+             Version16
+             Version17
+             Version18
+             Version19
+             Version20
+             Version21
+             Version22
+             Version23
+             Version24
+             Version25
+             Version26
+             Version27
+             Version28
+             Version29
+             Version30
+             Version31
+             Version32
+             Version33
+             Version34
+             Version35
+             Version36
+             Version37
+             Version38
+             Version39
+             Version40
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Auto">
+            <summary>
+            Specifies the default version.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version01">
+            <summary>
+            Specifies version 1 (21 x 21 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version02">
+            <summary>
+            Specifies version 2 (25 x 25 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version03">
+            <summary>
+            Specifies version 3 (29 x 29 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version04">
+            <summary>
+            Specifies version 4 (33 x 33 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version05">
+            <summary>
+            Specifies version 5 (37 x 37 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version06">
+            <summary>
+            Specifies version 6 (41 x 41 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version07">
+            <summary>
+            Specifies version 7 (45 x 45 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version08">
+            <summary>
+            Specifies version 8 (49 x 49 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version09">
+            <summary>
+            Specifies version 9 (53 x 53 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version10">
+            <summary>
+            Specifies version 10 (57 x 57 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version11">
+            <summary>
+            Specifies version 11 (61 x 61 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version12">
+            <summary>
+            Specifies version 12 (65 x 65 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version13">
+            <summary>
+            Specifies version 13 (69 x 69 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version14">
+            <summary>
+            Specifies version 14 (73 x 73 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version15">
+            <summary>
+            Specifies version 15 (77 x 77 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version16">
+            <summary>
+            Specifies version 17 (85 x 85 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version17">
+            <summary>
+            Specifies version 17 (85 x 85 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version18">
+            <summary>
+            Specifies version 18 (89 x 89 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version19">
+            <summary>
+            Specifies version 19 (93 x 93 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version20">
+            <summary>
+            Specifies version 20 (97 x 97 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version21">
+            <summary>
+            Specifies version 21 (101 x 101 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version22">
+            <summary>
+            Specifies version 22 (105 x 105 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version23">
+            <summary>
+            Specifies version 23 (109 x 109 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version24">
+            <summary>
+            Specifies version 24 (113 x 113 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version25">
+            <summary>
+            Specifies version 25 (117 x 117 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version26">
+            <summary>
+            Specifies version 26 (121 x 121 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version27">
+            <summary>
+            Specifies version 27 (125 x 125 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version28">
+            <summary>
+            Specifies version 28 (129 x 129 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version29">
+            <summary>
+            Specifies version 29 (133 x 133 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version30">
+            <summary>
+            Specifies version 30 (137 x 137 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version31">
+            <summary>
+            Specifies version 31 (141 x 141 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version32">
+            <summary>
+            Specifies version 32 (145 x 145 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version33">
+            <summary>
+            Specifies version 33 (149 x 149 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version34">
+            <summary>
+            Specifies version 34 (153 x 153 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version35">
+            <summary>
+            Specifies version 35 (157 x 157 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version36">
+            <summary>
+            Specifies version 36 (161 x 161 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version37">
+            <summary>
+            Specifies version 37 (165 x 165 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version38">
+            <summary>
+            Specifies version 38 (169 x 169 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version39">
+            <summary>
+            Specifies version 39 (173 x 173 modules).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion.Version40">
+            <summary>
+            Specifies version 40 (177 x 177 modules).
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.BarcodeGenerator.DataMatrixEncoding">
+            <summary>
+            Defines the encoding type for the datamatrix code. They are
+             Auto
+             ASCII
+             ASCIINumeric
+             Base256
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize">
+            <summary>
+            Defines the size for the datamatrix code. The defined size are
+             Auto
+             Size10x10
+             Size12x12
+             Size14x14
+             Size16x16
+             Size18x18
+             Size20x20
+             Size22x22
+             Size24x24
+             Size26x26
+             Size32x32
+             Size36x36
+             Size40x40
+             Size44x44
+             Size48x48
+             Size52x52
+             Size64x64
+             Size72x72
+             Size80x80
+             Size88x88
+             Size96x96
+             Size104x104
+             Size120x120
+             Size132x132
+             Size144x144
+             Size8x18
+             Size8x32
+             Size12x26
+             Size12x36
+             Size16x36
+             Size16x48
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Auto">
+            <summary>
+            modules will be generated automatically.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Size104x104">
+            <summary>
+            will generate 104*104 modules.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Size10x10">
+            <summary>
+            will generate 10*10 modules.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Size120x120">
+            <summary>
+            will generate 120*120 modules.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Size12x12">
+            <summary>
+            will generate 12*12 modules.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Size12x26">
+            <summary>
+            will generate 12*26 modules.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Size12x36">
+            <summary>
+            will generate 12*36 modules.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Size132x132">
+            <summary>
+            will generate 132*132 modules.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Size144x144">
+            <summary>
+            will generate 144*144 modules.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Size14x14">
+            <summary>
+            will generate 14*14 modules.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Size16x16">
+            <summary>
+            will generate 16*16 modules.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Size16x36">
+            <summary>
+            will generate 16*36 modules.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Size16x48">
+            <summary>
+            will generate 16*48 modules.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Size18x18">
+            <summary>
+            will generate 18*18 modules.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Size20x20">
+            <summary>
+            will generate 20*20 modules.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Size22x22">
+            <summary>
+            will generate 22*22 modules.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Size24x24">
+            <summary>
+            will generate 24*24 modules.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Size26x26">
+            <summary>
+            will generate 26*26 modules.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Size32x32">
+            <summary>
+            will generate 32*32 modules.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Size36x36">
+            <summary>
+            will generate 32*32 modules.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Size40x40">
+            <summary>
+            will generate 40*40 modules.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Size44x44">
+            <summary>
+            will generate 44*44 modules.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Size48x48">
+            <summary>
+            will generate 48*48 modules.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Size52x52">
+            <summary>
+            will generate 52*52 modules.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Size64x64">
+            <summary>
+            will generate 64*64 modules.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Size72x72">
+            <summary>
+            will generate 72*72 modules.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Size80x80">
+            <summary>
+            will generate 80*80 modules.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Size88x88">
+            <summary>
+            will generate 88*88 modules.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Size8x18">
+            <summary>
+            will generate 8*18 modules.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Size8x32">
+            <summary>
+            will generate 8*32 modules.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize.Size96x96">
+            <summary>
+            will generate 96*96 modules.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorMarginBuilder.Bottom(System.Double)">
+            <summary>
+            Sets the space to be left from the bottom side of the immediate parent of an element
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorMarginBuilder.Left(System.Double)">
+            <summary>
+            Sets the space to be left from the left side of the immediate parent of an element
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorMarginBuilder.Right(System.Double)">
+            <summary>
+            Sets the space to be left from the right side of the immediate parent of an element
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorMarginBuilder.Top(System.Double)">
+            <summary>
+            Sets the space to be left from the top side of the immediate parent of an element
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorDisplayText.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorDisplayText.Alignment">
+            <summary>
+            Defines the horizontal alignment of the text.
+             Left - Aligns the text at the left
+             Right - Aligns the text at the Right
+             Center - Aligns the text at the Center
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.BarcodeGenerator.Alignment.Center
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorDisplayText.Font">
+            <summary>
+            Defines the font style of the text
+            </summary>
+            <value>
+            The default value is "monospace"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorDisplayText.Margin">
+            <summary>
+            Sets the space to be left between the text and its barcode.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorDisplayText.Position">
+            <summary>
+            Defines the position of the text.
+             Bottom - Position the text at the Bottom
+             Top - Position the text at the Top
+            </summary>
+            <value>
+            The default value is TextPosition.Bottom
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorDisplayText.Size">
+            <summary>
+            Defines the size of the text.
+            </summary>
+            <value>
+            The default value is 20
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorDisplayText.Text">
+            <summary>
+            Sets the textual description of the barcode.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorDisplayText.Visibility">
+            <summary>
+            Defines the visibility of the text.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorDisplayText.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorDisplayText.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorMargin.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorMargin.Bottom">
+            <summary>
+            Sets the space to be left from the bottom side of the immediate parent of an element
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorMargin.Left">
+            <summary>
+            Sets the space to be left from the left side of the immediate parent of an element
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorMargin.Right">
+            <summary>
+            Sets the space to be left from the right side of the immediate parent of an element
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorMargin.Top">
+            <summary>
+            Sets the space to be left from the top side of the immediate parent of an element
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorMargin.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.BarcodeGeneratorMargin.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGenerator.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGenerator.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGenerator.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGenerator.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGenerator.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGenerator.BackgroundColor">
+            <summary>
+            Defines the background color of the DataMatrix.
+            </summary>
+            <value>
+            The default value is "white"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGenerator.DisplayText">
+            <summary>
+            Defines the text properties for the DataMatrix.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGenerator.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGenerator.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGenerator.Encoding">
+            <summary>
+            Defines encoding type of the DataMatrix.
+            </summary>
+            <value>
+            The default value is DataMatrixEncoding.Auto
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGenerator.ForeColor">
+            <summary>
+            Defines the forecolor of the DataMatrix.
+            </summary>
+            <value>
+            The default value is "black"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGenerator.Height">
+            <summary>
+            Defines the height of the DataMatrix.
+            </summary>
+            <value>
+            The default value is "100%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGenerator.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGenerator.Margin">
+            <summary>
+            Defines the margin properties for the DataMatrix.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGenerator.Mode">
+            <summary>
+            Defines the DataMatrix rendering mode.
+             SVG - Renders the bar-code objects as SVG elements
+             Canvas - Renders the bar-code in a canvas
+            </summary>
+            <value>
+            The default value is RenderingMode.SVG
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGenerator.Size">
+            <summary>
+            Defines encoding type of the DataMatrix.
+            </summary>
+            <value>
+            The default value is DataMatrixSize.Auto
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGenerator.Value">
+            <summary>
+            Defines the value of the DataMatrix to be rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGenerator.Width">
+            <summary>
+            Defines the width of the DataMatrix.
+            </summary>
+            <value>
+            The default value is "100%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGenerator.XDimension">
+            <summary>
+            Defines the xDimension of the DataMatrix.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGenerator.Invalid">
+            <summary>
+            Triggers if you enter any invalid character.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="T:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorBuilder.BackgroundColor(System.String)">
+            <summary>
+            Defines the background color of the DataMatrix.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorBuilder.DisplayText(Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorDisplayText)">
+            <summary>
+            Defines the text properties for the DataMatrix.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorBuilder.Encoding(Syncfusion.EJ2.BarcodeGenerator.DataMatrixEncoding)">
+            <summary>
+            Defines encoding type of the DataMatrix.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorBuilder.ForeColor(System.String)">
+            <summary>
+            Defines the forecolor of the DataMatrix.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorBuilder.Height(System.String)">
+            <summary>
+            Defines the height of the DataMatrix.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorBuilder.Height(System.Double)">
+            <summary>
+            Defines the height of the DataMatrix.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorBuilder.Margin(Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorMargin)">
+            <summary>
+            Defines the margin properties for the DataMatrix.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorBuilder.Mode(Syncfusion.EJ2.BarcodeGenerator.RenderingMode)">
+            <summary>
+            Defines the DataMatrix rendering mode.
+             SVG - Renders the bar-code objects as SVG elements
+             Canvas - Renders the bar-code in a canvas
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorBuilder.Size(Syncfusion.EJ2.BarcodeGenerator.DataMatrixSize)">
+            <summary>
+            Defines encoding type of the DataMatrix.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorBuilder.Value(System.String)">
+            <summary>
+            Defines the value of the DataMatrix to be rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorBuilder.Width(System.String)">
+            <summary>
+            Defines the width of the DataMatrix.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorBuilder.Width(System.Double)">
+            <summary>
+            Defines the width of the DataMatrix.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorBuilder.XDimension(System.Double)">
+            <summary>
+            Defines the xDimension of the DataMatrix.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorBuilder.Invalid(System.String)">
+            <summary>
+            Triggers if you enter any invalid character.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorDisplayTextBuilder.Alignment(Syncfusion.EJ2.BarcodeGenerator.Alignment)">
+            <summary>
+            Defines the horizontal alignment of the text.
+             Left - Aligns the text at the left
+             Right - Aligns the text at the Right
+             Center - Aligns the text at the Center
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorDisplayTextBuilder.Font(System.String)">
+            <summary>
+            Defines the font style of the text
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorDisplayTextBuilder.Margin(Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorDisplayTextMargin)">
+            <summary>
+            Sets the space to be left between the text and its barcode.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorDisplayTextBuilder.Position(Syncfusion.EJ2.BarcodeGenerator.TextPosition)">
+            <summary>
+            Defines the position of the text.
+             Bottom - Position the text at the Bottom
+             Top - Position the text at the Top
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorDisplayTextBuilder.Size(System.Double)">
+            <summary>
+            Defines the size of the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorDisplayTextBuilder.Text(System.String)">
+            <summary>
+            Sets the textual description of the barcode.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorDisplayTextBuilder.Visibility(System.Boolean)">
+            <summary>
+            Defines the visibility of the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorMarginBuilder.Bottom(System.Double)">
+            <summary>
+            Sets the space to be left from the bottom side of the immediate parent of an element
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorMarginBuilder.Left(System.Double)">
+            <summary>
+            Sets the space to be left from the left side of the immediate parent of an element
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorMarginBuilder.Right(System.Double)">
+            <summary>
+            Sets the space to be left from the right side of the immediate parent of an element
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorMarginBuilder.Top(System.Double)">
+            <summary>
+            Sets the space to be left from the top side of the immediate parent of an element
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorDisplayText.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorDisplayText.Alignment">
+            <summary>
+            Defines the horizontal alignment of the text.
+             Left - Aligns the text at the left
+             Right - Aligns the text at the Right
+             Center - Aligns the text at the Center
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.BarcodeGenerator.Alignment.Center
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorDisplayText.Font">
+            <summary>
+            Defines the font style of the text
+            </summary>
+            <value>
+            The default value is "monospace"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorDisplayText.Margin">
+            <summary>
+            Sets the space to be left between the text and its barcode.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorDisplayText.Position">
+            <summary>
+            Defines the position of the text.
+             Bottom - Position the text at the Bottom
+             Top - Position the text at the Top
+            </summary>
+            <value>
+            The default value is TextPosition.Bottom
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorDisplayText.Size">
+            <summary>
+            Defines the size of the text.
+            </summary>
+            <value>
+            The default value is 20
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorDisplayText.Text">
+            <summary>
+            Sets the textual description of the barcode.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorDisplayText.Visibility">
+            <summary>
+            Defines the visibility of the text.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorDisplayText.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorDisplayText.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorMargin.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorMargin.Bottom">
+            <summary>
+            Sets the space to be left from the bottom side of the immediate parent of an element
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorMargin.Left">
+            <summary>
+            Sets the space to be left from the left side of the immediate parent of an element
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorMargin.Right">
+            <summary>
+            Sets the space to be left from the right side of the immediate parent of an element
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorMargin.Top">
+            <summary>
+            Sets the space to be left from the top side of the immediate parent of an element
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorMargin.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.DataMatrixGeneratorMargin.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorDisplayText.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorDisplayText.Alignment">
+            <summary>
+            Defines the horizontal alignment of the text.
+             Left - Aligns the text at the left
+             Right - Aligns the text at the Right
+             Center - Aligns the text at the Center
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.BarcodeGenerator.Alignment.Center
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorDisplayText.Font">
+            <summary>
+            Defines the font style of the text
+            </summary>
+            <value>
+            The default value is "monospace"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorDisplayText.Margin">
+            <summary>
+            Sets the space to be left between the text and its barcode.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorDisplayText.Position">
+            <summary>
+            Defines the position of the text.
+             Bottom - Position the text at the Bottom
+             Top - Position the text at the Top
+            </summary>
+            <value>
+            The default value is TextPosition.Bottom
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorDisplayText.Size">
+            <summary>
+            Defines the size of the text.
+            </summary>
+            <value>
+            The default value is 20
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorDisplayText.Text">
+            <summary>
+            Sets the textual description of the barcode.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorDisplayText.Visibility">
+            <summary>
+            Defines the visibility of the text.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorDisplayText.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorDisplayText.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorMargin.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorMargin.Bottom">
+            <summary>
+            Sets the space to be left from the bottom side of the immediate parent of an element
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorMargin.Left">
+            <summary>
+            Sets the space to be left from the left side of the immediate parent of an element
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorMargin.Right">
+            <summary>
+            Sets the space to be left from the right side of the immediate parent of an element
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorMargin.Top">
+            <summary>
+            Sets the space to be left from the top side of the immediate parent of an element
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorMargin.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorMargin.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGenerator.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGenerator.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGenerator.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGenerator.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGenerator.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGenerator.BackgroundColor">
+            <summary>
+            Defines the background color of the QR code.
+            </summary>
+            <value>
+            The default value is "white"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGenerator.DisplayText">
+            <summary>
+            Defines the text properties for the QR code.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGenerator.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGenerator.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGenerator.ErrorCorrectionLevel">
+            <summary>
+            Defines the error correction level of the QR code.
+            </summary>
+            <value>
+            The default value is ErrorCorrectionLevel.Undefined
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGenerator.ForeColor">
+            <summary>
+            Defines the forecolor of the QR code.
+            </summary>
+            <value>
+            The default value is "black"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGenerator.Height">
+            <summary>
+            Defines the height of the QR code model.
+            </summary>
+            <value>
+            The default value is "100%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGenerator.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGenerator.Logo">
+            <summary>
+            Specifies the logo overlay configuration for the QR code.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGenerator.Margin">
+            <summary>
+            Defines the margin properties for the QR code.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGenerator.Mode">
+            <summary>
+            Defines the QR code rendering mode.
+            </summary>
+            <value>
+            The default value is RenderingMode.SVG
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGenerator.Value">
+            <summary>
+            Defines the type of barcode to be rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGenerator.Version">
+            <summary>
+             Defines the version of the QR code.
+            </summary>
+            <value>
+            The default value is QRCodeVersion.Undefined
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGenerator.Width">
+            <summary>
+            Defines the width of the QR code model.
+            </summary>
+            <value>
+            The default value is "100%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGenerator.XDimension">
+            <summary>
+            Defines the xDimension of the QR code model.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeGenerator.Invalid">
+            <summary>
+            Triggers if you enter any invalid character.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="T:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorBuilder.BackgroundColor(System.String)">
+            <summary>
+            Defines the background color of the QR code.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorBuilder.DisplayText(Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorDisplayText)">
+            <summary>
+            Defines the text properties for the QR code.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorBuilder.ErrorCorrectionLevel(Syncfusion.EJ2.BarcodeGenerator.ErrorCorrectionLevel)">
+            <summary>
+            Defines the error correction level of the QR code.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorBuilder.ForeColor(System.String)">
+            <summary>
+            Defines the forecolor of the QR code.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorBuilder.Height(System.String)">
+            <summary>
+            Defines the height of the QR code model.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorBuilder.Height(System.Double)">
+            <summary>
+            Defines the height of the QR code model.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorBuilder.Logo(Syncfusion.EJ2.BarcodeGenerator.QRCodeLogo)">
+            <summary>
+            Specifies the logo overlay configuration for the QR code.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorBuilder.Margin(Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorMargin)">
+            <summary>
+            Defines the margin properties for the QR code.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorBuilder.Mode(Syncfusion.EJ2.BarcodeGenerator.RenderingMode)">
+            <summary>
+            Defines the QR code rendering mode.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorBuilder.Value(System.String)">
+            <summary>
+            Defines the type of barcode to be rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorBuilder.Version(Syncfusion.EJ2.BarcodeGenerator.QRCodeVersion)">
+            <summary>
+             Defines the version of the QR code.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorBuilder.Width(System.String)">
+            <summary>
+            Defines the width of the QR code model.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorBuilder.Width(System.Double)">
+            <summary>
+            Defines the width of the QR code model.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorBuilder.XDimension(System.Double)">
+            <summary>
+            Defines the xDimension of the QR code model.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorBuilder.Invalid(System.String)">
+            <summary>
+            Triggers if you enter any invalid character.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorDisplayTextBuilder.Alignment(Syncfusion.EJ2.BarcodeGenerator.Alignment)">
+            <summary>
+            Defines the horizontal alignment of the text.
+             Left - Aligns the text at the left
+             Right - Aligns the text at the Right
+             Center - Aligns the text at the Center
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorDisplayTextBuilder.Font(System.String)">
+            <summary>
+            Defines the font style of the text
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorDisplayTextBuilder.Margin(Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorDisplayTextMargin)">
+            <summary>
+            Sets the space to be left between the text and its barcode.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorDisplayTextBuilder.Position(Syncfusion.EJ2.BarcodeGenerator.TextPosition)">
+            <summary>
+            Defines the position of the text.
+             Bottom - Position the text at the Bottom
+             Top - Position the text at the Top
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorDisplayTextBuilder.Size(System.Double)">
+            <summary>
+            Defines the size of the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorDisplayTextBuilder.Text(System.String)">
+            <summary>
+            Sets the textual description of the barcode.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorDisplayTextBuilder.Visibility(System.Boolean)">
+            <summary>
+            Defines the visibility of the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorMarginBuilder.Bottom(System.Double)">
+            <summary>
+            Sets the space to be left from the bottom side of the immediate parent of an element
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorMarginBuilder.Left(System.Double)">
+            <summary>
+            Sets the space to be left from the left side of the immediate parent of an element
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorMarginBuilder.Right(System.Double)">
+            <summary>
+            Sets the space to be left from the right side of the immediate parent of an element
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeGeneratorMarginBuilder.Top(System.Double)">
+            <summary>
+            Sets the space to be left from the top side of the immediate parent of an element
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeLogoBuilder.Height(System.Double)">
+            <summary>
+            Sets the height of the logo in pixels. If not specified, the logo's height will default to 30% of the QR code's dimensions. If the specified height exceeds 30% of the QR code's dimensions, the height will be restricted to 30%.
+            Depending on the size of the overlay, you might need to raise the errorCorrectionLevel to "High".
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeLogoBuilder.ImageSource(System.String)">
+            <summary>
+            Specifies the source for the logo image. This can be a path to a local file, a URL to a remote file, or a Base64-encoded image string. The logo is placed at the center of the QR code.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGenerator.QRCodeLogoBuilder.Width(System.Double)">
+            <summary>
+            Sets the width of the logo in pixels. If not specified, the logo's width will default to 30% of the QR code's dimensions. If the specified width exceeds 30% of the QR code's dimensions, the width will be restricted to 30%.
+            Depending on the size of the overlay, you might need to raise the errorCorrectionLevel to "High".
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeLogo.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeLogo.Height">
+            <summary>
+            Sets the height of the logo in pixels. If not specified, the logo's height will default to 30% of the QR code's dimensions. If the specified height exceeds 30% of the QR code's dimensions, the height will be restricted to 30%.
+            Depending on the size of the overlay, you might need to raise the errorCorrectionLevel to "High".
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeLogo.ImageSource">
+            <summary>
+            Specifies the source for the logo image. This can be a path to a local file, a URL to a remote file, or a Base64-encoded image string. The logo is placed at the center of the QR code.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeLogo.Width">
+            <summary>
+            Sets the width of the logo in pixels. If not specified, the logo's width will default to 30% of the QR code's dimensions. If the specified width exceeds 30% of the QR code's dimensions, the width will be restricted to 30%.
+            Depending on the size of the overlay, you might need to raise the errorCorrectionLevel to "High".
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeLogo.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.BarcodeGenerator.QRCodeLogo.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="T:Syncfusion.EJ2.EJ2">
+            <exclude />
+            <exclude />
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.BarcodeGenerator(System.String)">
+            <summary>
+             Barcode Component 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.BarcodeGenerator(System.String,Syncfusion.EJ2.BarcodeGenerator.BarcodeGenerator)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.BarcodeGenerator(System.String,Syncfusion.EJ2.BarcodeGenerator.BarcodeGenerator,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.DataMatrixGenerator(System.String)">
+            <summary>
+             DataMatrix Component 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.DataMatrixGenerator(System.String,Syncfusion.EJ2.BarcodeGenerator.DataMatrixGenerator)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.DataMatrixGenerator(System.String,Syncfusion.EJ2.BarcodeGenerator.DataMatrixGenerator,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.QRCodeGenerator(System.String)">
+            <summary>
+             QRCode Component 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.QRCodeGenerator(System.String,Syncfusion.EJ2.BarcodeGenerator.QRCodeGenerator)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.QRCodeGenerator(System.String,Syncfusion.EJ2.BarcodeGenerator.QRCodeGenerator,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.BarcodeGeneratorExtensions">
+            <summary>
+            Extension methods for EJ2Base that expose BarcodeGenerator component builders.
+            Drop this file into your BarcodeGenerator project — no changes to existing Helper files needed.
+            Requires: Output, Context, and getContext() to be public on EJ2Base in the Base assembly.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGeneratorExtensions.BarcodeGenerator(Syncfusion.EJ2.EJ2Base,System.String)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGeneratorExtensions.BarcodeGenerator(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.BarcodeGenerator.BarcodeGenerator)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGeneratorExtensions.BarcodeGenerator(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.BarcodeGenerator.BarcodeGenerator,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGeneratorExtensions.DataMatrixGenerator(Syncfusion.EJ2.EJ2Base,System.String)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGeneratorExtensions.DataMatrixGenerator(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.BarcodeGenerator.DataMatrixGenerator)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGeneratorExtensions.DataMatrixGenerator(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.BarcodeGenerator.DataMatrixGenerator,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGeneratorExtensions.QRCodeGenerator(Syncfusion.EJ2.EJ2Base,System.String)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGeneratorExtensions.QRCodeGenerator(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.BarcodeGenerator.QRCodeGenerator)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.BarcodeGeneratorExtensions.QRCodeGenerator(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.BarcodeGenerator.QRCodeGenerator,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+    </members>
+</doc>

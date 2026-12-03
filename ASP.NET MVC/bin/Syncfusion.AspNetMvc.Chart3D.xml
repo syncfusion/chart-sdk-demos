@@ -1,0 +1,4077 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.AspNetMvc.Chart3D</name>
+    </assembly>
+    <members>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAnimation.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAnimation.Delay">
+            <summary>
+            The option to delay the animation of the series, specified in milliseconds.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAnimation.Duration">
+            <summary>
+            The duration of the animation in milliseconds.
+            </summary>
+            <value>
+            The default value is 1000
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAnimation.Enable">
+            <summary>
+            If set to true, the series will be animated on initial loading.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAnimation.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAnimation.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DBorder.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DBorder.Color">
+            <summary>
+            Specifies the color of the border, accepting values in hex or RGBA as valid CSS color strings.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DBorder.DashArray">
+            <summary>
+            Sets the length of dashes in the stroke of border.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DBorder.Width">
+            <summary>
+            The width of the border in pixels.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DBorder.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DBorder.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.Axes">
+            <summary>
+            Secondary axis collection for the chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.Background">
+            <summary>
+            The background color of the chart that accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.BackgroundImage">
+            <summary>
+            The background image of the chart that accepts value in string as url link or location of an image.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.Border">
+            <summary>
+            Options for customizing the color and width of the chart border.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.Columns">
+            <summary>
+            Options to split chart into multiple plotting areas vertically.
+            Each object in the collection represents a plotting area in the chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.DataSource">
+            <summary>
+            Specifies the DataSource for the chart. It can be an array of JSON objects or an instance of DataManager.
+            
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.Depth">
+            <summary>
+            Depth of the 3D Chart from front view of the series to the background wall.
+            </summary>
+            <value>
+            The default value is 50
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.Description">
+            <summary>
+            Description for chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.EnableExport">
+            <summary>
+            Enables or disables the export feature in the 3D chart.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.EnableRotation">
+            <summary>
+            If set true, enables the rotation in the 3D chart.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.EnableSideBySidePlacement">
+            <summary>
+            To enable the side by side placing the points for column type series.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.Height">
+            <summary>
+            The height of the chart as a string accepts input both as '100px' or '100%'.
+            If specified as '100%, chart renders to the full height of its parent element.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.HighlightColor">
+            <summary>
+            Defines the color for the highlighted data point.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.HighlightMode">
+            <summary>
+            Specifies whether a series or data point should be highlighted. The options are:
+             none: Disables the highlight.
+             series: highlight a series.
+             point: highlight a point.
+             cluster: highlight a cluster of point
+            </summary>
+            <value>
+            The default value is HighlightMode.None
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.HighlightPattern">
+            <summary>
+            Specifies whether series or data point has to be selected. They are,
+             none: sets none as highlighting pattern.
+             chessboard: sets chess board as highlighting pattern.
+             dots: sets dots as highlighting pattern.
+             diagonalForward: sets diagonal forward as highlighting pattern.
+             crosshatch: sets crosshatch as highlighting pattern.
+             pacman: sets pacman highlighting  pattern.
+             diagonalbackward: sets diagonal backward as highlighting pattern.
+             grid: sets grid as highlighting pattern.
+             turquoise: sets turquoise as highlighting pattern.
+             star: sets star as highlighting  pattern.
+             triangle: sets triangle as highlighting pattern.
+             circle: sets circle as highlighting  pattern.
+             tile: sets tile as highlighting pattern.
+             horizontaldash: sets horizontal dash as highlighting pattern.
+             verticaldash: sets vertical dash as highlighting pattern.
+             rectangle: sets rectangle as highlighting  pattern.
+             box: sets box as highlighting pattern.
+             verticalstripe: sets vertical stripe as highlighting  pattern.
+             horizontalstripe: sets horizontal stripe as highlighting  pattern.
+             bubble: sets bubble as highlighting  pattern.
+            </summary>
+            <value>
+            The default value is SelectionPattern.None
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.IsMultiSelect">
+            <summary>
+            If set true, enables the multi selection in chart. It requires `selectionMode` to be `Point` | `Series` | or `Cluster`.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.IsTransposed">
+            <summary>
+            It specifies whether the chart should be render in transposed manner or not.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.LegendSettings">
+            <summary>
+            The chart legend configuration options.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.Margin">
+            <summary>
+             Options to customize left, right, top and bottom margins of the chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.Palettes">
+            <summary>
+            Palette for the chart series.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.PerspectiveAngle">
+            <summary>
+            Defines the perspective angle for the 3D chart.
+            </summary>
+            <value>
+            The default value is 90
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.PrimaryXAxis">
+            <summary>
+            Options to configure the horizontal axis.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.PrimaryYAxis">
+            <summary>
+            Options to configure the vertical axis.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.Rotation">
+            <summary>
+            Defines the rotating angle for the 3D chart.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.Rows">
+            <summary>
+            Options to split Chart into multiple plotting areas horizontally.
+            Each object in the collection represents a plotting area in the Chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.SelectedDataIndexes">
+            <summary>
+            Specifies the point indexes to be selected while loading a chart.
+            It requires `selectionMode` or `highlightMode` to be `Point` | `Series` | or `Cluster`.
+            
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.SelectionMode">
+            <summary>
+            Specifies whether a series or data point should be highlighted. The options are:
+             none: Disables the selection.
+             series: selects a series.
+             point: selects a point.
+             cluster: selects a cluster of point
+            </summary>
+            <value>
+            The default value is Chart3DSelectionMode.None
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.SelectionPattern">
+            <summary>
+            Specifies whether series or data point has to be selected. They are,
+             none: sets none as selecting pattern.
+             chessboard: sets chess board as selecting pattern.
+             dots: sets dots as  selecting pattern.
+             diagonalForward: sets diagonal forward as selecting pattern.
+             crosshatch: sets crosshatch as selecting pattern.
+             pacman: sets pacman selecting pattern.
+             diagonalbackward: sets diagonal backward as selecting pattern.
+             grid: sets grid as selecting pattern.
+             turquoise: sets turquoise as selecting pattern.
+             star: sets star as selecting pattern.
+             triangle: sets triangle as selecting pattern.
+             circle: sets circle as selecting pattern.
+             tile: sets tile as selecting pattern.
+             horizontaldash: sets horizontal dash as selecting pattern.
+             verticaldash: sets vertical dash as selecting pattern.
+             rectangle: sets rectangle as selecting pattern.
+             box: sets box as selecting pattern.
+             verticalstripe: sets vertical stripe as  selecting pattern.
+             horizontalstripe: sets horizontal stripe as selecting pattern.
+             bubble: sets bubble as selecting pattern.
+            </summary>
+            <value>
+            The default value is SelectionPattern.None
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.Series">
+            <summary>
+            The configuration for series in the chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.SubTitle">
+            <summary>
+            SubTitle of the chart.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.SubTitleStyle">
+            <summary>
+            Options for customizing the Subtitle of the Chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.Theme">
+            <summary>
+            Specifies the theme for the chart.
+            </summary>
+            <value>
+            The default value is ChartTheme.Bootstrap5
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.Tilt">
+            <summary>
+            Defines the slope angle for the 3D chart.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.Title">
+            <summary>
+            Title of the chart
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.TitleStyle">
+            <summary>
+            Options for customizing the title of the Chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.Tooltip">
+            <summary>
+            The chart tooltip configuration options.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.UseGroupingSeparator">
+            <summary>
+            Specifies whether a grouping separator should be used for a number.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.WallColor">
+            <summary>
+            Represents the color of the 3D wall.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.WallSize">
+            <summary>
+            Defines the width of the 3D chart wall.
+            </summary>
+            <value>
+            The default value is 2
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.Width">
+            <summary>
+            The width of the chart as a string accepts input as both like '100px' or '100%'.
+            If specified as '100%, chart renders to the full width of its parent element.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.AfterExport">
+            <summary>
+            Triggers after the export completed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.AxisLabelRender">
+            <summary>
+            Triggers before each axis label is rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.BeforeExport">
+            <summary>
+            Triggers before the export gets started.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.BeforePrint">
+            <summary>
+            Triggers before the prints gets started.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.BeforeResize">
+            <summary>
+            Triggers before resizing of chart
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.Chart3DMouseClick">
+            <summary>
+            Triggered when the user clicks on a 3D chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.Chart3DMouseDown">
+            <summary>
+            Triggered when the mouse is pressed down on a 3D chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.Chart3DMouseLeave">
+            <summary>
+            Triggered when the cursor leaves a 3D chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.Chart3DMouseMove">
+            <summary>
+            Triggered when the user hovers over a 3D chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.Chart3DMouseUp">
+            <summary>
+            Triggered when the mouse button is released on a 3D chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.LegendClick">
+            <summary>
+            Triggered when the user clicks on the legend.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.LegendRender">
+            <summary>
+            Triggered when the legend is ready to render on the screen.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.Load">
+            <summary>
+            Triggered before the chart is loaded.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.Loaded">
+            <summary>
+            Triggered after the chart is loaded.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.PointClick">
+            <summary>
+            Triggered when the user clicks on data points.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.PointMove">
+            <summary>
+            Triggered when the user hovers over data points.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.PointRender">
+            <summary>
+            Triggered when the data point is ready to render on the screen.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.Resized">
+            <summary>
+            Triggers after resizing of chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.SelectionComplete">
+            <summary>
+            Triggers after the selection is completed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.SeriesRender">
+            <summary>
+            Triggered when the series is ready to render on the screen.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.TextRender">
+            <summary>
+            Triggered when the data label is ready to render on the screen.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3D.TooltipRender">
+            <summary>
+            Triggered when the tooltip is ready to render on the screen.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAnimationBuilder.Delay(System.Double)">
+            <summary>
+            The option to delay the animation of the series, specified in milliseconds.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAnimationBuilder.Duration(System.Double)">
+            <summary>
+            The duration of the animation in milliseconds.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAnimationBuilder.Enable(System.Boolean)">
+            <summary>
+            If set to true, the series will be animated on initial loading.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.ColumnIndex">
+            <summary>
+            Specifies the index of the column where the axis is associated,
+            when the chart area is divided into multiple plot areas by using `columns`.
+            
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.DesiredIntervals">
+            <summary>
+            With this property, you can request axis to calculate intervals approximately equal to your specified interval.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.EdgeLabelPlacement">
+            <summary>
+            Specifies the position of labels at the edge of the axis.They are,
+             None: No action will be performed.
+             Hide: Edge label will be hidden.
+             Shift: Shifts the edge labels.
+            </summary>
+            <value>
+            The default value is EdgeLabelPlacement.None
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.EnableTrim">
+            <summary>
+            Specifies the Trim property for an axis.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.Interval">
+            <summary>
+            Specifies the interval for an axis.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.IntervalType">
+            <summary>
+            Specifies the types like `Years`, `Months`, `Days`, `Hours`, `Minutes`, `Seconds` in date time axis.They are,
+             Auto: Defines the interval of the axis based on data.
+             Years: Defines the interval of the axis in years.
+             Months: Defines the interval of the axis in months.
+             Days: Defines the interval of the axis in days.
+             Hours: Defines the interval of the axis in hours.
+             Minutes: Defines the interval of the axis in minutes.
+            </summary>
+            <value>
+            The default value is IntervalType.Auto
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.IsIndexed">
+            <summary>
+            Specifies indexed category  axis.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.IsInversed">
+            <summary>
+            It specifies whether the axis to be rendered in inversed manner or not.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.LabelFormat">
+            <summary>
+            Used to format the axis label that accepts any global string format like 'C', 'n1', 'P' etc.
+            It also accepts placeholder like '{value}°C' in which value represent the axis label, e.g, 20°C.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.LabelIntersectAction">
+            <summary>
+            Specifies the actions like `None`, `Hide`, `Trim`, `Wrap`, `MultipleRows`, `Rotate45`, and `Rotate90`
+            when the axis labels intersect with each other.They are,
+             None: Shows all the labels.
+             Hide: Hides the label when it intersects.
+             Trim: Trim the label when it intersects.
+             Wrap: Wrap the label when it intersects.
+             MultipleRows: Shows the label in MultipleRows when it intersects.
+             Rotate45: Rotates the label to 45 degree when it intersects.
+             Rotate90: Rotates the label to 90 degree when it intersects.
+            </summary>
+            <value>
+            The default value is LabelIntersectAction.Trim
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.LabelPadding">
+            <summary>
+            Specifies the labelPadding from axis.
+            </summary>
+            <value>
+            The default value is 5
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.LabelPlacement">
+            <summary>
+            Specifies the placement of a label for category axis. They are,
+             betweenTicks: Renders the label between the ticks.
+             onTicks: Renders the label on the ticks.
+            </summary>
+            <value>
+            The default value is LabelPlacement.OnTicks
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.LabelRotation">
+            <summary>
+            The angle to which the axis label gets rotated.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.LabelStyle">
+            <summary>
+            Options to customize the axis label.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.LogBase">
+            <summary>
+            The base value for logarithmic axis. It requires `valueType` to be `Logarithmic`.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.MajorGridLines">
+            <summary>
+            Options for customizing major grid lines.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.MajorTickLines">
+            <summary>
+            Options for customizing major tick lines.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.Maximum">
+            <summary>
+            Specifies the maximum range of an axis.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.MaximumLabelWidth">
+            <summary>
+            Specifies the maximum width of an axis label.
+            </summary>
+            <value>
+            The default value is 34
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.MaximumLabels">
+            <summary>
+            The maximum number of label count per 100 pixels with respect to the axis length.
+            </summary>
+            <value>
+            The default value is 3
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.Minimum">
+            <summary>
+            Specifies the minimum range of an axis.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.MinorGridLines">
+            <summary>
+            Options for customizing minor grid lines.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.MinorTickLines">
+            <summary>
+            Options for customizing minor tick lines.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.MinorTicksPerInterval">
+            <summary>
+            Specifies the number of minor ticks per interval.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.Name">
+            <summary>
+            Unique identifier of an axis.
+            To associate an axis with the series, set this name to the xAxisName/yAxisName properties of the series.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.OpposedPosition">
+            <summary>
+            If set to true, the axis will render at the opposite side of its default position.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.PlotOffset">
+            <summary>
+            Left and right padding for the plot area in pixels.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.PlotOffsetBottom">
+            <summary>
+            Bottom padding for the plot area in pixels.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.PlotOffsetLeft">
+            <summary>
+            Left padding for the plot area in pixels.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.PlotOffsetRight">
+            <summary>
+            Right padding for the plot area in pixels.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.PlotOffsetTop">
+            <summary>
+            Top padding for the plot area in pixels.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.RangePadding">
+            <summary>
+            Specifies the padding for the axis range in terms of interval.They are,
+             none: Padding cannot be applied to the axis.
+             normal: Padding is applied to the axis based on the range calculation.
+             additional: Interval of the axis is added as padding to the minimum and maximum values of the range.
+             round: Axis range is rounded to the nearest possible value divided by the interval.
+            </summary>
+            <value>
+            The default value is ChartRangePadding.Auto
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.RowIndex">
+            <summary>
+            Specifies the index of the row where the axis is associated, when the chart area is divided into multiple plot areas by using `rows`.
+            
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.Skeleton">
+            <summary>
+            Specifies the skeleton format in which the dateTime format will process.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.SkeletonType">
+            <summary>
+            It specifies the type of format to be used in dateTime format process.
+            </summary>
+            <value>
+            The default value is SkeletonType.DateTime
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.Span">
+            <summary>
+            Specifies the number of `columns` or `rows` an axis has to span horizontally or vertically.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.StartFromZero">
+            <summary>
+            It specifies whether the axis to be start from zero.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.Title">
+            <summary>
+            Specifies the title of an axis.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.TitlePadding">
+            <summary>
+            Specifies the titlePadding from axis label.
+            </summary>
+            <value>
+            The default value is 5
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.TitleRotation">
+            <summary>
+            Defines an angle to rotate axis title. By default, angle auto calculated based on position and orientation of axis.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.TitleStyle">
+            <summary>
+            Options for customizing the axis title.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.ValueType">
+            <summary>
+            Specifies the data types that the axis can handle:
+             Double: This type is used for rendering a numeric axis to accommodate numeric data.
+             DateTime: This type is utilized for rendering a date-time axis to manage date-time data.
+             Category: This type is employed for rendering a category axis to manage categorical data.
+             Logarithmic: This type is applied for rendering a logarithmic axis to handle a wide range of values.
+             DateTimeCategory: This type is used to render a date time category axis for managing business days.
+            </summary>
+            <value>
+            The default value is ValueType.Double
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxis.Visible">
+            <summary>
+            If set to true, axis label will be visible.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxes.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxes.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DAxes.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.ColumnIndex(System.Double)">
+            <summary>
+            Specifies the index of the column where the axis is associated,
+            when the chart area is divided into multiple plot areas by using `columns`.
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.DesiredIntervals(System.Double)">
+            <summary>
+            With this property, you can request axis to calculate intervals approximately equal to your specified interval.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.EdgeLabelPlacement(Syncfusion.EJ2.Charts.EdgeLabelPlacement)">
+            <summary>
+            Specifies the position of labels at the edge of the axis.They are,
+             None: No action will be performed.
+             Hide: Edge label will be hidden.
+             Shift: Shifts the edge labels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.EnableTrim(System.Boolean)">
+            <summary>
+            Specifies the Trim property for an axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.Interval(System.Double)">
+            <summary>
+            Specifies the interval for an axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.IntervalType(Syncfusion.EJ2.Charts.IntervalType)">
+            <summary>
+            Specifies the types like `Years`, `Months`, `Days`, `Hours`, `Minutes`, `Seconds` in date time axis.They are,
+             Auto: Defines the interval of the axis based on data.
+             Years: Defines the interval of the axis in years.
+             Months: Defines the interval of the axis in months.
+             Days: Defines the interval of the axis in days.
+             Hours: Defines the interval of the axis in hours.
+             Minutes: Defines the interval of the axis in minutes.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.IsIndexed(System.Boolean)">
+            <summary>
+            Specifies indexed category  axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.IsInversed(System.Boolean)">
+            <summary>
+            It specifies whether the axis to be rendered in inversed manner or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.LabelFormat(System.String)">
+            <summary>
+            Used to format the axis label that accepts any global string format like 'C', 'n1', 'P' etc.
+            It also accepts placeholder like '{value}°C' in which value represent the axis label, e.g, 20°C.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.LabelIntersectAction(Syncfusion.EJ2.Charts.LabelIntersectAction)">
+            <summary>
+            Specifies the actions like `None`, `Hide`, `Trim`, `Wrap`, `MultipleRows`, `Rotate45`, and `Rotate90`
+            when the axis labels intersect with each other.They are,
+             None: Shows all the labels.
+             Hide: Hides the label when it intersects.
+             Trim: Trim the label when it intersects.
+             Wrap: Wrap the label when it intersects.
+             MultipleRows: Shows the label in MultipleRows when it intersects.
+             Rotate45: Rotates the label to 45 degree when it intersects.
+             Rotate90: Rotates the label to 90 degree when it intersects.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.LabelPadding(System.Double)">
+            <summary>
+            Specifies the labelPadding from axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.LabelPlacement(Syncfusion.EJ2.Charts.LabelPlacement)">
+            <summary>
+            Specifies the placement of a label for category axis. They are,
+             betweenTicks: Renders the label between the ticks.
+             onTicks: Renders the label on the ticks.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.LabelRotation(System.Double)">
+            <summary>
+            The angle to which the axis label gets rotated.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.LabelStyle(Syncfusion.EJ2.Charts.Chart3DTextFont)">
+            <summary>
+            Options to customize the axis label.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.LogBase(System.Double)">
+            <summary>
+            The base value for logarithmic axis. It requires `valueType` to be `Logarithmic`.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.MajorGridLines(Syncfusion.EJ2.Charts.Chart3DMajorGridLines)">
+            <summary>
+            Options for customizing major grid lines.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.MajorTickLines(Syncfusion.EJ2.Charts.Chart3DMajorTickLines)">
+            <summary>
+            Options for customizing major tick lines.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.Maximum(System.Object)">
+            <summary>
+            Specifies the maximum range of an axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.MaximumLabelWidth(System.Double)">
+            <summary>
+            Specifies the maximum width of an axis label.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.MaximumLabels(System.Double)">
+            <summary>
+            The maximum number of label count per 100 pixels with respect to the axis length.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.Minimum(System.Object)">
+            <summary>
+            Specifies the minimum range of an axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.MinorGridLines(Syncfusion.EJ2.Charts.Chart3DMinorGridLines)">
+            <summary>
+            Options for customizing minor grid lines.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.MinorTickLines(Syncfusion.EJ2.Charts.Chart3DMinorTickLines)">
+            <summary>
+            Options for customizing minor tick lines.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.MinorTicksPerInterval(System.Double)">
+            <summary>
+            Specifies the number of minor ticks per interval.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.Name(System.String)">
+            <summary>
+            Unique identifier of an axis.
+            To associate an axis with the series, set this name to the xAxisName/yAxisName properties of the series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.OpposedPosition(System.Boolean)">
+            <summary>
+            If set to true, the axis will render at the opposite side of its default position.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.PlotOffset(System.Double)">
+            <summary>
+            Left and right padding for the plot area in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.PlotOffsetBottom(System.Double)">
+            <summary>
+            Bottom padding for the plot area in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.PlotOffsetLeft(System.Double)">
+            <summary>
+            Left padding for the plot area in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.PlotOffsetRight(System.Double)">
+            <summary>
+            Right padding for the plot area in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.PlotOffsetTop(System.Double)">
+            <summary>
+            Top padding for the plot area in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.RangePadding(Syncfusion.EJ2.Charts.ChartRangePadding)">
+            <summary>
+            Specifies the padding for the axis range in terms of interval.They are,
+             none: Padding cannot be applied to the axis.
+             normal: Padding is applied to the axis based on the range calculation.
+             additional: Interval of the axis is added as padding to the minimum and maximum values of the range.
+             round: Axis range is rounded to the nearest possible value divided by the interval.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.RowIndex(System.Double)">
+            <summary>
+            Specifies the index of the row where the axis is associated, when the chart area is divided into multiple plot areas by using `rows`.
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.Skeleton(System.String)">
+            <summary>
+            Specifies the skeleton format in which the dateTime format will process.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.SkeletonType(Syncfusion.EJ2.Charts.SkeletonType)">
+            <summary>
+            It specifies the type of format to be used in dateTime format process.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.Span(System.Double)">
+            <summary>
+            Specifies the number of `columns` or `rows` an axis has to span horizontally or vertically.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.StartFromZero(System.Boolean)">
+            <summary>
+            It specifies whether the axis to be start from zero.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.Title(System.String)">
+            <summary>
+            Specifies the title of an axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.TitlePadding(System.Double)">
+            <summary>
+            Specifies the titlePadding from axis label.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.TitleRotation(System.Double)">
+            <summary>
+            Defines an angle to rotate axis title. By default, angle auto calculated based on position and orientation of axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.TitleStyle(Syncfusion.EJ2.Charts.Chart3DTextFont)">
+            <summary>
+            Options for customizing the axis title.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.ValueType(Syncfusion.EJ2.Charts.ValueType)">
+            <summary>
+            Specifies the data types that the axis can handle:
+             Double: This type is used for rendering a numeric axis to accommodate numeric data.
+             DateTime: This type is utilized for rendering a date-time axis to manage date-time data.
+             Category: This type is employed for rendering a category axis to manage categorical data.
+             Logarithmic: This type is applied for rendering a logarithmic axis to handle a wide range of values.
+             DateTimeCategory: This type is used to render a date time category axis for managing business days.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DAxisBuilder.Visible(System.Boolean)">
+            <summary>
+            If set to true, axis label will be visible.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBorderBuilder.Color(System.String)">
+            <summary>
+            Specifies the color of the border, accepting values in hex or RGBA as valid CSS color strings.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBorderBuilder.DashArray(System.String)">
+            <summary>
+            Sets the length of dashes in the stroke of border.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBorderBuilder.Width(System.Double)">
+            <summary>
+            The width of the border in pixels.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Charts.Chart3DBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.Axes(System.Collections.Generic.List{Syncfusion.EJ2.Charts.Chart3DAxis})">
+            <summary>
+            Secondary axis collection for the chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.Background(System.String)">
+            <summary>
+            The background color of the chart that accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.BackgroundImage(System.String)">
+            <summary>
+            The background image of the chart that accepts value in string as url link or location of an image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.Border(Syncfusion.EJ2.Charts.Chart3DBorder)">
+            <summary>
+            Options for customizing the color and width of the chart border.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.Columns(System.Collections.Generic.List{Syncfusion.EJ2.Charts.Chart3DColumn})">
+            <summary>
+            Options to split chart into multiple plotting areas vertically.
+            Each object in the collection represents a plotting area in the chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.DataSource(System.Object)">
+            <summary>
+            Specifies the DataSource for the chart. It can be an array of JSON objects or an instance of DataManager.
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.Depth(System.Double)">
+            <summary>
+            Depth of the 3D Chart from front view of the series to the background wall.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.Description(System.String)">
+            <summary>
+            Description for chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.EnableExport(System.Boolean)">
+            <summary>
+            Enables or disables the export feature in the 3D chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.EnableRotation(System.Boolean)">
+            <summary>
+            If set true, enables the rotation in the 3D chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.EnableSideBySidePlacement(System.Boolean)">
+            <summary>
+            To enable the side by side placing the points for column type series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.Height(System.String)">
+            <summary>
+            The height of the chart as a string accepts input both as '100px' or '100%'.
+            If specified as '100%, chart renders to the full height of its parent element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.HighlightColor(System.String)">
+            <summary>
+            Defines the color for the highlighted data point.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.HighlightMode(Syncfusion.EJ2.Charts.HighlightMode)">
+            <summary>
+            Specifies whether a series or data point should be highlighted. The options are:
+             none: Disables the highlight.
+             series: highlight a series.
+             point: highlight a point.
+             cluster: highlight a cluster of point
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.HighlightPattern(Syncfusion.EJ2.Charts.SelectionPattern)">
+            <summary>
+            Specifies whether series or data point has to be selected. They are,
+             none: sets none as highlighting pattern.
+             chessboard: sets chess board as highlighting pattern.
+             dots: sets dots as highlighting pattern.
+             diagonalForward: sets diagonal forward as highlighting pattern.
+             crosshatch: sets crosshatch as highlighting pattern.
+             pacman: sets pacman highlighting  pattern.
+             diagonalbackward: sets diagonal backward as highlighting pattern.
+             grid: sets grid as highlighting pattern.
+             turquoise: sets turquoise as highlighting pattern.
+             star: sets star as highlighting  pattern.
+             triangle: sets triangle as highlighting pattern.
+             circle: sets circle as highlighting  pattern.
+             tile: sets tile as highlighting pattern.
+             horizontaldash: sets horizontal dash as highlighting pattern.
+             verticaldash: sets vertical dash as highlighting pattern.
+             rectangle: sets rectangle as highlighting  pattern.
+             box: sets box as highlighting pattern.
+             verticalstripe: sets vertical stripe as highlighting  pattern.
+             horizontalstripe: sets horizontal stripe as highlighting  pattern.
+             bubble: sets bubble as highlighting  pattern.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.IsMultiSelect(System.Boolean)">
+            <summary>
+            If set true, enables the multi selection in chart. It requires `selectionMode` to be `Point` | `Series` | or `Cluster`.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.IsTransposed(System.Boolean)">
+            <summary>
+            It specifies whether the chart should be render in transposed manner or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.LegendSettings(Syncfusion.EJ2.Charts.Chart3DLegendSettings)">
+            <summary>
+            The chart legend configuration options.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.Margin(Syncfusion.EJ2.Charts.Chart3DMargin)">
+            <summary>
+             Options to customize left, right, top and bottom margins of the chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.Palettes(System.String[])">
+            <summary>
+            Palette for the chart series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.PerspectiveAngle(System.Double)">
+            <summary>
+            Defines the perspective angle for the 3D chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.PrimaryXAxis(Syncfusion.EJ2.Charts.Chart3DPrimaryXAxis)">
+            <summary>
+            Options to configure the horizontal axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.PrimaryYAxis(Syncfusion.EJ2.Charts.Chart3DPrimaryYAxis)">
+            <summary>
+            Options to configure the vertical axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.Rotation(System.Double)">
+            <summary>
+            Defines the rotating angle for the 3D chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.Rows(System.Collections.Generic.List{Syncfusion.EJ2.Charts.Chart3DRow})">
+            <summary>
+            Options to split Chart into multiple plotting areas horizontally.
+            Each object in the collection represents a plotting area in the Chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.SelectedDataIndexes(System.Collections.Generic.List{Syncfusion.EJ2.Charts.Chart3DSelectedDataIndex})">
+            <summary>
+            Specifies the point indexes to be selected while loading a chart.
+            It requires `selectionMode` or `highlightMode` to be `Point` | `Series` | or `Cluster`.
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.SelectionMode(Syncfusion.EJ2.Charts.Chart3DSelectionMode)">
+            <summary>
+            Specifies whether a series or data point should be highlighted. The options are:
+             none: Disables the selection.
+             series: selects a series.
+             point: selects a point.
+             cluster: selects a cluster of point
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.SelectionPattern(Syncfusion.EJ2.Charts.SelectionPattern)">
+            <summary>
+            Specifies whether series or data point has to be selected. They are,
+             none: sets none as selecting pattern.
+             chessboard: sets chess board as selecting pattern.
+             dots: sets dots as  selecting pattern.
+             diagonalForward: sets diagonal forward as selecting pattern.
+             crosshatch: sets crosshatch as selecting pattern.
+             pacman: sets pacman selecting pattern.
+             diagonalbackward: sets diagonal backward as selecting pattern.
+             grid: sets grid as selecting pattern.
+             turquoise: sets turquoise as selecting pattern.
+             star: sets star as selecting pattern.
+             triangle: sets triangle as selecting pattern.
+             circle: sets circle as selecting pattern.
+             tile: sets tile as selecting pattern.
+             horizontaldash: sets horizontal dash as selecting pattern.
+             verticaldash: sets vertical dash as selecting pattern.
+             rectangle: sets rectangle as selecting pattern.
+             box: sets box as selecting pattern.
+             verticalstripe: sets vertical stripe as  selecting pattern.
+             horizontalstripe: sets horizontal stripe as selecting pattern.
+             bubble: sets bubble as selecting pattern.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.Series(System.Collections.Generic.List{Syncfusion.EJ2.Charts.Chart3DSeries})">
+            <summary>
+            The configuration for series in the chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.SubTitle(System.String)">
+            <summary>
+            SubTitle of the chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.SubTitleStyle(Syncfusion.EJ2.Charts.Chart3DTitleSettings)">
+            <summary>
+            Options for customizing the Subtitle of the Chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.Theme(Syncfusion.EJ2.Charts.ChartTheme)">
+            <summary>
+            Specifies the theme for the chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.Tilt(System.Double)">
+            <summary>
+            Defines the slope angle for the 3D chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.Title(System.String)">
+            <summary>
+            Title of the chart
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.TitleStyle(Syncfusion.EJ2.Charts.Chart3DTitleSettings)">
+            <summary>
+            Options for customizing the title of the Chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.Tooltip(Syncfusion.EJ2.Charts.Chart3DTooltipSettings)">
+            <summary>
+            The chart tooltip configuration options.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.UseGroupingSeparator(System.Boolean)">
+            <summary>
+            Specifies whether a grouping separator should be used for a number.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.WallColor(System.String)">
+            <summary>
+            Represents the color of the 3D wall.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.WallSize(System.Double)">
+            <summary>
+            Defines the width of the 3D chart wall.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.Width(System.String)">
+            <summary>
+            The width of the chart as a string accepts input as both like '100px' or '100%'.
+            If specified as '100%, chart renders to the full width of its parent element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.AfterExport(System.String)">
+            <summary>
+            Triggers after the export completed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.AxisLabelRender(System.String)">
+            <summary>
+            Triggers before each axis label is rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.BeforeExport(System.String)">
+            <summary>
+            Triggers before the export gets started.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.BeforePrint(System.String)">
+            <summary>
+            Triggers before the prints gets started.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.BeforeResize(System.String)">
+            <summary>
+            Triggers before resizing of chart
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.Chart3DMouseClick(System.String)">
+            <summary>
+            Triggered when the user clicks on a 3D chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.Chart3DMouseDown(System.String)">
+            <summary>
+            Triggered when the mouse is pressed down on a 3D chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.Chart3DMouseLeave(System.String)">
+            <summary>
+            Triggered when the cursor leaves a 3D chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.Chart3DMouseMove(System.String)">
+            <summary>
+            Triggered when the user hovers over a 3D chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.Chart3DMouseUp(System.String)">
+            <summary>
+            Triggered when the mouse button is released on a 3D chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.LegendClick(System.String)">
+            <summary>
+            Triggered when the user clicks on the legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.LegendRender(System.String)">
+            <summary>
+            Triggered when the legend is ready to render on the screen.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.Load(System.String)">
+            <summary>
+            Triggered before the chart is loaded.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.Loaded(System.String)">
+            <summary>
+            Triggered after the chart is loaded.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.PointClick(System.String)">
+            <summary>
+            Triggered when the user clicks on data points.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.PointMove(System.String)">
+            <summary>
+            Triggered when the user hovers over data points.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.PointRender(System.String)">
+            <summary>
+            Triggered when the data point is ready to render on the screen.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.Resized(System.String)">
+            <summary>
+            Triggers after resizing of chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.SelectionComplete(System.String)">
+            <summary>
+            Triggers after the selection is completed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.SeriesRender(System.String)">
+            <summary>
+            Triggered when the series is ready to render on the screen.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.TextRender(System.String)">
+            <summary>
+            Triggered when the data label is ready to render on the screen.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DBuilder.TooltipRender(System.String)">
+            <summary>
+            Triggered when the tooltip is ready to render on the screen.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DColumn.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DColumn.Width">
+            <summary>
+            The width of the column as a string accepts input both as like '100px' or '100%'.
+            If specified as '100%, column renders to the full width of its chart.
+            </summary>
+            <value>
+            The default value is "100%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DColumn.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DColumn.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DColumn.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DColumnBuilder.Width(System.String)">
+            <summary>
+            The width of the column as a string accepts input both as like '100px' or '100%'.
+            If specified as '100%, column renders to the full width of its chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DContainerPaddingBuilder.Bottom(System.Double)">
+            <summary>
+            Defines the bottom padding for the legend container in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DContainerPaddingBuilder.Left(System.Double)">
+            <summary>
+            Defines the left padding for the legend container in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DContainerPaddingBuilder.Right(System.Double)">
+            <summary>
+            Defines the right padding for the legend container in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DContainerPaddingBuilder.Top(System.Double)">
+            <summary>
+            Defines the top padding for the legend container in pixels.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DDataLabelSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DDataLabelSettings.Angle">
+            <summary>
+            Specifies angle for data label.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DDataLabelSettings.Border">
+            <summary>
+            Option for customizing the border lines.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DDataLabelSettings.EnableRotation">
+            <summary>
+            Enables rotation for data label.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DDataLabelSettings.Fill">
+            <summary>
+            The background color of the data label accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is "transparent"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DDataLabelSettings.Font">
+            <summary>
+            Option for customizing the data label text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DDataLabelSettings.Format">
+            <summary>
+            Used to format the point data label that accepts any global string format like 'C', 'n1', 'P' etc.
+            It also accepts placeholder like '{value}°C' in which value represent the point data label, e.g, 20°C.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DDataLabelSettings.LabelIntersectAction">
+            <summary>
+            Specifies the action to handle overlapping data labels.
+            Available options include:
+             None - All data labels are displayed, even if they overlap.
+             RelocateVertically - Relocates overlapping data labels vertically with a connector line.
+             RelocateHorizontally - Relocates overlapping data labels horizontally with a connector line.
+            </summary>
+            <value>
+            The default value is Chart3DDataLabelIntersectAction.None
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DDataLabelSettings.Margin">
+            <summary>
+            Margin configuration for the data label.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DDataLabelSettings.Name">
+            <summary>
+            The DataSource field that contains the data label value.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DDataLabelSettings.Opacity">
+            <summary>
+            The opacity for the background.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DDataLabelSettings.Position">
+            <summary>
+            Specifies the position of the data label. They are,
+             top: Positions the label on top of the point.
+             Bottom: Positions the label at the bottom of the point.
+             Middle: Positions the label to the middle of the point.
+            </summary>
+            <value>
+            The default value is Chart3DDataLabelPosition.Middle
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DDataLabelSettings.SmartLabelSettings">
+            <summary>
+            Configures the appearance of relocated data labels.
+            Applicable only when `labelIntersectAction` is set to `RelocateVertically` or `RelocateHorizontally` and the datalabel gets overlapped.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DDataLabelSettings.Template">
+            <summary>
+            Custom template to show the data label. Use ${point.x} and ${point.y} as a placeholder
+            text to display the corresponding data point.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DDataLabelSettings.Visible">
+            <summary>
+            If set true, data label for series renders.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DDataLabelSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DDataLabelSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DDataLabelSettingsBuilder.Angle(System.Double)">
+            <summary>
+            Specifies angle for data label.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DDataLabelSettingsBuilder.Border(Syncfusion.EJ2.Charts.Chart3DBorder)">
+            <summary>
+            Option for customizing the border lines.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DDataLabelSettingsBuilder.EnableRotation(System.Boolean)">
+            <summary>
+            Enables rotation for data label.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DDataLabelSettingsBuilder.Fill(System.String)">
+            <summary>
+            The background color of the data label accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DDataLabelSettingsBuilder.Font(Syncfusion.EJ2.Charts.Chart3DTextFont)">
+            <summary>
+            Option for customizing the data label text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DDataLabelSettingsBuilder.Format(System.String)">
+            <summary>
+            Used to format the point data label that accepts any global string format like 'C', 'n1', 'P' etc.
+            It also accepts placeholder like '{value}°C' in which value represent the point data label, e.g, 20°C.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DDataLabelSettingsBuilder.LabelIntersectAction(Syncfusion.EJ2.Charts.Chart3DDataLabelIntersectAction)">
+            <summary>
+            Specifies the action to handle overlapping data labels.
+            Available options include:
+             None - All data labels are displayed, even if they overlap.
+             RelocateVertically - Relocates overlapping data labels vertically with a connector line.
+             RelocateHorizontally - Relocates overlapping data labels horizontally with a connector line.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DDataLabelSettingsBuilder.Margin(Syncfusion.EJ2.Charts.Chart3DMargin)">
+            <summary>
+            Margin configuration for the data label.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DDataLabelSettingsBuilder.Name(System.String)">
+            <summary>
+            The DataSource field that contains the data label value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DDataLabelSettingsBuilder.Opacity(System.Double)">
+            <summary>
+            The opacity for the background.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DDataLabelSettingsBuilder.Position(Syncfusion.EJ2.Charts.Chart3DDataLabelPosition)">
+            <summary>
+            Specifies the position of the data label. They are,
+             top: Positions the label on top of the point.
+             Bottom: Positions the label at the bottom of the point.
+             Middle: Positions the label to the middle of the point.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DDataLabelSettingsBuilder.SmartLabelSettings(Syncfusion.EJ2.Charts.Chart3DSmartLabelSettings)">
+            <summary>
+            Configures the appearance of relocated data labels.
+            Applicable only when `labelIntersectAction` is set to `RelocateVertically` or `RelocateHorizontally` and the datalabel gets overlapped.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DDataLabelSettingsBuilder.Template(System.String)">
+            <summary>
+            Custom template to show the data label. Use ${point.x} and ${point.y} as a placeholder
+            text to display the corresponding data point.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DDataLabelSettingsBuilder.Visible(System.Boolean)">
+            <summary>
+            If set true, data label for series renders.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSmartLabelSettingsBuilder.Background(System.String)">
+            <summary>
+            The background color for the relocated label.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSmartLabelSettingsBuilder.Border(Syncfusion.EJ2.Charts.Chart3DBorder)">
+            <summary>
+            The border properties for the relocated label.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSmartLabelSettingsBuilder.ConnectorLineStyle(Syncfusion.EJ2.Charts.Chart3DConnectorLineStyle)">
+            <summary>
+            The connector line properties for the relocated label.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSmartLabelSettingsBuilder.Offset(System.Double)">
+            <summary>
+            Specifies the position of the connector line and data label for relocated labels.
+            This property is used when a data label is relocated due to overlap with another data label.
+            The value ranges from `0` to `1`:
+            - `0`: Positions the connector at the start of the point region.
+            - `0.5`: Positions the connector at the center of the point region.
+            - `1`: Positions the connector at the end of the point region.
+            This property is applicable only when `labelIntersectAction` is set to `RelocateVertically`.
+            In vertical relocation mode, all connector lines and pointers are aligned along the same line,
+            making it difficult to identify the corresponding data point. The `offset` property helps
+            distinguish the connector position by adjusting its anchor point within the point region.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSmartLabelSettingsBuilder.PointerShape(Syncfusion.EJ2.Charts.RelocatePointerShape)">
+            <summary>
+            Specifies the pointer shape displayed between the connector line and the label.
+            The available options are:
+             None - Displays the relocated label without a pointer.
+             Arrow - Displays an arrow pointer between the connector line and the relocated label.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DConnectorLineStyleBuilder.Color(System.String)">
+            <summary>
+            Specifies the color of the connector line, accepting values in hex or rgba as valid CSS color strings.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DConnectorLineStyleBuilder.Width(System.Double)">
+            <summary>
+            Specifies the width of the connector line in pixels.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DEmptyPointSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DEmptyPointSettings.Fill">
+            <summary>
+            To customize the fill color of empty points.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DEmptyPointSettings.Mode">
+            <summary>
+            To customize the mode of empty points.
+            </summary>
+            <value>
+            The default value is EmptyPointMode.Gap
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DEmptyPointSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DEmptyPointSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DEmptyPointSettingsBuilder.Fill(System.String)">
+            <summary>
+            To customize the fill color of empty points.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DEmptyPointSettingsBuilder.Mode(Syncfusion.EJ2.Charts.EmptyPointMode)">
+            <summary>
+            To customize the mode of empty points.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DFontBuilder.Color(System.String)">
+            <summary>
+            Specifies the color of the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DFontBuilder.FontFamily(System.String)">
+            <summary>
+            Specifies the font family for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DFontBuilder.FontStyle(System.String)">
+            <summary>
+            Specifies the style of the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DFontBuilder.FontWeight(System.String)">
+            <summary>
+            Specifies the font weight of the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DFontBuilder.Opacity(System.Double)">
+            <summary>
+            Specifies the opacity level for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DFontBuilder.Size(System.String)">
+            <summary>
+            Specifies the size of the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DFontBuilder.TextAlignment(Syncfusion.EJ2.Charts.Alignment)">
+            <summary>
+            Specifies the alignment of the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DFontBuilder.TextOverflow(Syncfusion.EJ2.Charts.TextOverflow)">
+            <summary>
+            Specifies how the chart title text should handle overflow.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSelectedDataIndexBuilder.Point(System.Int32)">
+            <summary>
+            Specifies the index of the data point within the series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSelectedDataIndexBuilder.Series(System.Int32)">
+            <summary>
+            Specifies the index of the series.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.Alignment">
+            <summary>
+            Legend in chart can be aligned as follows:
+             Near: Aligns the legend to the left of the chart.
+             Center: Aligns the legend to the center of the chart.
+             Far: Aligns the legend to the right of the chart.
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.Charts.Alignment.Center
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.Background">
+            <summary>
+            The background color of the legend that accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is "transparent"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.Border">
+            <summary>
+            Options to customize the border of the legend.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.ContainerPadding">
+            <summary>
+             Options to customize left, right, top and bottom padding for legend container of the chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.Description">
+            <summary>
+            Description for legends.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.EnableHighlight">
+            <summary>
+            If set to true, the series get highlighted, while hovering the legend.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.EnablePages">
+            <summary>
+            If set to true, legend will be visible using pages.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.Height">
+            <summary>
+            The height of the legend in pixels.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.IsInversed">
+            <summary>
+            If `isInversed` set to true, then it inverses legend item content (image and text).
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.ItemPadding">
+            <summary>
+            Option to customize the padding between legend items.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.Location">
+            <summary>
+            Specifies the location of the legend, relative to the chart.
+            If x is 20, legend moves by 20 pixels to the right of the chart. It requires the `position` to be `Custom`.
+            
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.Margin">
+            <summary>
+             Options to customize left, right, top and bottom margins of the chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.MaximumLabelWidth">
+            <summary>
+            Maximum label width for the legend text.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.MaximumTitleWidth">
+            <summary>
+            maximum width for the legend title.
+            </summary>
+            <value>
+            The default value is 100
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.Mode">
+            <summary>
+            Mode of legend items.
+             Series: Legend items generated based on series count.
+             Point: Legend items generated based on unique data points.
+             Range: Legend items generated based on range color mapping property.
+             Gradient: Single linear bar generated based on range color mapping property.
+            This property is applicable for chart component only.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.Opacity">
+            <summary>
+            Opacity of the legend.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.Padding">
+            <summary>
+            Option to customize the padding around the legend items.
+            </summary>
+            <value>
+            The default value is 8
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.Position">
+            <summary>
+            Position of the legend in the chart. Available options include:
+             Auto: Places the legend based on the area type.
+             Top: Displays the legend at the top of the chart.
+             Left: Displays the legend at the left of the chart.
+             Bottom: Displays the legend at the bottom of the chart.
+             Right: Displays the legend at the right of the chart.
+             Custom: Displays the legend based on the given x and y values.
+            </summary>
+            <value>
+            The default value is LegendPosition.Auto
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.Reverse">
+            <summary>
+            If `reverse` is set to true, it reverses the order of legend items.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.ShapeHeight">
+            <summary>
+            Shape height of the legend in pixels.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.ShapePadding">
+            <summary>
+            Padding between the legend shape and text.
+            </summary>
+            <value>
+            The default value is 8
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.ShapeWidth">
+            <summary>
+            Shape width of the legend in pixels.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.TabIndex">
+            <summary>
+            TabIndex value for the legend.
+            </summary>
+            <value>
+            The default value is 3
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.TextOverflow">
+            <summary>
+            Defines the text overflow behavior to employ when the individual legend text overflows
+             `Clip` -  Specifies the text is clipped and not accessible.
+             `Ellipsis` -  Specifies an ellipsis (“...”) to the clipped text.
+            </summary>
+            <value>
+            The default value is LabelOverflow.Ellipsis
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.TextStyle">
+            <summary>
+            Options to customize the legend text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.TextWrap">
+            <summary>
+            Defines the text wrap behavior to employ when the individual legend text overflows
+             `Normal` -  Specifies to break words only at allowed break points.
+             `Wrap` - Specifies to break a word once it is too long to fit on a line by itself.
+             `AnyWhere` - Specifies to break a word at any point if there are no otherwise-acceptable break points in the line.
+            </summary>
+            <value>
+            The default value is TextWrap.Normal
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.Title">
+            <summary>
+            Title for legends.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.TitlePosition">
+            <summary>
+            legend title position.
+            </summary>
+            <value>
+            The default value is LegendTitlePosition.Top
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.TitleStyle">
+            <summary>
+            Options to customize the legend title.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.ToggleVisibility">
+            <summary>
+            If set to true, series visibility collapses based on the legend visibility.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.Visible">
+            <summary>
+            If set to true, the legend will be displayed for the chart.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.Width">
+            <summary>
+            The width of the legend in pixels.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLegendSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.Alignment(Syncfusion.EJ2.Charts.Alignment)">
+            <summary>
+            Legend in chart can be aligned as follows:
+             Near: Aligns the legend to the left of the chart.
+             Center: Aligns the legend to the center of the chart.
+             Far: Aligns the legend to the right of the chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.Background(System.String)">
+            <summary>
+            The background color of the legend that accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.Border(Syncfusion.EJ2.Charts.Chart3DLegendBorder)">
+            <summary>
+            Options to customize the border of the legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.ContainerPadding(Syncfusion.EJ2.Charts.Chart3DContainerPadding)">
+            <summary>
+             Options to customize left, right, top and bottom padding for legend container of the chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.Description(System.String)">
+            <summary>
+            Description for legends.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.EnableHighlight(System.Boolean)">
+            <summary>
+            If set to true, the series get highlighted, while hovering the legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.EnablePages(System.Boolean)">
+            <summary>
+            If set to true, legend will be visible using pages.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.Height(System.String)">
+            <summary>
+            The height of the legend in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.IsInversed(System.Boolean)">
+            <summary>
+            If `isInversed` set to true, then it inverses legend item content (image and text).
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.ItemPadding(System.Double)">
+            <summary>
+            Option to customize the padding between legend items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.Location(Syncfusion.EJ2.Charts.Chart3DLegendLocation)">
+            <summary>
+            Specifies the location of the legend, relative to the chart.
+            If x is 20, legend moves by 20 pixels to the right of the chart. It requires the `position` to be `Custom`.
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.Margin(Syncfusion.EJ2.Charts.Chart3DLegendMargin)">
+            <summary>
+             Options to customize left, right, top and bottom margins of the chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.MaximumLabelWidth(System.Double)">
+            <summary>
+            Maximum label width for the legend text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.MaximumTitleWidth(System.Double)">
+            <summary>
+            maximum width for the legend title.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.Mode(Syncfusion.EJ2.Charts.Chart3DLegendMode)">
+            <summary>
+            Mode of legend items.
+             Series: Legend items generated based on series count.
+             Point: Legend items generated based on unique data points.
+             Range: Legend items generated based on range color mapping property.
+             Gradient: Single linear bar generated based on range color mapping property.
+            This property is applicable for chart component only.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.Opacity(System.Double)">
+            <summary>
+            Opacity of the legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.Padding(System.Double)">
+            <summary>
+            Option to customize the padding around the legend items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.Position(Syncfusion.EJ2.Charts.LegendPosition)">
+            <summary>
+            Position of the legend in the chart. Available options include:
+             Auto: Places the legend based on the area type.
+             Top: Displays the legend at the top of the chart.
+             Left: Displays the legend at the left of the chart.
+             Bottom: Displays the legend at the bottom of the chart.
+             Right: Displays the legend at the right of the chart.
+             Custom: Displays the legend based on the given x and y values.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.Reverse(System.Boolean)">
+            <summary>
+            If `reverse` is set to true, it reverses the order of legend items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.ShapeHeight(System.Double)">
+            <summary>
+            Shape height of the legend in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.ShapePadding(System.Double)">
+            <summary>
+            Padding between the legend shape and text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.ShapeWidth(System.Double)">
+            <summary>
+            Shape width of the legend in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.TabIndex(System.Double)">
+            <summary>
+            TabIndex value for the legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.TextOverflow(Syncfusion.EJ2.Charts.LabelOverflow)">
+            <summary>
+            Defines the text overflow behavior to employ when the individual legend text overflows
+             `Clip` -  Specifies the text is clipped and not accessible.
+             `Ellipsis` -  Specifies an ellipsis (“...”) to the clipped text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.TextStyle(Syncfusion.EJ2.Charts.Chart3DLegendTextStyle)">
+            <summary>
+            Options to customize the legend text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.TextWrap(Syncfusion.EJ2.Charts.TextWrap)">
+            <summary>
+            Defines the text wrap behavior to employ when the individual legend text overflows
+             `Normal` -  Specifies to break words only at allowed break points.
+             `Wrap` - Specifies to break a word once it is too long to fit on a line by itself.
+             `AnyWhere` - Specifies to break a word at any point if there are no otherwise-acceptable break points in the line.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.Title(System.String)">
+            <summary>
+            Title for legends.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.TitlePosition(Syncfusion.EJ2.Charts.LegendTitlePosition)">
+            <summary>
+            legend title position.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.TitleStyle(Syncfusion.EJ2.Charts.Chart3DLegendTitleStyle)">
+            <summary>
+            Options to customize the legend title.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.ToggleVisibility(System.Boolean)">
+            <summary>
+            If set to true, series visibility collapses based on the legend visibility.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.Visible(System.Boolean)">
+            <summary>
+            If set to true, the legend will be displayed for the chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLegendSettingsBuilder.Width(System.String)">
+            <summary>
+            The width of the legend in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLocationBuilder.X(System.Double)">
+            <summary>
+            Specifies the X coordinate position of the legend or tooltip in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DLocationBuilder.Y(System.Double)">
+            <summary>
+            Specifies the Y coordinate position of the legend or tooltip in pixels.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DMajorGridLines.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DMajorGridLines.Color">
+            <summary>
+            The color of the major grid line that accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DMajorGridLines.Width">
+            <summary>
+            The width of the line in pixels.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DMajorGridLines.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DMajorGridLines.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DMajorGridLinesBuilder.Color(System.String)">
+            <summary>
+            The color of the major grid line that accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DMajorGridLinesBuilder.Width(System.Double)">
+            <summary>
+            The width of the line in pixels.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DMajorTickLines.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DMajorTickLines.Color">
+            <summary>
+            The color of the major tick line that accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DMajorTickLines.Height">
+            <summary>
+            The height of the ticks in pixels.
+            </summary>
+            <value>
+            The default value is 5
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DMajorTickLines.Width">
+            <summary>
+            The width of the tick lines in pixels.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DMajorTickLines.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DMajorTickLines.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DMajorTickLinesBuilder.Color(System.String)">
+            <summary>
+            The color of the major tick line that accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DMajorTickLinesBuilder.Height(System.Double)">
+            <summary>
+            The height of the ticks in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DMajorTickLinesBuilder.Width(System.Double)">
+            <summary>
+            The width of the tick lines in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DMarginBuilder.Bottom(System.Double)">
+            <summary>
+            The bottom margin of the chart, specified in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DMarginBuilder.Left(System.Double)">
+            <summary>
+            The left margin of the chart, specified in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DMarginBuilder.Right(System.Double)">
+            <summary>
+            The right margin of the chart, specified in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DMarginBuilder.Top(System.Double)">
+            <summary>
+            The top margin of the chart, specified in pixels.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DMinorGridLines.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DMinorGridLines.Color">
+            <summary>
+            The color of the minor grid line that accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DMinorGridLines.Width">
+            <summary>
+            The width of the line in pixels.
+            </summary>
+            <value>
+            The default value is 0.7
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DMinorGridLines.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DMinorGridLines.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DMinorGridLinesBuilder.Color(System.String)">
+            <summary>
+            The color of the minor grid line that accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DMinorGridLinesBuilder.Width(System.Double)">
+            <summary>
+            The width of the line in pixels.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DMinorTickLines.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DMinorTickLines.Color">
+            <summary>
+            The color of the minor tick line that accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DMinorTickLines.Height">
+            <summary>
+            The height of the ticks in pixels.
+            </summary>
+            <value>
+            The default value is 5
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DMinorTickLines.Width">
+            <summary>
+            The width of the tick line in pixels.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DMinorTickLines.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DMinorTickLines.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DMinorTickLinesBuilder.Color(System.String)">
+            <summary>
+            The color of the minor tick line that accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DMinorTickLinesBuilder.Height(System.Double)">
+            <summary>
+            The height of the ticks in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DMinorTickLinesBuilder.Width(System.Double)">
+            <summary>
+            The width of the tick line in pixels.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DRow.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DRow.Height">
+            <summary>
+            The height of the row as a string accept input both as '100px' and '100%'.
+            If specified as '100%, row renders to the full height of its chart.
+            </summary>
+            <value>
+            The default value is "100%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DRows.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DRows.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DRows.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DRowBuilder.Height(System.String)">
+            <summary>
+            The height of the row as a string accept input both as '100px' and '100%'.
+            If specified as '100%, row renders to the full height of its chart.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSeries.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSeries.Animation">
+            <summary>
+            Options to customizing animation for the series.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSeries.ColumnFacet">
+            <summary>
+            Defines the shape of the data in a column and bar chart.
+            Rectangle: Displays the data in a column and bar chart in a rectangle shape.
+            Cylinder: Displays the data in a column and bar chart in a cylinder shape.
+            </summary>
+            <value>
+            The default value is ShapeType.Rectangle
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSeries.ColumnSpacing">
+            <summary>
+            To render the column series points with particular column spacing. It takes value from 0 - 1.
+            </summary>
+            <value>
+            The default value is 0.1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSeries.ColumnWidth">
+            <summary>
+            Render the column series points with a particular column width.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSeries.DataLabel">
+            <summary>
+            The data label for the series.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSeries.DataSource">
+            <summary>
+            Specifies the data source for the series. It can be an array of JSON objects or an instance of DataManager.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSeries.EmptyPointSettings">
+            <summary>
+            options to customize the empty points in series.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSeries.EnableTooltip">
+            <summary>
+            Enable tooltip for the chart series.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSeries.Fill">
+            <summary>
+            The fill color for the series, which can accept values in hex or rgba as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSeries.GroupName">
+            <summary>
+            Defines the name that specifies the chart series are mutually exclusive and can be overlaid.
+            The axis in the same group shares the same baseline and location on the corresponding axis.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSeries.LegendImageUrl">
+            <summary>
+            The URL for the Image that is to be displayed as a Legend icon.  It requires  `legendShape` value to be an `Image`.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSeries.LegendShape">
+            <summary>
+            The shape of the legend. Each series has its own legend shape, which can be one of the following:
+             Circle
+             Rectangle
+             Triangle
+             Diamond
+             Cross
+             HorizontalLine
+             VerticalLine
+             Pentagon
+             InvertedTriangle
+             SeriesType
+             Image
+            </summary>
+            <value>
+            The default value is LegendShape.SeriesType
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSeries.Name">
+            <summary>
+            The name of the series as displayed in the legend.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSeries.Opacity">
+            <summary>
+            The opacity of the series.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSeries.PointColorMapping">
+            <summary>
+            The DataSource field that contains the point colors.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSeries.Query">
+            <summary>
+            Specifies a query to select data from the DataSource. This property is applicable only when the DataSource is an `ej.DataManager`.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSeries.Size">
+            <summary>
+            The DataSource field that contains the size value of y
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSeries.StackingGroup">
+            <summary>
+            This property allows grouping series in `stacked column / bar` charts.
+            Any string value can be provided to the stackingGroup property.
+            If any two or above series have the same value, those series will be grouped together.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSeries.TooltipFormat">
+            <summary>
+            Format of the tooltip content.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSeries.TooltipMappingName">
+            <summary>
+            The data source field that contains the tooltip value.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSeries.Type">
+            <summary>
+            Specifies the type of the series in the 3D chart. Available options include:
+            - Column
+            - Bar
+            - StackingColumn
+            - StackingBar
+            - StackingColumn100
+            - StackingBar100
+            </summary>
+            <value>
+            The default value is Chart3DSeriesType.Column
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSeries.Visible">
+            <summary>
+            Specifies the visibility of series.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSeries.XAxisName">
+            <summary>
+            The name of the horizontal axis associated with the series. It requires `axes` of the chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSeries.XName">
+            <summary>
+            The DataSource field that contains the x value.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSeries.YAxisName">
+            <summary>
+            The name of the vertical axis associated with the series. It requires `axes` of the chart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSeries.YName">
+            <summary>
+            The DataSource field that contains the y value.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSeriesCollection.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSeriesCollection.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSeriesCollection.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSeriesBuilder.Animation(Syncfusion.EJ2.Charts.Chart3DAnimation)">
+            <summary>
+            Options to customizing animation for the series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSeriesBuilder.ColumnFacet(Syncfusion.EJ2.Charts.ShapeType)">
+            <summary>
+            Defines the shape of the data in a column and bar chart.
+            Rectangle: Displays the data in a column and bar chart in a rectangle shape.
+            Cylinder: Displays the data in a column and bar chart in a cylinder shape.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSeriesBuilder.ColumnSpacing(System.Double)">
+            <summary>
+            To render the column series points with particular column spacing. It takes value from 0 - 1.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSeriesBuilder.ColumnWidth(System.Double)">
+            <summary>
+            Render the column series points with a particular column width.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSeriesBuilder.DataLabel(Syncfusion.EJ2.Charts.Chart3DDataLabelSettings)">
+            <summary>
+            The data label for the series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSeriesBuilder.DataSource(System.Object)">
+            <summary>
+            Specifies the data source for the series. It can be an array of JSON objects or an instance of DataManager.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSeriesBuilder.EmptyPointSettings(Syncfusion.EJ2.Charts.Chart3DEmptyPointSettings)">
+            <summary>
+            options to customize the empty points in series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSeriesBuilder.EnableTooltip(System.Boolean)">
+            <summary>
+            Enable tooltip for the chart series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSeriesBuilder.Fill(System.String)">
+            <summary>
+            The fill color for the series, which can accept values in hex or rgba as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSeriesBuilder.GroupName(System.String)">
+            <summary>
+            Defines the name that specifies the chart series are mutually exclusive and can be overlaid.
+            The axis in the same group shares the same baseline and location on the corresponding axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSeriesBuilder.LegendImageUrl(System.String)">
+            <summary>
+            The URL for the Image that is to be displayed as a Legend icon.  It requires  `legendShape` value to be an `Image`.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSeriesBuilder.LegendShape(Syncfusion.EJ2.Charts.LegendShape)">
+            <summary>
+            The shape of the legend. Each series has its own legend shape, which can be one of the following:
+             Circle
+             Rectangle
+             Triangle
+             Diamond
+             Cross
+             HorizontalLine
+             VerticalLine
+             Pentagon
+             InvertedTriangle
+             SeriesType
+             Image
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSeriesBuilder.Name(System.String)">
+            <summary>
+            The name of the series as displayed in the legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSeriesBuilder.Opacity(System.Double)">
+            <summary>
+            The opacity of the series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSeriesBuilder.PointColorMapping(System.String)">
+            <summary>
+            The DataSource field that contains the point colors.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSeriesBuilder.Query(System.String)">
+            <summary>
+            Specifies a query to select data from the DataSource. This property is applicable only when the DataSource is an `ej.DataManager`.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSeriesBuilder.Size(System.String)">
+            <summary>
+            The DataSource field that contains the size value of y
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSeriesBuilder.StackingGroup(System.String)">
+            <summary>
+            This property allows grouping series in `stacked column / bar` charts.
+            Any string value can be provided to the stackingGroup property.
+            If any two or above series have the same value, those series will be grouped together.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSeriesBuilder.TooltipFormat(System.String)">
+            <summary>
+            Format of the tooltip content.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSeriesBuilder.TooltipMappingName(System.String)">
+            <summary>
+            The data source field that contains the tooltip value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSeriesBuilder.Type(Syncfusion.EJ2.Charts.Chart3DSeriesType)">
+            <summary>
+            Specifies the type of the series in the 3D chart. Available options include:
+            - Column
+            - Bar
+            - StackingColumn
+            - StackingBar
+            - StackingColumn100
+            - StackingBar100
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSeriesBuilder.Visible(System.Boolean)">
+            <summary>
+            Specifies the visibility of series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSeriesBuilder.XAxisName(System.String)">
+            <summary>
+            The name of the horizontal axis associated with the series. It requires `axes` of the chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSeriesBuilder.XName(System.String)">
+            <summary>
+            The DataSource field that contains the x value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSeriesBuilder.YAxisName(System.String)">
+            <summary>
+            The name of the vertical axis associated with the series. It requires `axes` of the chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSeriesBuilder.YName(System.String)">
+            <summary>
+            The DataSource field that contains the y value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSmartLabelSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSmartLabelSettings.Background">
+            <summary>
+            The background color for the relocated label.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSmartLabelSettings.Border">
+            <summary>
+            The border properties for the relocated label.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSmartLabelSettings.ConnectorLineStyle">
+            <summary>
+            The connector line properties for the relocated label.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSmartLabelSettings.Offset">
+            <summary>
+            Specifies the position of the connector line and data label for relocated labels.
+            This property is used when a data label is relocated due to overlap with another data label.
+            The value ranges from `0` to `1`:
+            - `0`: Positions the connector at the start of the point region.
+            - `0.5`: Positions the connector at the center of the point region.
+            - `1`: Positions the connector at the end of the point region.
+            This property is applicable only when `labelIntersectAction` is set to `RelocateVertically`.
+            In vertical relocation mode, all connector lines and pointers are aligned along the same line,
+            making it difficult to identify the corresponding data point. The `offset` property helps
+            distinguish the connector position by adjusting its anchor point within the point region.
+            </summary>
+            <value>
+            The default value is 0.5
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSmartLabelSettings.PointerShape">
+            <summary>
+            Specifies the pointer shape displayed between the connector line and the label.
+            The available options are:
+             None - Displays the relocated label without a pointer.
+             Arrow - Displays an arrow pointer between the connector line and the relocated label.
+            </summary>
+            <value>
+            The default value is RelocatePointerShape.Arrow
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSmartLabelSettings.ContentTemplate">
+            <summary>
+            To get or set value for ContentTemplate.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSmartLabelSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DConnectorLineStyle.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DConnectorLineStyle.Color">
+            <summary>
+            Specifies the color of the connector line, accepting values in hex or rgba as valid CSS color strings.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DConnectorLineStyle.Width">
+            <summary>
+            Specifies the width of the connector line in pixels.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DConnectorLineStyle.ContentTemplate">
+            <summary>
+            To get or set value for ContentTemplate.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DConnectorLineStyle.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTextFont.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTextFont.Color">
+            <summary>
+            Color for the text.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTextFont.FontFamily">
+            <summary>
+            FontFamily for the text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTextFont.FontStyle">
+            <summary>
+            FontStyle for the text.
+            </summary>
+            <value>
+            The default value is "Normal"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTextFont.FontWeight">
+            <summary>
+            FontWeight for the text.
+            </summary>
+            <value>
+            The default value is "Normal"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTextFont.Opacity">
+            <summary>
+            Opacity for the text.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTextFont.Size">
+            <summary>
+            Font size for the text.
+            </summary>
+            <value>
+            The default value is "16px"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTextFont.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTextFont.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTextFontBuilder.Color(System.String)">
+            <summary>
+            Color for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTextFontBuilder.FontFamily(System.String)">
+            <summary>
+            FontFamily for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTextFontBuilder.FontStyle(System.String)">
+            <summary>
+            FontStyle for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTextFontBuilder.FontWeight(System.String)">
+            <summary>
+            FontWeight for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTextFontBuilder.Opacity(System.Double)">
+            <summary>
+            Opacity for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTextFontBuilder.Size(System.String)">
+            <summary>
+            Font size for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTitleBorderBuilder.Color(System.String)">
+            <summary>
+            The color of the border that accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTitleBorderBuilder.CornerRadius(System.Double)">
+            <summary>
+            corder radius for the border.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTitleBorderBuilder.Width(System.Double)">
+            <summary>
+            The width of the border in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTitleSettingsBuilder.Background(System.String)">
+            <summary>
+            Background of the title border.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTitleSettingsBuilder.Border(Syncfusion.EJ2.Charts.Chart3DTitleBorder)">
+            <summary>
+            Options to customize the border of the chart title.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTitleSettingsBuilder.Color(System.String)">
+            <summary>
+            Color for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTitleSettingsBuilder.FontFamily(System.String)">
+            <summary>
+            FontFamily for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTitleSettingsBuilder.FontStyle(System.String)">
+            <summary>
+            FontStyle for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTitleSettingsBuilder.FontWeight(System.String)">
+            <summary>
+            FontWeight for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTitleSettingsBuilder.Opacity(System.Double)">
+            <summary>
+            Opacity for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTitleSettingsBuilder.Position(Syncfusion.EJ2.Charts.TitlePosition)">
+            <summary>
+            Defines the position for the chart title.
+             Top: Displays the title at the top of the chart.
+             Left: Displays the title at the left of the chart.
+             Bottom: Displays the title at the bottom of the chart.
+             Right: Displays the title at the right of the chart.
+             Custom: Displays the title based on the given x and y values.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTitleSettingsBuilder.Size(System.String)">
+            <summary>
+            Font size for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTitleSettingsBuilder.TextAlignment(Syncfusion.EJ2.Charts.Alignment)">
+            <summary>
+            text alignment.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTitleSettingsBuilder.TextOverflow(Syncfusion.EJ2.Charts.TextOverflow)">
+            <summary>
+            Specifies the chart title text overflow.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTitleSettingsBuilder.X(System.Double)">
+            <summary>
+            Defines the X coordinate for the chart title.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTitleSettingsBuilder.Y(System.Double)">
+            <summary>
+            Defines the Y coordinate for the chart title.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTooltipSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTooltipSettings.Border">
+            <summary>
+            Options for customizing the tooltip borders.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTooltipSettings.Duration">
+            <summary>
+            Duration for the Tooltip animation.
+            </summary>
+            <value>
+            The default value is 300
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTooltipSettings.Enable">
+            <summary>
+            If set to true, enables the tooltip for the data points.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTooltipSettings.EnableAnimation">
+            <summary>
+            If set to true, tooltip will animate while moving from one point to another.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTooltipSettings.EnableMarker">
+            <summary>
+            If set to true, enables the marker in the chart tooltip.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTooltipSettings.EnableTextWrap">
+            <summary>
+            To wrap the tooltip long text based on available space.
+            This is only application for chart tooltip.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTooltipSettings.FadeOutDuration">
+            <summary>
+            Duration of the fade-out animation for hiding the Tooltip.
+            </summary>
+            <value>
+            The default value is 1000
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTooltipSettings.FadeOutMode">
+            <summary>
+            Fade Out duration for the Tooltip hide.
+            </summary>
+            <value>
+            The default value is Chart3DFadeOutMode.Move
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTooltipSettings.Fill">
+            <summary>
+            The fill color of the tooltip, specified as a valid CSS color string in hex or rgba format.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTooltipSettings.Format">
+            <summary>
+            The format for customizing the tooltip content.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTooltipSettings.Header">
+            <summary>
+            The header text for the tooltip. By default, it displays the series name.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTooltipSettings.Location">
+            <summary>
+            Specifies the location of the tooltip, relative to the chart.
+            If x is 20, tooltip moves by 20 pixels to the right of the chart
+            
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTooltipSettings.Opacity">
+            <summary>
+            The opacity of the tooltip, expressed as a numerical value.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTooltipSettings.Template">
+            <summary>
+            A custom template used to format the Tooltip content. You can use ${x} and ${y} as placeholder text to display the corresponding data points.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTooltipSettings.TextStyle">
+            <summary>
+            Options for customizing the tooltip text appearance.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTooltipSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTooltipSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTooltipSettingsBuilder.Border(Syncfusion.EJ2.Charts.Chart3DTooltipBorder)">
+            <summary>
+            Options for customizing the tooltip borders.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTooltipSettingsBuilder.Duration(System.Double)">
+            <summary>
+            Duration for the Tooltip animation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTooltipSettingsBuilder.Enable(System.Boolean)">
+            <summary>
+            If set to true, enables the tooltip for the data points.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTooltipSettingsBuilder.EnableAnimation(System.Boolean)">
+            <summary>
+            If set to true, tooltip will animate while moving from one point to another.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTooltipSettingsBuilder.EnableMarker(System.Boolean)">
+            <summary>
+            If set to true, enables the marker in the chart tooltip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTooltipSettingsBuilder.EnableTextWrap(System.Boolean)">
+            <summary>
+            To wrap the tooltip long text based on available space.
+            This is only application for chart tooltip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTooltipSettingsBuilder.FadeOutDuration(System.Double)">
+            <summary>
+            Duration of the fade-out animation for hiding the Tooltip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTooltipSettingsBuilder.FadeOutMode(Syncfusion.EJ2.Charts.Chart3DFadeOutMode)">
+            <summary>
+            Fade Out duration for the Tooltip hide.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTooltipSettingsBuilder.Fill(System.String)">
+            <summary>
+            The fill color of the tooltip, specified as a valid CSS color string in hex or rgba format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTooltipSettingsBuilder.Format(System.String)">
+            <summary>
+            The format for customizing the tooltip content.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTooltipSettingsBuilder.Header(System.String)">
+            <summary>
+            The header text for the tooltip. By default, it displays the series name.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTooltipSettingsBuilder.Location(Syncfusion.EJ2.Charts.Chart3DLocation)">
+            <summary>
+            Specifies the location of the tooltip, relative to the chart.
+            If x is 20, tooltip moves by 20 pixels to the right of the chart
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTooltipSettingsBuilder.Opacity(System.Double)">
+            <summary>
+            The opacity of the tooltip, expressed as a numerical value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTooltipSettingsBuilder.Template(System.String)">
+            <summary>
+            A custom template used to format the Tooltip content. You can use ${x} and ${y} as placeholder text to display the corresponding data points.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DTooltipSettingsBuilder.TextStyle(Syncfusion.EJ2.Charts.Chart3DFont)">
+            <summary>
+            Options for customizing the tooltip text appearance.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DContainerPadding.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DContainerPadding.Bottom">
+            <summary>
+            Defines the bottom padding for the legend container in pixels.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DContainerPadding.Left">
+            <summary>
+            Defines the left padding for the legend container in pixels.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DContainerPadding.Right">
+            <summary>
+            Defines the right padding for the legend container in pixels.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DContainerPadding.Top">
+            <summary>
+            Defines the top padding for the legend container in pixels.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DContainerPadding.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DContainerPadding.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DFont.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DFont.Color">
+            <summary>
+            Specifies the color of the text.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DFont.FontFamily">
+            <summary>
+            Specifies the font family for the text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DFont.FontStyle">
+            <summary>
+            Specifies the style of the text.
+            </summary>
+            <value>
+            The default value is "Normal"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DFont.FontWeight">
+            <summary>
+            Specifies the font weight of the text.
+            </summary>
+            <value>
+            The default value is "Normal"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DFont.Opacity">
+            <summary>
+            Specifies the opacity level for the text.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DFont.Size">
+            <summary>
+            Specifies the size of the text.
+            </summary>
+            <value>
+            The default value is "16px"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DFont.TextAlignment">
+            <summary>
+            Specifies the alignment of the text.
+            </summary>
+            <value>
+            The default value is Alignment.Center
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DFont.TextOverflow">
+            <summary>
+            Specifies how the chart title text should handle overflow.
+            </summary>
+            <value>
+            The default value is TextOverflow.Wrap
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DFont.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DFont.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSelectedDataIndex.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSelectedDataIndex.Point">
+            <summary>
+            Specifies the index of the data point within the series.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSelectedDataIndex.Series">
+            <summary>
+            Specifies the index of the series.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSelectedDataIndexes.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.Chart3DSelectedDataIndexes.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DSelectedDataIndexes.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLocation.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLocation.X">
+            <summary>
+            Specifies the X coordinate position of the legend or tooltip in pixels.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLocation.Y">
+            <summary>
+            Specifies the Y coordinate position of the legend or tooltip in pixels.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLocation.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DLocation.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DMargin.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DMargin.Bottom">
+            <summary>
+            The bottom margin of the chart, specified in pixels.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DMargin.Left">
+            <summary>
+            The left margin of the chart, specified in pixels.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DMargin.Right">
+            <summary>
+            The right margin of the chart, specified in pixels.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DMargin.Top">
+            <summary>
+            The top margin of the chart, specified in pixels.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DMargin.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DMargin.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTitleBorder.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTitleBorder.Color">
+            <summary>
+            The color of the border that accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is "transparent"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTitleBorder.CornerRadius">
+            <summary>
+            corder radius for the border.
+            </summary>
+            <value>
+            The default value is 0.8
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTitleBorder.Width">
+            <summary>
+            The width of the border in pixels.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTitleBorder.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTitleBorder.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTitleSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTitleSettings.Background">
+            <summary>
+            Background of the title border.
+            </summary>
+            <value>
+            The default value is "transparent"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTitleSettings.Border">
+            <summary>
+            Options to customize the border of the chart title.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTitleSettings.Color">
+            <summary>
+            Color for the text.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTitleSettings.FontFamily">
+            <summary>
+            FontFamily for the text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTitleSettings.FontStyle">
+            <summary>
+            FontStyle for the text.
+            </summary>
+            <value>
+            The default value is "Normal"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTitleSettings.FontWeight">
+            <summary>
+            FontWeight for the text.
+            </summary>
+            <value>
+            The default value is "500"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTitleSettings.Opacity">
+            <summary>
+            Opacity for the text.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTitleSettings.Position">
+            <summary>
+            Defines the position for the chart title.
+             Top: Displays the title at the top of the chart.
+             Left: Displays the title at the left of the chart.
+             Bottom: Displays the title at the bottom of the chart.
+             Right: Displays the title at the right of the chart.
+             Custom: Displays the title based on the given x and y values.
+            </summary>
+            <value>
+            The default value is TitlePosition.Top
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTitleSettings.Size">
+            <summary>
+            Font size for the text.
+            </summary>
+            <value>
+            The default value is "15px"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTitleSettings.TextAlignment">
+            <summary>
+            text alignment.
+            </summary>
+            <value>
+            The default value is Alignment.Center
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTitleSettings.TextOverflow">
+            <summary>
+            Specifies the chart title text overflow.
+            </summary>
+            <value>
+            The default value is TextOverflow.Wrap
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTitleSettings.X">
+            <summary>
+            Defines the X coordinate for the chart title.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTitleSettings.Y">
+            <summary>
+            Defines the Y coordinate for the chart title.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTitleSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Chart3DTitleSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="T:Syncfusion.EJ2.EJ2">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Chart3D(System.String)">
+            <summary>
+             3D Chart Component 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Chart3D(System.String,Syncfusion.EJ2.Charts.Chart3D)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Chart3D(System.String,Syncfusion.EJ2.Charts.Chart3D,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+    </members>
+</doc>
