@@ -1,0 +1,2292 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.AspNetMvc.Smithchart</name>
+    </assembly>
+    <members>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartLegendBorder.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartLegendBorder.Color">
+            <summary>
+            border color for legend.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartLegendBorder.Width">
+            <summary>
+            border width for legend.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartLegendBorder.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartLegendBorder.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartLegendItemStyle.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartLegendItemStyle.Border">
+            <summary>
+            options for customizing legend item style border.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartLegendItemStyle.Height">
+            <summary>
+            specify the height for legend item.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartLegendItemStyle.Width">
+            <summary>
+            specify the width for legend item.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartLegendItemStyle.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartLegendItemStyle.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartLegendLocation.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartLegendLocation.X">
+            <summary>
+            x location for legend.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartLegendLocation.Y">
+            <summary>
+            y location for legend.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartLegendLocation.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartLegendLocation.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartLegendTitle.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartLegendTitle.Description">
+            <summary>
+            description for legend title.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartLegendTitle.Text">
+            <summary>
+            text for legend title.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartLegendTitle.TextAlignment">
+            <summary>
+            alignment for legend title.
+            </summary>
+            <value>
+            The default value is SmithchartAlignment.Center
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartLegendTitle.TextStyle">
+            <summary>
+             options for customizing font.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartLegendTitle.Visible">
+            <summary>
+            visibility for legend title.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartLegendTitle.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartLegendTitle.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarker.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarker.Border">
+            <summary>
+             options for customizing marker border.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarker.DataLabel">
+            <summary>
+            options for customizing marker data label.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarker.Fill">
+            <summary>
+            color for marker.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarker.Height">
+            <summary>
+            height for marker.
+            </summary>
+            <value>
+            The default value is 6
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarker.ImageUrl">
+            <summary>
+            Url for the image that is to be displayed as marker.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarker.Opacity">
+            <summary>
+            opacity for marker.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarker.Shape">
+            <summary>
+            shape for marker.
+            </summary>
+            <value>
+            The default value is "circle"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarker.Visible">
+            <summary>
+            visibility for marker.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarker.Width">
+            <summary>
+            width for marker.
+            </summary>
+            <value>
+            The default value is 6
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarker.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarker.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerBorder.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerBorder.Color">
+            <summary>
+            border color for marker border.
+            </summary>
+            <value>
+            The default value is "white"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerBorder.Width">
+            <summary>
+            border width for marker border.
+            </summary>
+            <value>
+            The default value is 3
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerBorder.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerBorder.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabel.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabel.Border">
+            <summary>
+            options for customizing data label border.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabel.ConnectorLine">
+            <summary>
+            options for customizing data label connector line.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabel.Fill">
+            <summary>
+            color for data label.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabel.Opacity">
+            <summary>
+            opacity for data label.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabel.Template">
+            <summary>
+            showing template for data label template.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabel.TextStyle">
+            <summary>
+            options for customizing font.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabel.Visible">
+            <summary>
+            visibility for data label.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabel.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabel.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabelBorder.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabelBorder.Color">
+            <summary>
+            border color for data label color.
+            </summary>
+            <value>
+            The default value is "white"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabelBorder.Width">
+            <summary>
+            border width for data label border.
+            </summary>
+            <value>
+            The default value is 0.1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabelBorder.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabelBorder.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabelConnectorLine.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabelConnectorLine.Color">
+            <summary>
+            border color for data label connector line.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabelConnectorLine.Width">
+            <summary>
+            border width for data label connector line.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabelConnectorLine.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabelConnectorLine.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesTooltip.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesTooltip.Border">
+            <summary>
+             options for customizing tooltip border.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesTooltip.Fill">
+            <summary>
+            color for tooltip
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesTooltip.Opacity">
+            <summary>
+            opacity for tooltip.
+            </summary>
+            <value>
+            The default value is 0.75
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesTooltip.Template">
+            <summary>
+            template for tooltip.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesTooltip.Visible">
+            <summary>
+            visibility of tooltip.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesTooltip.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesTooltip.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesTooltipBorder.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesTooltipBorder.Color">
+            <summary>
+            border color for tooltip.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesTooltipBorder.Width">
+            <summary>
+            border width  for tooltip.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesTooltipBorder.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSeriesTooltipBorder.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.Background">
+            <summary>
+            The background color of the smithchart.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.Border">
+            <summary>
+             options for customizing border.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.ElementSpacing">
+            <summary>
+             Spacing between elements.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.Font">
+            <summary>
+             options for customizing margin.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.Height">
+            <summary>
+            height for smithchart.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.HorizontalAxis">
+            <summary>
+            Options to configure the horizontal axis.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.LegendSettings">
+            <summary>
+             options for customizing legend.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.Margin">
+            <summary>
+             options for customizing margin.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.RadialAxis">
+            <summary>
+            Options to configure the vertical axis.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.Radius">
+            <summary>
+             Spacing between elements.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.RenderType">
+            <summary>
+            render type of smithchart.
+            </summary>
+            <value>
+            The default value is RenderType.Impedance
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.Series">
+            <summary>
+             options for customizing series.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.Theme">
+            <summary>
+            theme for smithchart.
+            </summary>
+            <value>
+            The default value is SmithchartTheme.Material
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.Title">
+            <summary>
+             options for customizing title.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.Width">
+            <summary>
+            width for smithchart.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.AnimationComplete">
+            <summary>
+            Triggers after the animation completed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.AxisLabelRender">
+            <summary>
+            Triggers before the axis label is rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.BeforePrint">
+            <summary>
+            Triggers before the prints gets started.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.LegendRender">
+            <summary>
+            Triggers before the legend is rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.Load">
+            <summary>
+            Triggers before smithchart rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.Loaded">
+            <summary>
+            Triggers after smithchart rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.SeriesRender">
+            <summary>
+            Triggers before the series is rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.SubtitleRender">
+            <summary>
+            Triggers before the sub-title is rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.TextRender">
+            <summary>
+            Triggers before the datalabel text is rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.TitleRender">
+            <summary>
+            Triggers before the title is rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Smithchart.TooltipRender">
+            <summary>
+            Triggers before the tooltip rendering.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartAxis.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartAxis.AxisLine">
+            <summary>
+            Options for customizing axis lines.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartAxis.LabelIntersectAction">
+            <summary>
+            axis labels will be hide when overlap with each other.
+            </summary>
+            <value>
+            The default value is SmithchartLabelIntersectAction.Hide
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartAxis.LabelPosition">
+            <summary>
+            position of  axis line.
+            </summary>
+            <value>
+            The default value is AxisLabelPosition.Outside
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartAxis.LabelStyle">
+            <summary>
+            Options for customizing font.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartAxis.MajorGridLines">
+            <summary>
+            Options for customizing major grid lines.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartAxis.MinorGridLines">
+            <summary>
+            Options for customizing minor grid lines.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartAxis.Visible">
+            <summary>
+            visibility of  axis.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartAxis.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartAxis.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartAxisLine.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartAxisLine.Color">
+            <summary>
+            option for customizing the axisLine color.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartAxisLine.DashArray">
+            <summary>
+            The dash array of the axis line.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartAxisLine.Visible">
+            <summary>
+            visibility of  axis line.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartAxisLine.Width">
+            <summary>
+            width of the axis lines.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartAxisLine.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartAxisLine.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartBorder.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartBorder.Color">
+            <summary>
+            color for smithchart border .
+            </summary>
+            <value>
+            The default value is "transparent"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartBorder.Opacity">
+            <summary>
+            opacity for smithchart border.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartBorder.Width">
+            <summary>
+            width for smithchart border.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartBorder.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartBorder.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="T:Syncfusion.EJ2.Charts.SmithchartBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartBuilder.Background(System.String)">
+            <summary>
+            The background color of the smithchart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartBuilder.Border(Syncfusion.EJ2.Charts.SmithchartSmithchartBorder)">
+            <summary>
+             options for customizing border.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartBuilder.ElementSpacing(System.Double)">
+            <summary>
+             Spacing between elements.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartBuilder.Font(Syncfusion.EJ2.Charts.SmithchartSmithchartFont)">
+            <summary>
+             options for customizing margin.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartBuilder.Height(System.String)">
+            <summary>
+            height for smithchart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartBuilder.HorizontalAxis(Syncfusion.EJ2.Charts.SmithchartSmithchartAxis)">
+            <summary>
+            Options to configure the horizontal axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartBuilder.LegendSettings(Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettings)">
+            <summary>
+             options for customizing legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartBuilder.Margin(Syncfusion.EJ2.Charts.SmithchartSmithchartMargin)">
+            <summary>
+             options for customizing margin.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartBuilder.RadialAxis(Syncfusion.EJ2.Charts.SmithchartSmithchartAxis)">
+            <summary>
+            Options to configure the vertical axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartBuilder.Radius(System.Double)">
+            <summary>
+             Spacing between elements.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartBuilder.RenderType(Syncfusion.EJ2.Charts.RenderType)">
+            <summary>
+            render type of smithchart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartBuilder.Series(System.Collections.Generic.List{Syncfusion.EJ2.Charts.SmithchartSmithchartSeries})">
+            <summary>
+             options for customizing series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartBuilder.Theme(Syncfusion.EJ2.Charts.SmithchartTheme)">
+            <summary>
+            theme for smithchart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartBuilder.Title(Syncfusion.EJ2.Charts.SmithchartTitle)">
+            <summary>
+             options for customizing title.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartBuilder.Width(System.String)">
+            <summary>
+            width for smithchart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartBuilder.AnimationComplete(System.String)">
+            <summary>
+            Triggers after the animation completed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartBuilder.AxisLabelRender(System.String)">
+            <summary>
+            Triggers before the axis label is rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartBuilder.BeforePrint(System.String)">
+            <summary>
+            Triggers before the prints gets started.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartBuilder.LegendRender(System.String)">
+            <summary>
+            Triggers before the legend is rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartBuilder.Load(System.String)">
+            <summary>
+            Triggers before smithchart rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartBuilder.Loaded(System.String)">
+            <summary>
+            Triggers after smithchart rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartBuilder.SeriesRender(System.String)">
+            <summary>
+            Triggers before the series is rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartBuilder.SubtitleRender(System.String)">
+            <summary>
+            Triggers before the sub-title is rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartBuilder.TextRender(System.String)">
+            <summary>
+            Triggers before the datalabel text is rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartBuilder.TitleRender(System.String)">
+            <summary>
+            Triggers before the title is rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartBuilder.TooltipRender(System.String)">
+            <summary>
+            Triggers before the tooltip rendering.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartFont.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartFont.Color">
+            <summary>
+            Color for the text.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartFont.FontFamily">
+            <summary>
+            font family for text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartFont.FontStyle">
+            <summary>
+            font style for text.
+            </summary>
+            <value>
+            The default value is "Normal"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartFont.FontWeight">
+            <summary>
+            font weight for text.
+            </summary>
+            <value>
+            The default value is "Regular"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartFont.Opacity">
+            <summary>
+            font opacity for text.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartFont.Size">
+            <summary>
+            font size for text.
+            </summary>
+            <value>
+            The default value is "12px"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartFont.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartFont.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartLegendBorderBuilder.Color(System.String)">
+            <summary>
+            border color for legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartLegendBorderBuilder.Width(System.Double)">
+            <summary>
+            border width for legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartLegendItemStyleBuilder.Border(System.Object)">
+            <summary>
+            options for customizing legend item style border.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartLegendItemStyleBuilder.Height(System.Double)">
+            <summary>
+            specify the height for legend item.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartLegendItemStyleBuilder.Width(System.Double)">
+            <summary>
+            specify the width for legend item.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartLegendLocationBuilder.X(System.Double)">
+            <summary>
+            x location for legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartLegendLocationBuilder.Y(System.Double)">
+            <summary>
+            y location for legend.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettings.Alignment">
+            <summary>
+            alignment for legend.
+            </summary>
+            <value>
+            The default value is SmithchartAlignment.Center
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettings.Border">
+            <summary>
+             options for customizing legend border.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettings.ColumnCount">
+            <summary>
+            columnCount for legend.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettings.Description">
+            <summary>
+            description for legend
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettings.Height">
+            <summary>
+            height for legend.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettings.ItemPadding">
+            <summary>
+            spacing between legend item.
+            </summary>
+            <value>
+            The default value is 8
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettings.ItemStyle">
+            <summary>
+             options for customizing legend item style.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettings.Location">
+            <summary>
+             options for customizing legend location.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettings.Position">
+            <summary>
+            position for legend.
+            </summary>
+            <value>
+            The default value is "bottom"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettings.RowCount">
+            <summary>
+            rowCount for legend.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettings.Shape">
+            <summary>
+            shape for legend.
+            </summary>
+            <value>
+            The default value is "circle"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettings.ShapePadding">
+            <summary>
+            Padding between the legend shape and text.
+            </summary>
+            <value>
+            The default value is 5
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettings.TextStyle">
+            <summary>
+             options for customizing font.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettings.Title">
+            <summary>
+             options for customizing legend title.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettings.ToggleVisibility">
+            <summary>
+            If set to true, series' visibility collapses based on the legend visibility.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettings.Visible">
+            <summary>
+            visibility for legend.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettings.Width">
+            <summary>
+            width for legend.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartLegendTitleBuilder.Description(System.String)">
+            <summary>
+            description for legend title.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartLegendTitleBuilder.Text(System.String)">
+            <summary>
+            text for legend title.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartLegendTitleBuilder.TextAlignment(Syncfusion.EJ2.Charts.SmithchartAlignment)">
+            <summary>
+            alignment for legend title.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartLegendTitleBuilder.TextStyle(Syncfusion.EJ2.Charts.SmithchartSmithchartFont)">
+            <summary>
+             options for customizing font.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartLegendTitleBuilder.Visible(System.Boolean)">
+            <summary>
+            visibility for legend title.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartMajorGridLines.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartMajorGridLines.Color">
+            <summary>
+            option for customizing the majorGridLine color.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartMajorGridLines.DashArray">
+            <summary>
+            The dash array of the major grid lines.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartMajorGridLines.Opacity">
+            <summary>
+            opacity of  major grid lines.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartMajorGridLines.Visible">
+            <summary>
+            visibility of  major grid lines.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartMajorGridLines.Width">
+            <summary>
+            width of the major grid lines.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartMajorGridLines.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartMajorGridLines.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartMargin.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartMargin.Bottom">
+            <summary>
+            bottom margin of chartArea.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartMargin.Left">
+            <summary>
+            left margin of chartArea.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartMargin.Right">
+            <summary>
+            right margin of chartArea.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartMargin.Top">
+            <summary>
+            top margin of chartArea.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartMargin.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartMargin.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartMinorGridLines.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartMinorGridLines.Color">
+            <summary>
+            option for customizing the minorGridLine color.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartMinorGridLines.Count">
+            <summary>
+            count of  minor grid lines.
+            </summary>
+            <value>
+            The default value is 8
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartMinorGridLines.DashArray">
+            <summary>
+            The dash array of the minor grid lines.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartMinorGridLines.Visible">
+            <summary>
+            visibility of  minor grid lines.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartMinorGridLines.Width">
+            <summary>
+            width of the minor grid lines.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartMinorGridLines.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartMinorGridLines.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartSeries.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartSeries.AnimationDuration">
+            <summary>
+            perform animation of series based on animation duration.
+            </summary>
+            <value>
+            The default value is "2000ms"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartSeries.DataSource">
+            <summary>
+            Specifies the dataSource
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartSeries.EnableAnimation">
+            <summary>
+            enable or disable the animation of series.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartSeries.EnableSmartLabels">
+            <summary>
+            avoid the overlap of dataLabels.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartSeries.Fill">
+            <summary>
+            color for series.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartSeries.Marker">
+            <summary>
+            options for customizing marker.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartSeries.Name">
+            <summary>
+            The name of the series visible in legend.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartSeries.Opacity">
+            <summary>
+            opacity for series.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartSeries.Points">
+            <summary>
+            points for series.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartSeries.Reactance">
+            <summary>
+            reactance name for dataSource.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartSeries.Resistance">
+            <summary>
+            resistance name for dataSource.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartSeries.Tooltip">
+            <summary>
+            options for customizing tooltip.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartSeries.TooltipMappingName">
+            <summary>
+            tooltip mapping name for the series.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartSeries.Visibility">
+            <summary>
+            visibility for series.
+            </summary>
+            <value>
+            The default value is "visible"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartSeries.Width">
+            <summary>
+            width for series.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartSeriesCollection.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartSeriesCollection.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSmithchartSeriesCollection.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerBorderBuilder.Color(System.String)">
+            <summary>
+            border color for marker border.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerBorderBuilder.Width(System.Double)">
+            <summary>
+            border width for marker border.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerBuilder.Border(Syncfusion.EJ2.Charts.SmithchartSeriesMarkerBorder)">
+            <summary>
+             options for customizing marker border.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerBuilder.DataLabel(Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabel)">
+            <summary>
+            options for customizing marker data label.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerBuilder.Fill(System.String)">
+            <summary>
+            color for marker.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerBuilder.Height(System.Double)">
+            <summary>
+            height for marker.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerBuilder.ImageUrl(System.String)">
+            <summary>
+            Url for the image that is to be displayed as marker.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerBuilder.Opacity(System.Double)">
+            <summary>
+            opacity for marker.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerBuilder.Shape(System.String)">
+            <summary>
+            shape for marker.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerBuilder.Visible(System.Boolean)">
+            <summary>
+            visibility for marker.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerBuilder.Width(System.Double)">
+            <summary>
+            width for marker.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabelBorderBuilder.Color(System.String)">
+            <summary>
+            border color for data label color.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabelBorderBuilder.Width(System.Double)">
+            <summary>
+            border width for data label border.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabelBuilder.Border(Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabelBorder)">
+            <summary>
+            options for customizing data label border.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabelBuilder.ConnectorLine(Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabelConnectorLine)">
+            <summary>
+            options for customizing data label connector line.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabelBuilder.Fill(System.String)">
+            <summary>
+            color for data label.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabelBuilder.Opacity(System.Double)">
+            <summary>
+            opacity for data label.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabelBuilder.Template(System.String)">
+            <summary>
+            showing template for data label template.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabelBuilder.TextStyle(System.Object)">
+            <summary>
+            options for customizing font.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabelBuilder.Visible(System.Boolean)">
+            <summary>
+            visibility for data label.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabelConnectorLineBuilder.Color(System.String)">
+            <summary>
+            border color for data label connector line.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSeriesMarkerDataLabelConnectorLineBuilder.Width(System.Double)">
+            <summary>
+            border width for data label connector line.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSeriesTooltipBorderBuilder.Color(System.String)">
+            <summary>
+            border color for tooltip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSeriesTooltipBorderBuilder.Width(System.Double)">
+            <summary>
+            border width  for tooltip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSeriesTooltipBuilder.Border(Syncfusion.EJ2.Charts.SmithchartSeriesTooltipBorder)">
+            <summary>
+             options for customizing tooltip border.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSeriesTooltipBuilder.Fill(System.String)">
+            <summary>
+            color for tooltip
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSeriesTooltipBuilder.Opacity(System.Double)">
+            <summary>
+            opacity for tooltip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSeriesTooltipBuilder.Template(System.String)">
+            <summary>
+            template for tooltip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSeriesTooltipBuilder.Visible(System.Boolean)">
+            <summary>
+            visibility of tooltip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartAxisBuilder.AxisLine(Syncfusion.EJ2.Charts.SmithchartSmithchartAxisLine)">
+            <summary>
+            Options for customizing axis lines.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartAxisBuilder.LabelIntersectAction(Syncfusion.EJ2.Charts.SmithchartLabelIntersectAction)">
+            <summary>
+            axis labels will be hide when overlap with each other.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartAxisBuilder.LabelPosition(Syncfusion.EJ2.Charts.AxisLabelPosition)">
+            <summary>
+            position of  axis line.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartAxisBuilder.LabelStyle(Syncfusion.EJ2.Charts.SmithchartSmithchartFont)">
+            <summary>
+            Options for customizing font.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartAxisBuilder.MajorGridLines(Syncfusion.EJ2.Charts.SmithchartSmithchartMajorGridLines)">
+            <summary>
+            Options for customizing major grid lines.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartAxisBuilder.MinorGridLines(Syncfusion.EJ2.Charts.SmithchartSmithchartMinorGridLines)">
+            <summary>
+            Options for customizing minor grid lines.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartAxisBuilder.Visible(System.Boolean)">
+            <summary>
+            visibility of  axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartAxisLineBuilder.Color(System.String)">
+            <summary>
+            option for customizing the axisLine color.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartAxisLineBuilder.DashArray(System.String)">
+            <summary>
+            The dash array of the axis line.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartAxisLineBuilder.Visible(System.Boolean)">
+            <summary>
+            visibility of  axis line.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartAxisLineBuilder.Width(System.Double)">
+            <summary>
+            width of the axis lines.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartBorderBuilder.Color(System.String)">
+            <summary>
+            color for smithchart border .
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartBorderBuilder.Opacity(System.Double)">
+            <summary>
+            opacity for smithchart border.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartBorderBuilder.Width(System.Double)">
+            <summary>
+            width for smithchart border.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartFontBuilder.Color(System.String)">
+            <summary>
+            Color for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartFontBuilder.FontFamily(System.String)">
+            <summary>
+            font family for text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartFontBuilder.FontStyle(System.String)">
+            <summary>
+            font style for text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartFontBuilder.FontWeight(System.String)">
+            <summary>
+            font weight for text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartFontBuilder.Opacity(System.Double)">
+            <summary>
+            font opacity for text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartFontBuilder.Size(System.String)">
+            <summary>
+            font size for text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettingsBuilder.Alignment(Syncfusion.EJ2.Charts.SmithchartAlignment)">
+            <summary>
+            alignment for legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettingsBuilder.Border(Syncfusion.EJ2.Charts.SmithchartLegendBorder)">
+            <summary>
+             options for customizing legend border.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettingsBuilder.ColumnCount(System.Double)">
+            <summary>
+            columnCount for legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettingsBuilder.Description(System.String)">
+            <summary>
+            description for legend
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettingsBuilder.Height(System.Double)">
+            <summary>
+            height for legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettingsBuilder.ItemPadding(System.Double)">
+            <summary>
+            spacing between legend item.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettingsBuilder.ItemStyle(Syncfusion.EJ2.Charts.SmithchartLegendItemStyle)">
+            <summary>
+             options for customizing legend item style.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettingsBuilder.Location(Syncfusion.EJ2.Charts.SmithchartLegendLocation)">
+            <summary>
+             options for customizing legend location.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettingsBuilder.Position(System.String)">
+            <summary>
+            position for legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettingsBuilder.RowCount(System.Double)">
+            <summary>
+            rowCount for legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettingsBuilder.Shape(System.String)">
+            <summary>
+            shape for legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettingsBuilder.ShapePadding(System.Double)">
+            <summary>
+            Padding between the legend shape and text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettingsBuilder.TextStyle(System.Object)">
+            <summary>
+             options for customizing font.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettingsBuilder.Title(Syncfusion.EJ2.Charts.SmithchartLegendTitle)">
+            <summary>
+             options for customizing legend title.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettingsBuilder.ToggleVisibility(System.Boolean)">
+            <summary>
+            If set to true, series' visibility collapses based on the legend visibility.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettingsBuilder.Visible(System.Boolean)">
+            <summary>
+            visibility for legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartLegendSettingsBuilder.Width(System.Double)">
+            <summary>
+            width for legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartMajorGridLinesBuilder.Color(System.String)">
+            <summary>
+            option for customizing the majorGridLine color.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartMajorGridLinesBuilder.DashArray(System.String)">
+            <summary>
+            The dash array of the major grid lines.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartMajorGridLinesBuilder.Opacity(System.Double)">
+            <summary>
+            opacity of  major grid lines.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartMajorGridLinesBuilder.Visible(System.Boolean)">
+            <summary>
+            visibility of  major grid lines.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartMajorGridLinesBuilder.Width(System.Double)">
+            <summary>
+            width of the major grid lines.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartMarginBuilder.Bottom(System.Double)">
+            <summary>
+            bottom margin of chartArea.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartMarginBuilder.Left(System.Double)">
+            <summary>
+            left margin of chartArea.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartMarginBuilder.Right(System.Double)">
+            <summary>
+            right margin of chartArea.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartMarginBuilder.Top(System.Double)">
+            <summary>
+            top margin of chartArea.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartMinorGridLinesBuilder.Color(System.String)">
+            <summary>
+            option for customizing the minorGridLine color.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartMinorGridLinesBuilder.Count(System.Double)">
+            <summary>
+            count of  minor grid lines.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartMinorGridLinesBuilder.DashArray(System.String)">
+            <summary>
+            The dash array of the minor grid lines.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartMinorGridLinesBuilder.Visible(System.Boolean)">
+            <summary>
+            visibility of  minor grid lines.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartMinorGridLinesBuilder.Width(System.Double)">
+            <summary>
+            width of the minor grid lines.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartSeriesBuilder.AnimationDuration(System.String)">
+            <summary>
+            perform animation of series based on animation duration.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartSeriesBuilder.DataSource(System.Object)">
+            <summary>
+            Specifies the dataSource
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartSeriesBuilder.EnableAnimation(System.Boolean)">
+            <summary>
+            enable or disable the animation of series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartSeriesBuilder.EnableSmartLabels(System.Boolean)">
+            <summary>
+            avoid the overlap of dataLabels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartSeriesBuilder.Fill(System.String)">
+            <summary>
+            color for series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartSeriesBuilder.Marker(Syncfusion.EJ2.Charts.SmithchartSeriesMarker)">
+            <summary>
+            options for customizing marker.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartSeriesBuilder.Name(System.String)">
+            <summary>
+            The name of the series visible in legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartSeriesBuilder.Opacity(System.Double)">
+            <summary>
+            opacity for series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartSeriesBuilder.Points(System.Object)">
+            <summary>
+            points for series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartSeriesBuilder.Reactance(System.String)">
+            <summary>
+            reactance name for dataSource.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartSeriesBuilder.Resistance(System.String)">
+            <summary>
+            resistance name for dataSource.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartSeriesBuilder.Tooltip(Syncfusion.EJ2.Charts.SmithchartSeriesTooltip)">
+            <summary>
+            options for customizing tooltip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartSeriesBuilder.TooltipMappingName(System.String)">
+            <summary>
+            tooltip mapping name for the series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartSeriesBuilder.Visibility(System.String)">
+            <summary>
+            visibility for series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSmithchartSeriesBuilder.Width(System.Double)">
+            <summary>
+            width for series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSubtitleBuilder.Description(System.String)">
+            <summary>
+            description for sub title.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSubtitleBuilder.EnableTrim(System.Boolean)">
+            <summary>
+            trim the sub title.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSubtitleBuilder.MaximumWidth(System.Double)">
+            <summary>
+            maximum width of the sub title.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSubtitleBuilder.Text(System.String)">
+            <summary>
+            text for sub title.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSubtitleBuilder.TextAlignment(Syncfusion.EJ2.Charts.SmithchartAlignment)">
+            <summary>
+            text alignment for sub title.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSubtitleBuilder.TextStyle(Syncfusion.EJ2.Charts.SmithchartSmithchartFont)">
+            <summary>
+            options for customizing sub title font.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartSubtitleBuilder.Visible(System.Boolean)">
+            <summary>
+            visibility for sub title.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartTitleBuilder.Description(System.String)">
+            <summary>
+            description for title.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartTitleBuilder.EnableTrim(System.Boolean)">
+            <summary>
+            trim the title.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartTitleBuilder.Font(Syncfusion.EJ2.Charts.SmithchartSmithchartFont)">
+            <summary>
+            options for customizing title font.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartTitleBuilder.MaximumWidth(System.Double)">
+            <summary>
+            maximum width of the sub title.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartTitleBuilder.Subtitle(Syncfusion.EJ2.Charts.SmithchartSubtitle)">
+            <summary>
+            options for customizing sub title.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartTitleBuilder.Text(System.String)">
+            <summary>
+            text for title.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartTitleBuilder.TextAlignment(Syncfusion.EJ2.Charts.SmithchartAlignment)">
+            <summary>
+            text alignment for title.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartTitleBuilder.TextStyle(System.Object)">
+            <summary>
+            options for customizing title text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SmithchartTitleBuilder.Visible(System.Boolean)">
+            <summary>
+            visibility for title.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSubtitle.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSubtitle.Description">
+            <summary>
+            description for sub title.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSubtitle.EnableTrim">
+            <summary>
+            trim the sub title.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSubtitle.MaximumWidth">
+            <summary>
+            maximum width of the sub title.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSubtitle.Text">
+            <summary>
+            text for sub title.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSubtitle.TextAlignment">
+            <summary>
+            text alignment for sub title.
+            </summary>
+            <value>
+            The default value is SmithchartAlignment.Far
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSubtitle.TextStyle">
+            <summary>
+            options for customizing sub title font.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSubtitle.Visible">
+            <summary>
+            visibility for sub title.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSubtitle.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartSubtitle.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartTitle.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartTitle.Description">
+            <summary>
+            description for title.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartTitle.EnableTrim">
+            <summary>
+            trim the title.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartTitle.Font">
+            <summary>
+            options for customizing title font.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartTitle.MaximumWidth">
+            <summary>
+            maximum width of the sub title.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartTitle.Subtitle">
+            <summary>
+            options for customizing sub title.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartTitle.Text">
+            <summary>
+            text for title.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartTitle.TextAlignment">
+            <summary>
+            text alignment for title.
+            </summary>
+            <value>
+            The default value is SmithchartAlignment.Center
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartTitle.TextStyle">
+            <summary>
+            options for customizing title text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartTitle.Visible">
+            <summary>
+            visibility for title.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartTitle.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SmithchartTitle.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="T:Syncfusion.EJ2.Smithchart.RenderType">
+            <summary>
+            Defines render type of smithchart. They are
+             Impedance - Render a smithchart with Impedance type.
+             Admittance - Render a smithchart with Admittance type.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Smithchart.SmithchartTheme">
+            <summary>
+            Defines Theme of the smithchart. They are
+             Material - Render a smithchart with Material theme.
+             Fabric - Render a smithchart with Fabric theme
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Smithchart.Alignment">
+            <summary>
+            Defines the Alignment. They are
+             near - Align the element to the left.
+             center - Align the element to the center.
+             far - Align the element to the right.
+            
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.EJ2">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Smithchart(System.String)">
+            <summary>
+             Smithchart Component 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Smithchart(System.String,Syncfusion.EJ2.Charts.Smithchart)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Smithchart(System.String,Syncfusion.EJ2.Charts.Smithchart,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+    </members>
+</doc>

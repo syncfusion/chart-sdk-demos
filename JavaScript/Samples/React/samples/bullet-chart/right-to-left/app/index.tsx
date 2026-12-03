@@ -1,0 +1,60 @@
+import { createRoot } from 'react-dom/client';
+/**
+ * Right to left for bullet chart
+ */
+import * as React from 'react';
+import * as ReactDOM from "react-dom";
+import { BulletChartComponent, BulletRangeCollectionDirective, BulletRangeDirective, BulletTooltip, Inject } from '@syncfusion/ej2-react-charts';
+import { Browser } from '@syncfusion/ej2-base';
+import { IBulletLoadedEventArgs, ChartTheme } from '@syncfusion/ej2-charts';
+import { SampleBase } from './sample-base';
+
+const SAMPLE_CSS = `
+    .control-fluid {
+		padding: 0px !important;
+    }`;
+
+export class BulletChartRightToLeft extends SampleBase<{}, {}> {
+    public bulletLoad = (args: IBulletLoadedEventArgs) => {
+        let  chart:  Element  =  document.getElementById('RTL');
+        chart.setAttribute('title',  '');
+        let selectedTheme: string = location.hash.split('/')[1];
+        selectedTheme = selectedTheme ? selectedTheme : 'Fluent2';
+        args.bulletChart.theme = (selectedTheme.charAt(0).toUpperCase() + selectedTheme.slice(1)).replace(/-dark/i, 'Dark').replace(/light/i, 'Light').replace(/contrast/i, 'Contrast').replace(/-highContrast/i, 'HighContrast') as ChartTheme;
+    }
+    render() {
+        return (
+            < div className='control-pane' >
+                <style>
+                    {SAMPLE_CSS}
+                </style>
+                <div className='control-section'>
+                    <BulletChartComponent id='RTL'
+                        style={{ textAlign: "center" }}
+                        width={Browser.isDevice ? '100%' : '80%'}
+                        tooltip={{ enable: true }}
+                        animation={{enable: false }}
+                        valueField='value'
+                        targetField='target'
+                        minimum={0}
+                        maximum={300}
+                        interval={50}
+                        title='Revenue YTD'                      
+                        enableRtl={true}
+                        labelFormat='${value}K'
+                        load={this.bulletLoad.bind(this)}      
+                        dataSource={[{ value: 270, target: 250 }]}>
+                        <Inject services={[BulletTooltip]}/>
+                        <BulletRangeCollectionDirective>
+                            <BulletRangeDirective end={150}></BulletRangeDirective>
+                            <BulletRangeDirective end={250}></BulletRangeDirective>
+                            <BulletRangeDirective end={300}></BulletRangeDirective>
+                        </BulletRangeCollectionDirective>
+                    </BulletChartComponent>
+                </div>
+            </ div>
+        )
+    }
+}
+const root = createRoot(document.getElementById('sample') as Element);
+root.render(<BulletChartRightToLeft />);

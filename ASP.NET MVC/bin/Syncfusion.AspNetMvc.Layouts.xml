@@ -1,0 +1,1410 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.AspNetMvc.Layouts</name>
+    </assembly>
+    <members>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayout.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayout.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayout.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayout.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayout.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayout.AllowDragging">
+            <summary>
+            If allowDragging is set to true, then the DashboardLayout allows you to drag and reorder the panels.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayout.AllowFloating">
+            <summary>
+            If allowFloating is set to true, then the DashboardLayout automatically move the panels upwards to fill the empty available
+            cells while dragging or resizing the panels.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayout.AllowResizing">
+            <summary>
+            If allowResizing is set to true, then the DashboardLayout allows you to resize the panels.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayout.CellAspectRatio">
+            <summary>
+            Defines the cell aspect ratio of the panel.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayout.CellSpacing">
+            <summary>
+            Defines the spacing between the panels.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayout.Columns">
+            <summary>
+            Defines the number of columns to be created in the DashboardLayout.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayout.DraggableHandle">
+            <summary>
+            Defines the draggable handle selector which will act as dragging handler for the panels.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayout.EnableHtmlSanitizer">
+            <summary>
+            Defines whether to allow the cross-scripting site or not.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayout.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayout.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayout.MediaQuery">
+            <summary>
+            Defines the media query value where the dashboardlayout becomes stacked layout when the resolution meets.
+            </summary>
+            <value>
+            The default value is "max-width:600px"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayout.Panels">
+            <summary>
+            Defines the panels property of the DashboardLayout component.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayout.ResizableHandles">
+            <summary>
+            Defines the resizing handles directions used for resizing the panels.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayout.ShowGridLines">
+            <summary>
+            Enables or disables the grid lines for the Dashboard Layout panels.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayout.Change">
+            <summary>
+            Triggers whenever the panels positions are changed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayout.Created">
+            <summary>
+            Triggers when Dashboard Layout is created.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayout.Destroyed">
+            <summary>
+            Triggers when Dashboard Layout is destroyed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayout.Drag">
+            <summary>
+            Triggers while a panel is dragged continuously.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayout.DragStart">
+            <summary>
+            Triggers when a panel is about to drag.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayout.DragStop">
+            <summary>
+            Triggers when a dragged panel is dropped.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayout.Resize">
+            <summary>
+            Triggers when a panel is being resized continuously.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayout.ResizeStart">
+            <summary>
+            Triggers when a panel is about to resize.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayout.ResizeStop">
+            <summary>
+            Triggers when a panel resize ends.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayout.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Layouts.DashboardLayoutBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutBuilder.AllowDragging(System.Boolean)">
+            <summary>
+            If allowDragging is set to true, then the DashboardLayout allows you to drag and reorder the panels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutBuilder.AllowFloating(System.Boolean)">
+            <summary>
+            If allowFloating is set to true, then the DashboardLayout automatically move the panels upwards to fill the empty available
+            cells while dragging or resizing the panels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutBuilder.AllowResizing(System.Boolean)">
+            <summary>
+            If allowResizing is set to true, then the DashboardLayout allows you to resize the panels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutBuilder.CellAspectRatio(System.Double)">
+            <summary>
+            Defines the cell aspect ratio of the panel.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutBuilder.CellSpacing(System.Double[])">
+            <summary>
+            Defines the spacing between the panels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutBuilder.Columns(System.Double)">
+            <summary>
+            Defines the number of columns to be created in the DashboardLayout.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutBuilder.DraggableHandle(System.String)">
+            <summary>
+            Defines the draggable handle selector which will act as dragging handler for the panels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutBuilder.EnableHtmlSanitizer(System.Boolean)">
+            <summary>
+            Defines whether to allow the cross-scripting site or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutBuilder.MediaQuery(System.String)">
+            <summary>
+            Defines the media query value where the dashboardlayout becomes stacked layout when the resolution meets.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutBuilder.Panels(System.Collections.Generic.List{Syncfusion.EJ2.Layouts.DashboardLayoutPanel})">
+            <summary>
+            Defines the panels property of the DashboardLayout component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutBuilder.ResizableHandles(System.String[])">
+            <summary>
+            Defines the resizing handles directions used for resizing the panels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutBuilder.ShowGridLines(System.Boolean)">
+            <summary>
+            Enables or disables the grid lines for the Dashboard Layout panels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutBuilder.Change(System.String)">
+            <summary>
+            Triggers whenever the panels positions are changed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutBuilder.Created(System.String)">
+            <summary>
+            Triggers when Dashboard Layout is created.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutBuilder.Destroyed(System.String)">
+            <summary>
+            Triggers when Dashboard Layout is destroyed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutBuilder.Drag(System.String)">
+            <summary>
+            Triggers while a panel is dragged continuously.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutBuilder.DragStart(System.String)">
+            <summary>
+            Triggers when a panel is about to drag.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutBuilder.DragStop(System.String)">
+            <summary>
+            Triggers when a dragged panel is dropped.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutBuilder.Resize(System.String)">
+            <summary>
+            Triggers when a panel is being resized continuously.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutBuilder.ResizeStart(System.String)">
+            <summary>
+            Triggers when a panel is about to resize.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutBuilder.ResizeStop(System.String)">
+            <summary>
+            Triggers when a panel resize ends.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutPanelBuilder.BusyIndicatorTemplate(System.String)">
+            <summary>
+            Defines a template to display as a busy indicator in the panel header.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutPanelBuilder.Col(System.Int32)">
+            <summary>
+            Defines the column value where the panel to be placed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutPanelBuilder.Content(System.String)">
+            <summary>
+            Defines the template value that should be displayed as the panel's content.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutPanelBuilder.CssClass(System.String)">
+            <summary>
+            Defines the CSS class name that can be appended with each panel element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutPanelBuilder.Enabled(System.Boolean)">
+            <summary>
+            Defines whether to the panel should be enabled or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutPanelBuilder.Header(System.String)">
+            <summary>
+            Defines the template value that should be displayed as the panel's header.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutPanelBuilder.Id(System.String)">
+            <summary>
+            Defines the id of the panel.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutPanelBuilder.MaxSizeX(System.Int32)">
+            <summary>
+            Specifies the maximum width of the panel in cells count.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutPanelBuilder.MaxSizeY(System.Int32)">
+            <summary>
+            Specifies the maximum height of the panel in cells count.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutPanelBuilder.MinSizeX(System.Double)">
+            <summary>
+            Specifies the minimum width of the panel in cells count.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutPanelBuilder.MinSizeY(System.Double)">
+            <summary>
+            Specifies the minimum height of the panel in cells count.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutPanelBuilder.MobilePanelHeight(System.Double)">
+            <summary>
+            Specifies the height of the panel in the layout in cells count for mobile view only.
+            When set, this height overrides the default sizeY value.
+            If null or undefined, falls back to sizeY.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutPanelBuilder.Row(System.Int32)">
+            <summary>
+            Defines a row value where the panel should be placed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutPanelBuilder.ShowBusyIndicator(System.Boolean)">
+            <summary>
+            Specifies whether to display the busy indicator template in the panel header.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutPanelBuilder.SizeX(System.Double)">
+            <summary>
+            Specifies the width of the panel in the layout in cells count.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutPanelBuilder.SizeY(System.Double)">
+            <summary>
+            Specifies the height of the panel in the layout in cells count.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutPanelBuilder.ZIndex(System.Double)">
+            <summary>
+            Specifies the z-index of the panel
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayoutPanel.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayoutPanel.BusyIndicatorTemplate">
+            <summary>
+            Defines a template to display as a busy indicator in the panel header.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayoutPanel.Col">
+            <summary>
+            Defines the column value where the panel to be placed.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayoutPanel.Content">
+            <summary>
+            Defines the template value that should be displayed as the panel's content.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayoutPanel.CssClass">
+            <summary>
+            Defines the CSS class name that can be appended with each panel element.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayoutPanel.Enabled">
+            <summary>
+            Defines whether to the panel should be enabled or not.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayoutPanel.Header">
+            <summary>
+            Defines the template value that should be displayed as the panel's header.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayoutPanel.Id">
+            <summary>
+            Defines the id of the panel.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayoutPanel.MaxSizeX">
+            <summary>
+            Specifies the maximum width of the panel in cells count.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayoutPanel.MaxSizeY">
+            <summary>
+            Specifies the maximum height of the panel in cells count.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayoutPanel.MinSizeX">
+            <summary>
+            Specifies the minimum width of the panel in cells count.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayoutPanel.MinSizeY">
+            <summary>
+            Specifies the minimum height of the panel in cells count.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayoutPanel.MobilePanelHeight">
+            <summary>
+            Specifies the height of the panel in the layout in cells count for mobile view only.
+            When set, this height overrides the default sizeY value.
+            If null or undefined, falls back to sizeY.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayoutPanel.Row">
+            <summary>
+            Defines a row value where the panel should be placed.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayoutPanel.ShowBusyIndicator">
+            <summary>
+            Specifies whether to display the busy indicator template in the panel header.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayoutPanel.SizeX">
+            <summary>
+            Specifies the width of the panel in the layout in cells count.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayoutPanel.SizeY">
+            <summary>
+            Specifies the height of the panel in the layout in cells count.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayoutPanel.ZIndex">
+            <summary>
+            Specifies the z-index of the panel
+            </summary>
+            <value>
+            The default value is 1000
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayoutPanel.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayoutPanels.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.DashboardLayoutPanels.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.DashboardLayoutPanels.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="T:Syncfusion.EJ2.Layouts.Orientation">
+            <summary>
+            Specifies a value that indicates whether to align the split panes horizontally or vertically.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Layouts.TimelineAlign">
+            <summary>
+            Specifies the alignment of item content within the Timeline.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Layouts.TimelineAlign.After">
+            <summary>
+            Aligns item content to the bottom and opposite content to the top when the Timeline is in a horizontal orientation, or the content to the right and opposite content to the left when the Timeline is in a vertical orientation.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Layouts.TimelineAlign.Alternate">
+            <summary>
+            Aligns item content alternatively, regardless of the Timeline's orientation.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Layouts.TimelineAlign.AlternateReverse">
+            <summary>
+            Aligns item content in alternate reverse, regardless of the Timeline's orientation.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Layouts.TimelineAlign.Before">
+            <summary>
+            Aligns item content to the top and opposite content to the bottom when the Timeline is in a horizontal orientation, or the content to the left and opposite content to the right when the Timeline is in a vertical orientation.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Layouts.TimelineOrientation">
+            <summary>
+            Defines the orientation type of the Timeline.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Layouts.TimelineOrientation.Horizontal">
+            <summary>
+            Items are displayed horizontally.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Layouts.TimelineOrientation.Vertical">
+            <summary>
+            Items are displayed vertically.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.SplitterPane.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.SplitterPane.Collapsed">
+            <summary>
+            Specifies whether a pane is collapsed or not collapsed at the initial rendering of splitter.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.SplitterPane.Collapsible">
+            <summary>
+            Specifies whether a pane is collapsible or not collapsible.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.SplitterPane.Content">
+            <summary>
+            Specifies the content of split pane as plain text, HTML markup, or any other JavaScript controls.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.SplitterPane.CssClass">
+            <summary>
+            Specifies the CSS class names that defines specific user-defined
+            styles and themes to be appended on corresponding pane of the Splitter.
+            It is used to customize the Splitter control panes.
+            One or more custom CSS classes can be specified to the Splitter panes.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.SplitterPane.Max">
+            <summary>
+            Specifies the maximum size of a pane. The pane cannot be resized if it is more than the specified maximum limit.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.SplitterPane.Min">
+            <summary>
+            Specifies the minimum size of a pane. The pane cannot be resized if it is less than the specified minimum size.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.SplitterPane.Resizable">
+            <summary>
+            Specifies the value whether a pane is resizable. By default, the Splitter is resizable in all panes.
+            You can disable this for any specific panes using this property.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.SplitterPane.Size">
+            <summary>
+            Configures the properties for each pane.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.SplitterPane.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.SplitterPanes.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterPanes.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.SplitterPanes.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Splitter.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Splitter.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Splitter.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Splitter.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Splitter.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Splitter.CssClass">
+            <summary>
+            Specifies the CSS class names that defines specific user-defined
+            styles and themes to be appended on the root element of the Splitter.
+            It is used to customize the Splitter control.
+            One or more custom CSS classes can be specified to the Splitter.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Splitter.EnableHtmlSanitizer">
+            <summary>
+            Defines whether to allow the cross-scripting site or not.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Splitter.EnablePersistence">
+            <summary>
+            Enables or disables the persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Splitter.EnableReversePanes">
+            <summary>
+            Specifies the value whether splitter panes are reordered or not .
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Splitter.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Splitter.Enabled">
+            <summary>
+            Specifies boolean value that indicates whether the component is enabled or disabled.
+            The Splitter component does not allow to interact when this property is disabled.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Splitter.Height">
+            <summary>
+            Specifies the height of the Splitter component that accepts both string and number values.
+            </summary>
+            <value>
+            The default value is "100%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Splitter.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Splitter.Orientation">
+            <summary>
+            Specifies a value that indicates whether to align the split panes horizontally or vertically.
+              Set the orientation property as "Horizontal" to create a horizontal splitter that aligns the panes left-to-right.
+              Set the orientation property as "Vertical" to create a vertical splitter that aligns the panes top-to-bottom.
+            </summary>
+            <value>
+            The default value is Orientation.Horizontal
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Splitter.PaneSettings">
+            <summary>
+            Configures the individual pane behaviors such as content, size, resizable, minimum, maximum validation, collapsible and collapsed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Splitter.SeparatorSize">
+            <summary>
+            Specifies the size of the separator line for both horizontal or vertical orientation.
+            The separator is used to separate the panes by lines.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Splitter.Width">
+            <summary>
+            Specifies the width of the Splitter control, which accepts both string and number values as width.
+            The string value can be either in pixel or percentage format.
+            </summary>
+            <value>
+            The default value is "100%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Splitter.BeforeCollapse">
+            <summary>
+            Triggers when before panes get collapsed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Splitter.BeforeExpand">
+            <summary>
+            Triggers when before panes get expanded.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Splitter.BeforeSanitizeHtml">
+            <summary>
+            Event triggers before sanitize the value.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Splitter.Collapsed">
+            <summary>
+            Triggers when after panes get collapsed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Splitter.Created">
+            <summary>
+            Triggers after creating the splitter component with its panes.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Splitter.Expanded">
+            <summary>
+            Triggers when after panes get expanded.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Splitter.ResizeStart">
+            <summary>
+            Triggers when the split pane is started to resize.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Splitter.ResizeStop">
+            <summary>
+            Triggers when the resizing of split pane is stopped.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Splitter.Resizing">
+            <summary>
+            Triggers when a split pane is being resized.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Splitter.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Layouts.SplitterBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterBuilder.CssClass(System.String)">
+            <summary>
+            Specifies the CSS class names that defines specific user-defined
+            styles and themes to be appended on the root element of the Splitter.
+            It is used to customize the Splitter control.
+            One or more custom CSS classes can be specified to the Splitter.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterBuilder.EnableHtmlSanitizer(System.Boolean)">
+            <summary>
+            Defines whether to allow the cross-scripting site or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enables or disables the persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterBuilder.EnableReversePanes(System.Boolean)">
+            <summary>
+            Specifies the value whether splitter panes are reordered or not .
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterBuilder.Enabled(System.Boolean)">
+            <summary>
+            Specifies boolean value that indicates whether the component is enabled or disabled.
+            The Splitter component does not allow to interact when this property is disabled.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterBuilder.Height(System.String)">
+            <summary>
+            Specifies the height of the Splitter component that accepts both string and number values.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterBuilder.Orientation(Syncfusion.EJ2.Layouts.Orientation)">
+            <summary>
+            Specifies a value that indicates whether to align the split panes horizontally or vertically.
+              Set the orientation property as "Horizontal" to create a horizontal splitter that aligns the panes left-to-right.
+              Set the orientation property as "Vertical" to create a vertical splitter that aligns the panes top-to-bottom.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterBuilder.PaneSettings(System.Collections.Generic.List{Syncfusion.EJ2.Layouts.SplitterPane})">
+            <summary>
+            Configures the individual pane behaviors such as content, size, resizable, minimum, maximum validation, collapsible and collapsed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterBuilder.SeparatorSize(System.Double)">
+            <summary>
+            Specifies the size of the separator line for both horizontal or vertical orientation.
+            The separator is used to separate the panes by lines.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterBuilder.Width(System.String)">
+            <summary>
+            Specifies the width of the Splitter control, which accepts both string and number values as width.
+            The string value can be either in pixel or percentage format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterBuilder.BeforeCollapse(System.String)">
+            <summary>
+            Triggers when before panes get collapsed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterBuilder.BeforeExpand(System.String)">
+            <summary>
+            Triggers when before panes get expanded.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterBuilder.BeforeSanitizeHtml(System.String)">
+            <summary>
+            Event triggers before sanitize the value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterBuilder.Collapsed(System.String)">
+            <summary>
+            Triggers when after panes get collapsed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterBuilder.Created(System.String)">
+            <summary>
+            Triggers after creating the splitter component with its panes.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterBuilder.Expanded(System.String)">
+            <summary>
+            Triggers when after panes get expanded.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterBuilder.ResizeStart(System.String)">
+            <summary>
+            Triggers when the split pane is started to resize.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterBuilder.ResizeStop(System.String)">
+            <summary>
+            Triggers when the resizing of split pane is stopped.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterBuilder.Resizing(System.String)">
+            <summary>
+            Triggers when a split pane is being resized.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterPaneBuilder.Collapsed(System.Boolean)">
+            <summary>
+            Specifies whether a pane is collapsed or not collapsed at the initial rendering of splitter.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterPaneBuilder.Collapsible(System.Boolean)">
+            <summary>
+            Specifies whether a pane is collapsible or not collapsible.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterPaneBuilder.Content(System.String)">
+            <summary>
+            Specifies the content of split pane as plain text, HTML markup, or any other JavaScript controls.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterPaneBuilder.CssClass(System.String)">
+            <summary>
+            Specifies the CSS class names that defines specific user-defined
+            styles and themes to be appended on corresponding pane of the Splitter.
+            It is used to customize the Splitter control panes.
+            One or more custom CSS classes can be specified to the Splitter panes.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterPaneBuilder.Max(System.String)">
+            <summary>
+            Specifies the maximum size of a pane. The pane cannot be resized if it is more than the specified maximum limit.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterPaneBuilder.Min(System.String)">
+            <summary>
+            Specifies the minimum size of a pane. The pane cannot be resized if it is less than the specified minimum size.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterPaneBuilder.Resizable(System.Boolean)">
+            <summary>
+            Specifies the value whether a pane is resizable. By default, the Splitter is resizable in all panes.
+            You can disable this for any specific panes using this property.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.SplitterPaneBuilder.Size(System.String)">
+            <summary>
+            Configures the properties for each pane.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Timeline.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Timeline.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Timeline.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Timeline.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Timeline.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Timeline.Align">
+            <summary>
+            Defines the alignment of item content within the Timeline.
+            </summary>
+            <value>
+            The default value is TimelineAlign.After
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Timeline.CssClass">
+            <summary>
+            Defines the CSS class to customize the Timeline appearance.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Timeline.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Timeline.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Timeline.Items">
+            <summary>
+            Defines the list of items.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Timeline.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Timeline.Orientation">
+            <summary>
+            Defines the orientation type of the Timeline.
+            </summary>
+            <value>
+            The default value is TimelineOrientation.Vertical
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Timeline.Reverse">
+            <summary>
+            Defines whether to show the timeline items in reverse order or not.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Timeline.Template">
+            <summary>
+            Defines the template content for each timeline item. The template context will contain the item model.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Timeline.BeforeItemRender">
+            <summary>
+            Event triggers before rendering each item.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Timeline.Created">
+            <summary>
+            Event callback that is raised after rendering the timeline.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Timeline.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Layouts.TimelineBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.TimelineBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.TimelineBuilder.Align(Syncfusion.EJ2.Layouts.TimelineAlign)">
+            <summary>
+            Defines the alignment of item content within the Timeline.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.TimelineBuilder.CssClass(System.String)">
+            <summary>
+            Defines the CSS class to customize the Timeline appearance.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.TimelineBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.TimelineBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.TimelineBuilder.Items(System.Collections.Generic.List{Syncfusion.EJ2.Layouts.TimelineItem})">
+            <summary>
+            Defines the list of items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.TimelineBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.TimelineBuilder.Orientation(Syncfusion.EJ2.Layouts.TimelineOrientation)">
+            <summary>
+            Defines the orientation type of the Timeline.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.TimelineBuilder.Reverse(System.Boolean)">
+            <summary>
+            Defines whether to show the timeline items in reverse order or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.TimelineBuilder.Template(System.String)">
+            <summary>
+            Defines the template content for each timeline item. The template context will contain the item model.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.TimelineBuilder.BeforeItemRender(System.String)">
+            <summary>
+            Event triggers before rendering each item.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.TimelineBuilder.Created(System.String)">
+            <summary>
+            Event callback that is raised after rendering the timeline.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.TimelineItem.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.TimelineItem.Content">
+            <summary>
+            Defines the text content or template for the Timeline item. The current itemIndex passed as context to build the content.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.TimelineItem.CssClass">
+            <summary>
+            Defines the CSS class to customize the Timeline item appearance.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.TimelineItem.Disabled">
+            <summary>
+            Defines whether to enable or disable the timeline item.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.TimelineItem.DotCss">
+            <summary>
+            Defines one or more CSS classes to include an icon or image in the Timeline item.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.TimelineItem.OppositeContent">
+            <summary>
+            Defines the additional text content or template to be displayed opposite side of the item. The current itemIndex passed as context to build the content.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.TimelineItem.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Items.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.Items.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Layouts.Items.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.TimelineItemBuilder.Content(System.String)">
+            <summary>
+            Defines the text content or template for the Timeline item. The current itemIndex passed as context to build the content.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.TimelineItemBuilder.CssClass(System.String)">
+            <summary>
+            Defines the CSS class to customize the Timeline item appearance.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.TimelineItemBuilder.Disabled(System.Boolean)">
+            <summary>
+            Defines whether to enable or disable the timeline item.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.TimelineItemBuilder.DotCss(System.String)">
+            <summary>
+            Defines one or more CSS classes to include an icon or image in the Timeline item.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Layouts.TimelineItemBuilder.OppositeContent(System.String)">
+            <summary>
+            Defines the additional text content or template to be displayed opposite side of the item. The current itemIndex passed as context to build the content.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.EJ2">
+            <exclude />
+            <exclude />
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.DashboardLayout(System.String)">
+            <summary>
+             Represents the Essential JS 2 Angular DashboardLayout Component. 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.DashboardLayout(System.String,Syncfusion.EJ2.Layouts.DashboardLayout)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.DashboardLayout(System.String,Syncfusion.EJ2.Layouts.DashboardLayout,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Splitter(System.String)">
+            <summary>
+             Represents the Angular Splitter Component 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Splitter(System.String,Syncfusion.EJ2.Layouts.Splitter)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Splitter(System.String,Syncfusion.EJ2.Layouts.Splitter,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Timeline(System.String)">
+            <summary>
+             Represents the EJ2 Angular Timeline Component. 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Timeline(System.String,Syncfusion.EJ2.Layouts.Timeline)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Timeline(System.String,Syncfusion.EJ2.Layouts.Timeline,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.LayoutsExtensions">
+            <summary>
+            Extension methods for Layouts components.
+            Resolves Html.EJS().X() calls after the project split by targeting EJ2Base,
+            which EJ2For&lt;TModel&gt; inherits — no view changes required.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LayoutsExtensions.DashboardLayout(Syncfusion.EJ2.EJ2Base,System.String)">
+            <summary>DashboardLayout component — id only.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LayoutsExtensions.DashboardLayout(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Layouts.DashboardLayout)">
+            <summary>DashboardLayout component — id + Model.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LayoutsExtensions.DashboardLayout(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Layouts.DashboardLayout,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>DashboardLayout component — id + Model + htmlAttr.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LayoutsExtensions.Splitter(Syncfusion.EJ2.EJ2Base,System.String)">
+            <summary>Splitter component — id only.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LayoutsExtensions.Splitter(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Layouts.Splitter)">
+            <summary>Splitter component — id + Model.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LayoutsExtensions.Splitter(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Layouts.Splitter,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>Splitter component — id + Model + htmlAttr.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LayoutsExtensions.Timeline(Syncfusion.EJ2.EJ2Base,System.String)">
+            <summary>Timeline component — id only.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LayoutsExtensions.Timeline(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Layouts.Timeline)">
+            <summary>Timeline component — id + Model.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LayoutsExtensions.Timeline(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Layouts.Timeline,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>Timeline component — id + Model + htmlAttr.</summary>
+        </member>
+    </members>
+</doc>

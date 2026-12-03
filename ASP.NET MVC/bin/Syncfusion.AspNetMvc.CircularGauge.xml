@@ -1,0 +1,3079 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.AspNetMvc.CircularGauge</name>
+    </assembly>
+    <members>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAnimation.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAnimation.Duration">
+            <summary>
+            Sets and gets the duration of animation in milliseconds in circular gauge.
+            </summary>
+            <value>
+            The default value is 1000
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAnimation.Enable">
+            <summary>
+            Enables and disables the pointer animation in circular gauge.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAnimation.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAnimation.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotation.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotation.Angle">
+            <summary>
+            Sets and gets the angle for annotation with respect to axis in circular gauge.
+            </summary>
+            <value>
+            The default value is 90
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotation.AutoAngle">
+            <summary>
+            Enables and disables the rotation of the annotation along the axis.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotation.Content">
+            <summary>
+            Sets and gets the content of the annotation. This property accepts the HTML string or id of the custom element.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotation.Description">
+            <summary>
+            Sets and gets the information about annotation for assistive technology.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotation.Radius">
+            <summary>
+            Sets and gets the radius for annotation with respect to axis in circular gauge.
+            </summary>
+            <value>
+            The default value is "50%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotation.TextStyle">
+            <summary>
+            Sets and gets the style of the text in annotation.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotation.ZIndex">
+            <summary>
+            Sets and gets the z-index of an annotation in an axis in the circular gauge.
+            </summary>
+            <value>
+            The default value is "-1"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotations.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotations.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotations.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotationTooltip.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotationTooltip.Border">
+            <summary>
+            Sets and gets the options to customize the style properties of the border for annotation tooltip.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotationTooltip.EnableAnimation">
+            <summary>
+            Enables and disables the animation of the annotation tooltip. By default, the animation is set as true.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotationTooltip.Fill">
+            <summary>
+            Sets and gets the fill color of the annotation tooltip. This property accepts value in hex code,
+            rgba string as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotationTooltip.Format">
+            <summary>
+            Sets and gets the format of annotation in tooltip.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotationTooltip.Template">
+            <summary>
+            Sets and gets the custom template to format the tooltip content. Use ${x} and ${y}
+            as a placeholder text to display the corresponding data point.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotationTooltip.TextStyle">
+            <summary>
+            Gets and sets the tooltip text style of annotation.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotationTooltip.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotationTooltip.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAxis.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAxis.Annotations">
+            <summary>
+            Sets and gets the annotation elements for an axis in circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAxis.Background">
+            <summary>
+            Sets and gets the background color of an axis. This property accepts value in hex code, rgba string as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAxis.Direction">
+            <summary>
+            Sets and gets the direction of an axis.
+            </summary>
+            <value>
+            The default value is GaugeDirection.ClockWise
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAxis.EndAngle">
+            <summary>
+            Sets and gets the end angle of an axis in circular gauge.
+            </summary>
+            <value>
+            The default value is 160
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAxis.HideIntersectingLabel">
+            <summary>
+            Enables and disables the intersecting labels to be hidden in axis.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAxis.LabelStyle">
+            <summary>
+            Sets and gets the style of the axis label in circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAxis.LineStyle">
+            <summary>
+            Sets and gets the style of the line in axis of circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAxis.MajorTicks">
+            <summary>
+            Sets and gets the major tick lines of an axis in circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAxis.Maximum">
+            <summary>
+            Sets and gets the maximum value of an axis in the circular gauge.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAxis.Minimum">
+            <summary>
+            Sets and gets the minimum value of an axis in the circular gauge.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAxis.MinorTicks">
+            <summary>
+            Sets and gets the minor tick lines of an axis in circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAxis.Pointers">
+            <summary>
+            Sets and gets the pointers of an axis in circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAxis.Radius">
+            <summary>
+            Sets and gets the radius of an axis in circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAxis.RangeGap">
+            <summary>
+            Sets and gets the gap between the ranges by specified value in circular gauge.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAxis.Ranges">
+            <summary>
+            Sets and gets the ranges of an axis in circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAxis.RoundingPlaces">
+            <summary>
+            Sets and gets the rounding off value in the an axis label.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAxis.ShowLastLabel">
+            <summary>
+            Enables and disables the last label of axis when it is hidden in circular gauge.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAxis.StartAndEndRangeGap">
+            <summary>
+            Enables and disables the start and end gap between the ranges and axis in circular gauge.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAxis.StartAngle">
+            <summary>
+            Sets and gets the start angle of an axis in circular gauge.
+            </summary>
+            <value>
+            The default value is 200
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAxes.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAxes.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeAxes.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeBorder.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeBorder.Color">
+            <summary>
+            Gets and sets the color of the border in the circular gauge. This property accepts value in hex code,
+            rgba string as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeBorder.DashArray">
+            <summary>
+            Gets and sets the dash-array of the border.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeBorder.Width">
+            <summary>
+            Gets and sets the width of the border in circular gauge.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeBorder.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeBorder.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeCap.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeCap.Border">
+            <summary>
+            Sets and gets the options to customize the style properties of the border of the pointer cap in the circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeCap.Color">
+            <summary>
+            Sets and gets the color for the pointer cap in the circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeCap.LinearGradient">
+            <summary>
+            Sets and gets the properties to render a linear gradient for the cap of the needle pointer.
+            If both linear and radial gradient is set, then the linear gradient will be rendered in the cap.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeCap.RadialGradient">
+            <summary>
+            Sets and gets the properties to render a radial gradient for cap of the needle pointer.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeCap.Radius">
+            <summary>
+            Sets and gets the radius of pointer cap in the circular gauge.
+            </summary>
+            <value>
+            The default value is 8
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeCap.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeCap.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.AllowImageExport">
+            <summary>
+            Enables and disables the export to image functionality in circular gauge.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.AllowMargin">
+            <summary>
+            Enables or disables the ability of the gauge to be rendered to the complete width. The left, right, top and bottom spacing will not be considered in the gauge when this property is disabled.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.AllowPdfExport">
+            <summary>
+            Enables and disables the export to pdf functionality in circular gauge.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.AllowPrint">
+            <summary>
+            Enables and disables the print functionality in circular gauge.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.AllowRangePreRender">
+            <summary>
+            Allow the range element to be rendered ahead of the axis element, when this property is set to "true".
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.AnimationDuration">
+            <summary>
+            Sets and gets the duration of animation in milliseconds in circular gauge.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.Axes">
+            <summary>
+            Sets and gets the options for customizing the axes of circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.Background">
+            <summary>
+            Sets and gets the background color of the gauge. This property accepts value in hex code, rgba string as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.Border">
+            <summary>
+            Sets and gets the options for customizing the style properties of the gauge border.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.CenterX">
+            <summary>
+            Sets and gets the X coordinate of the center of the circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.CenterY">
+            <summary>
+            Sets and gets the Y coordinate of the center of the circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.Description">
+            <summary>
+            Sets and gets the information about gauge for assistive technology.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.EnablePointerDrag">
+            <summary>
+            Enables and disables drag movement of the pointer in the circular gauge.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.EnableRangeDrag">
+            <summary>
+            Enables and disables the drag movement of the ranges in the circular gauge.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.Height">
+            <summary>
+            Sets and gets the height of the circular gauge as a string in order to provide input as both like '100px' or '100%'.
+            If specified as '100%, gauge will render to the full height of its parent element.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.LegendSettings">
+            <summary>
+            Sets and gets the options for customizing the legend of the circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.Margin">
+            <summary>
+            Sets and gets the options to customize the left, right, top and bottom margins of the circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.MoveToCenter">
+            <summary>
+            Enables and disables placing the half or quarter circle in center, if `centerX` and `centerY` properties are not specified.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.TabIndex">
+            <summary>
+            Sets and gets the tab index value for the circular gauge.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.Theme">
+            <summary>
+            Sets and gets the theme styles supported for circular gauge. When the theme is set, the styles associated with the theme will be set in the gauge.
+            </summary>
+            <value>
+            The default value is GaugeTheme.Material
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.Title">
+            <summary>
+            Sets and gets the title for circular gauge.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.TitleStyle">
+            <summary>
+            Sets and gets the options for customizing the title for circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.Tooltip">
+            <summary>
+            Sets and gets the options for customizing the tooltip of gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.UseGroupingSeparator">
+            <summary>
+            Enables and disables the grouping separator should be used for a number.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.Width">
+            <summary>
+            Sets and gets the width of the circular gauge as a string in order to provide input as both like '100px' or '100%'.
+            If specified as '100%, gauge will render to the full width of its parent element.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.AnimationComplete">
+            <summary>
+            Triggers after the animation gets completed for pointers.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.AnnotationRender">
+            <summary>
+            Triggers before each annotation for the circular gauge gets rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.AxisLabelRender">
+            <summary>
+            Triggers before each axis label gets rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.BeforePrint">
+            <summary>
+            Triggers before the prints gets started.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.DragEnd">
+            <summary>
+            Triggers after the pointer is dragged.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.DragMove">
+            <summary>
+            Triggers while dragging the pointers.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.DragStart">
+            <summary>
+            Triggers before the pointer is dragged.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.GaugeMouseDown">
+            <summary>
+            Triggers on mouse down.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.GaugeMouseLeave">
+            <summary>
+            Triggers while cursor leaves the circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.GaugeMouseMove">
+            <summary>
+            Triggers on hovering the circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.GaugeMouseUp">
+            <summary>
+            Triggers when mouse up action is performed over the circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.LegendRender">
+            <summary>
+            Triggers before each legend for the circular gauge gets rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.Load">
+            <summary>
+            Triggers before the circular gauge gets loaded.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.Loaded">
+            <summary>
+            Triggers after the circular gauge gets loaded.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.RadiusCalculate">
+            <summary>
+            Triggers before the radius for the circular gauge gets calculated.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.Resized">
+            <summary>
+            Triggers to notify the resize of the circular gauge when the window is resized.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGauge.TooltipRender">
+            <summary>
+            Triggers before the tooltip for pointer of the circular gauge gets rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAnimationBuilder.Duration(System.Double)">
+            <summary>
+            Sets and gets the duration of animation in milliseconds in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAnimationBuilder.Enable(System.Boolean)">
+            <summary>
+            Enables and disables the pointer animation in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotationBuilder.Angle(System.Double)">
+            <summary>
+            Sets and gets the angle for annotation with respect to axis in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotationBuilder.AutoAngle(System.Boolean)">
+            <summary>
+            Enables and disables the rotation of the annotation along the axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotationBuilder.Content(System.String)">
+            <summary>
+            Sets and gets the content of the annotation. This property accepts the HTML string or id of the custom element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotationBuilder.Description(System.String)">
+            <summary>
+            Sets and gets the information about annotation for assistive technology.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotationBuilder.Radius(System.String)">
+            <summary>
+            Sets and gets the radius for annotation with respect to axis in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotationBuilder.TextStyle(Syncfusion.EJ2.CircularGauge.CircularGaugeFont)">
+            <summary>
+            Sets and gets the style of the text in annotation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotationBuilder.ZIndex(System.String)">
+            <summary>
+            Sets and gets the z-index of an annotation in an axis in the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotationTooltipBuilder.Border(Syncfusion.EJ2.CircularGauge.CircularGaugeBorder)">
+            <summary>
+            Sets and gets the options to customize the style properties of the border for annotation tooltip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotationTooltipBuilder.EnableAnimation(System.Boolean)">
+            <summary>
+            Enables and disables the animation of the annotation tooltip. By default, the animation is set as true.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotationTooltipBuilder.Fill(System.String)">
+            <summary>
+            Sets and gets the fill color of the annotation tooltip. This property accepts value in hex code,
+            rgba string as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotationTooltipBuilder.Format(System.String)">
+            <summary>
+            Sets and gets the format of annotation in tooltip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotationTooltipBuilder.Template(System.String)">
+            <summary>
+            Sets and gets the custom template to format the tooltip content. Use ${x} and ${y}
+            as a placeholder text to display the corresponding data point.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotationTooltipBuilder.TextStyle(Syncfusion.EJ2.CircularGauge.CircularGaugeFont)">
+            <summary>
+            Gets and sets the tooltip text style of annotation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAxisBuilder.Annotations(System.Collections.Generic.List{Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotation})">
+            <summary>
+            Sets and gets the annotation elements for an axis in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAxisBuilder.Background(System.String)">
+            <summary>
+            Sets and gets the background color of an axis. This property accepts value in hex code, rgba string as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAxisBuilder.Direction(Syncfusion.EJ2.CircularGauge.GaugeDirection)">
+            <summary>
+            Sets and gets the direction of an axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAxisBuilder.EndAngle(System.Double)">
+            <summary>
+            Sets and gets the end angle of an axis in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAxisBuilder.HideIntersectingLabel(System.Boolean)">
+            <summary>
+            Enables and disables the intersecting labels to be hidden in axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAxisBuilder.LabelStyle(Syncfusion.EJ2.CircularGauge.CircularGaugeLabel)">
+            <summary>
+            Sets and gets the style of the axis label in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAxisBuilder.LineStyle(Syncfusion.EJ2.CircularGauge.CircularGaugeLine)">
+            <summary>
+            Sets and gets the style of the line in axis of circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAxisBuilder.MajorTicks(Syncfusion.EJ2.CircularGauge.CircularGaugeTick)">
+            <summary>
+            Sets and gets the major tick lines of an axis in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAxisBuilder.Maximum(System.Double)">
+            <summary>
+            Sets and gets the maximum value of an axis in the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAxisBuilder.Minimum(System.Double)">
+            <summary>
+            Sets and gets the minimum value of an axis in the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAxisBuilder.MinorTicks(Syncfusion.EJ2.CircularGauge.CircularGaugeTick)">
+            <summary>
+            Sets and gets the minor tick lines of an axis in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAxisBuilder.Pointers(System.Collections.Generic.List{Syncfusion.EJ2.CircularGauge.CircularGaugePointer})">
+            <summary>
+            Sets and gets the pointers of an axis in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAxisBuilder.Radius(System.String)">
+            <summary>
+            Sets and gets the radius of an axis in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAxisBuilder.RangeGap(System.Double)">
+            <summary>
+            Sets and gets the gap between the ranges by specified value in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAxisBuilder.Ranges(System.Collections.Generic.List{Syncfusion.EJ2.CircularGauge.CircularGaugeRange})">
+            <summary>
+            Sets and gets the ranges of an axis in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAxisBuilder.RoundingPlaces(System.Double)">
+            <summary>
+            Sets and gets the rounding off value in the an axis label.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAxisBuilder.ShowLastLabel(System.Boolean)">
+            <summary>
+            Enables and disables the last label of axis when it is hidden in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAxisBuilder.StartAndEndRangeGap(System.Boolean)">
+            <summary>
+            Enables and disables the start and end gap between the ranges and axis in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeAxisBuilder.StartAngle(System.Double)">
+            <summary>
+            Sets and gets the start angle of an axis in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBorderBuilder.Color(System.String)">
+            <summary>
+            Gets and sets the color of the border in the circular gauge. This property accepts value in hex code,
+            rgba string as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBorderBuilder.DashArray(System.String)">
+            <summary>
+            Gets and sets the dash-array of the border.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBorderBuilder.Width(System.Double)">
+            <summary>
+            Gets and sets the width of the border in circular gauge.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.AllowImageExport(System.Boolean)">
+            <summary>
+            Enables and disables the export to image functionality in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.AllowMargin(System.Boolean)">
+            <summary>
+            Enables or disables the ability of the gauge to be rendered to the complete width. The left, right, top and bottom spacing will not be considered in the gauge when this property is disabled.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.AllowPdfExport(System.Boolean)">
+            <summary>
+            Enables and disables the export to pdf functionality in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.AllowPrint(System.Boolean)">
+            <summary>
+            Enables and disables the print functionality in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.AllowRangePreRender(System.Boolean)">
+            <summary>
+            Allow the range element to be rendered ahead of the axis element, when this property is set to "true".
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.AnimationDuration(System.Double)">
+            <summary>
+            Sets and gets the duration of animation in milliseconds in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.Axes(System.Collections.Generic.List{Syncfusion.EJ2.CircularGauge.CircularGaugeAxis})">
+            <summary>
+            Sets and gets the options for customizing the axes of circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.Background(System.String)">
+            <summary>
+            Sets and gets the background color of the gauge. This property accepts value in hex code, rgba string as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.Border(Syncfusion.EJ2.CircularGauge.CircularGaugeBorder)">
+            <summary>
+            Sets and gets the options for customizing the style properties of the gauge border.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.CenterX(System.String)">
+            <summary>
+            Sets and gets the X coordinate of the center of the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.CenterY(System.String)">
+            <summary>
+            Sets and gets the Y coordinate of the center of the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.Description(System.String)">
+            <summary>
+            Sets and gets the information about gauge for assistive technology.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.EnablePointerDrag(System.Boolean)">
+            <summary>
+            Enables and disables drag movement of the pointer in the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.EnableRangeDrag(System.Boolean)">
+            <summary>
+            Enables and disables the drag movement of the ranges in the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.Height(System.String)">
+            <summary>
+            Sets and gets the height of the circular gauge as a string in order to provide input as both like '100px' or '100%'.
+            If specified as '100%, gauge will render to the full height of its parent element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.LegendSettings(Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettings)">
+            <summary>
+            Sets and gets the options for customizing the legend of the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.Margin(Syncfusion.EJ2.CircularGauge.CircularGaugeMargin)">
+            <summary>
+            Sets and gets the options to customize the left, right, top and bottom margins of the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.MoveToCenter(System.Boolean)">
+            <summary>
+            Enables and disables placing the half or quarter circle in center, if `centerX` and `centerY` properties are not specified.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.TabIndex(System.Double)">
+            <summary>
+            Sets and gets the tab index value for the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.Theme(Syncfusion.EJ2.CircularGauge.GaugeTheme)">
+            <summary>
+            Sets and gets the theme styles supported for circular gauge. When the theme is set, the styles associated with the theme will be set in the gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.Title(System.String)">
+            <summary>
+            Sets and gets the title for circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.TitleStyle(Syncfusion.EJ2.CircularGauge.CircularGaugeFont)">
+            <summary>
+            Sets and gets the options for customizing the title for circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.Tooltip(Syncfusion.EJ2.CircularGauge.CircularGaugeTooltipSettings)">
+            <summary>
+            Sets and gets the options for customizing the tooltip of gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.UseGroupingSeparator(System.Boolean)">
+            <summary>
+            Enables and disables the grouping separator should be used for a number.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.Width(System.String)">
+            <summary>
+            Sets and gets the width of the circular gauge as a string in order to provide input as both like '100px' or '100%'.
+            If specified as '100%, gauge will render to the full width of its parent element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.AnimationComplete(System.String)">
+            <summary>
+            Triggers after the animation gets completed for pointers.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.AnnotationRender(System.String)">
+            <summary>
+            Triggers before each annotation for the circular gauge gets rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.AxisLabelRender(System.String)">
+            <summary>
+            Triggers before each axis label gets rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.BeforePrint(System.String)">
+            <summary>
+            Triggers before the prints gets started.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.DragEnd(System.String)">
+            <summary>
+            Triggers after the pointer is dragged.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.DragMove(System.String)">
+            <summary>
+            Triggers while dragging the pointers.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.DragStart(System.String)">
+            <summary>
+            Triggers before the pointer is dragged.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.GaugeMouseDown(System.String)">
+            <summary>
+            Triggers on mouse down.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.GaugeMouseLeave(System.String)">
+            <summary>
+            Triggers while cursor leaves the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.GaugeMouseMove(System.String)">
+            <summary>
+            Triggers on hovering the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.GaugeMouseUp(System.String)">
+            <summary>
+            Triggers when mouse up action is performed over the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.LegendRender(System.String)">
+            <summary>
+            Triggers before each legend for the circular gauge gets rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.Load(System.String)">
+            <summary>
+            Triggers before the circular gauge gets loaded.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.Loaded(System.String)">
+            <summary>
+            Triggers after the circular gauge gets loaded.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.RadiusCalculate(System.String)">
+            <summary>
+            Triggers before the radius for the circular gauge gets calculated.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.Resized(System.String)">
+            <summary>
+            Triggers to notify the resize of the circular gauge when the window is resized.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeBuilder.TooltipRender(System.String)">
+            <summary>
+            Triggers before the tooltip for pointer of the circular gauge gets rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeCapBuilder.Border(Syncfusion.EJ2.CircularGauge.CircularGaugeBorder)">
+            <summary>
+            Sets and gets the options to customize the style properties of the border of the pointer cap in the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeCapBuilder.Color(System.String)">
+            <summary>
+            Sets and gets the color for the pointer cap in the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeCapBuilder.LinearGradient(Syncfusion.EJ2.CircularGauge.CircularGaugeLinearGradient)">
+            <summary>
+            Sets and gets the properties to render a linear gradient for the cap of the needle pointer.
+            If both linear and radial gradient is set, then the linear gradient will be rendered in the cap.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeCapBuilder.RadialGradient(Syncfusion.EJ2.CircularGauge.CircularGaugeRadialGradient)">
+            <summary>
+            Sets and gets the properties to render a radial gradient for cap of the needle pointer.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeCapBuilder.Radius(System.Double)">
+            <summary>
+            Sets and gets the radius of pointer cap in the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeColorStopBuilder.Color(System.String)">
+            <summary>
+            Defines the color to be used in the gradient.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeColorStopBuilder.Offset(System.String)">
+            <summary>
+            Defines the gradient color begin and end in percentage.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeColorStopBuilder.Opacity(System.Double)">
+            <summary>
+            Defines the opacity to be used in the gradient.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeColorStopBuilder.Style(System.String)">
+            <summary>
+            Defines the style of the color stop in the gradient element.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.CircularGauge.GaugeTheme">
+            <summary>
+            Defines the theme style of the circular gauge.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.CircularGauge.GaugeDirection">
+            <summary>
+            Specifies the direction of the circular gauge.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.CircularGauge.PointerRangePosition">
+            <summary>
+            Defines the position of the axis range and pointers.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.CircularGauge.GaugeShape">
+            <summary>
+            Specifies the shape of a marker in circular gauge.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.CircularGauge.PointerType">
+            <summary>
+            Defines the type of pointer in the axis.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.CircularGauge.HiddenLabel">
+            <summary>
+            Specifies the axis label to be hidden in the axis of circular gauge.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.CircularGauge.Position">
+            <summary>
+            Defines the position of the axis ticks and labels.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.CircularGauge.Alignment">
+            <summary>
+            Specifies the alignment of the legend in circular gauge.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.CircularGauge.LegendPosition">
+            <summary>
+            Specifies the position of legend for ranges in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeFontBuilder.Color(System.String)">
+            <summary>
+            Gets and sets the font color of the text in annotation, label, tooltip, and so on.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeFontBuilder.FontFamily(System.String)">
+            <summary>
+            Gets and sets the font family for the text in annotation, label, tooltip, and so on.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeFontBuilder.FontStyle(System.String)">
+            <summary>
+            Gets and sets the font style for the text in annotation, label, tooltip, and so on.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeFontBuilder.FontWeight(System.String)">
+            <summary>
+            Gets and sets the font weight for the text in annotation, label, tooltip, and so on.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeFontBuilder.Opacity(System.Double)">
+            <summary>
+            Sets and gets the font opacity for the text in annotation, label, tooltip, and so on.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeFontBuilder.Size(System.String)">
+            <summary>
+            Gets and sets the text font size in an annotation, label, tooltip, and so on. The default of the size is '16px'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeGradientPositionBuilder.X(System.String)">
+            <summary>
+            Defines the horizontal position in percentage.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeGradientPositionBuilder.Y(System.String)">
+            <summary>
+            Defines the vertical position in percentage.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLabelBuilder.AutoAngle(System.Boolean)">
+            <summary>
+            Enables and disables the rotation of the labels along the axis in the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLabelBuilder.Font(Syncfusion.EJ2.CircularGauge.CircularGaugeFont)">
+            <summary>
+            Sets and gets the options to customize the style of the text in axis labels in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLabelBuilder.Format(System.String)">
+            <summary>
+            Sets and gets the format for the axis label. This property accepts any global string format like 'C', 'n1', 'P' etc.
+            Also accepts placeholder like '{value}°C' in which value represent the axis label e.g. 20°C.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLabelBuilder.HiddenLabel(Syncfusion.EJ2.CircularGauge.HiddenLabel)">
+            <summary>
+            Sets and gets the label of an axis, which gets hidden when an axis makes a complete circle.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLabelBuilder.Offset(System.Double)">
+            <summary>
+            Sets and gets the offset value from where the labels must be placed from the axis in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLabelBuilder.Position(Syncfusion.EJ2.CircularGauge.Position)">
+            <summary>
+            Sets and gets the position type to place the labels in the axis in the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLabelBuilder.ShouldMaintainPadding(System.Boolean)">
+            <summary>
+            Enables and disables the default padding value of axis labels in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLabelBuilder.UseRangeColor(System.Boolean)">
+            <summary>
+            Enables and disables the applying of the range color to the labels in the axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettingsBuilder.Alignment(Syncfusion.EJ2.CircularGauge.Alignment)">
+            <summary>
+            Sets and gets the alignment of the legend in the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettingsBuilder.Background(System.String)">
+            <summary>
+            Sets and gets the background color of the legend in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettingsBuilder.Border(Syncfusion.EJ2.CircularGauge.CircularGaugeBorder)">
+            <summary>
+            Sets and gets the options to customize the style properties of the border of the legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettingsBuilder.Height(System.String)">
+            <summary>
+            Sets and gets the height of the legend in the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettingsBuilder.Location(System.Object)">
+            <summary>
+            Sets and gets the location of the legend, relative to the circular gauge.
+            If x is 20, legend moves by 20 pixels to the right of the gauge. It requires the `position` to be `Custom`.
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettingsBuilder.Margin(Syncfusion.EJ2.CircularGauge.CircularGaugeMargin)">
+            <summary>
+            Sets and gets the options to customize the legend margin.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettingsBuilder.Opacity(System.Double)">
+            <summary>
+            Sets and gets the opacity of the legend.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettingsBuilder.Padding(System.Double)">
+            <summary>
+            Sets and gets the options to customize the padding between legend items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettingsBuilder.Position(Syncfusion.EJ2.CircularGauge.LegendPosition)">
+            <summary>
+            Sets and gets the position of the legend in the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettingsBuilder.Shape(Syncfusion.EJ2.CircularGauge.GaugeShape)">
+            <summary>
+            Sets and gets the shape of the legend in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettingsBuilder.ShapeBorder(Syncfusion.EJ2.CircularGauge.CircularGaugeBorder)">
+            <summary>
+            Sets and gets the options to customize the style properties of the border for the shape of the legend in the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettingsBuilder.ShapeHeight(System.Double)">
+            <summary>
+            Sets and gets the height of the legend shape in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettingsBuilder.ShapePadding(System.Double)">
+            <summary>
+            Sets and gets the padding for the legend shape in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettingsBuilder.ShapeWidth(System.Double)">
+            <summary>
+            Sets and gets the width of the legend shape in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettingsBuilder.TextStyle(Syncfusion.EJ2.CircularGauge.CircularGaugeFont)">
+            <summary>
+            Sets and gets the options to customize the text of the legend item.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettingsBuilder.ToggleVisibility(System.Boolean)">
+            <summary>
+            Enables and disables the visibility of the ranges. When the legend is clicked, the visibility of the legend will be toggled.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettingsBuilder.Visible(System.Boolean)">
+            <summary>
+            Enable and disables the visibility of the legend in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettingsBuilder.Width(System.String)">
+            <summary>
+            Sets and gets the width of the legend in the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLinearGradientBuilder.ColorStop(System.Collections.Generic.List{Syncfusion.EJ2.CircularGauge.CircularGaugeColorStop})">
+            <summary>
+            Defines the color range properties for the gradient.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLinearGradientBuilder.EndValue(System.String)">
+            <summary>
+            Defines the end value of the linear gradient.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLinearGradientBuilder.StartValue(System.String)">
+            <summary>
+            Defines the start value of the linear gradient.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLineBuilder.Color(System.String)">
+            <summary>
+            Sets and gets the color of the axis line in the circular gauge. This property accepts the value in hex code,
+            rgba string as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLineBuilder.DashArray(System.String)">
+            <summary>
+            Sets and gets the dash-array of the axis line in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeLineBuilder.Width(System.Double)">
+            <summary>
+            Sets and gets the width of the line in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeMarginBuilder.Bottom(System.Double)">
+            <summary>
+            Gets and sets the bottom margin value of the gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeMarginBuilder.Left(System.Double)">
+            <summary>
+            Gets and sets the left margin value of the gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeMarginBuilder.Right(System.Double)">
+            <summary>
+            Gets and sets the right margin value of the gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeMarginBuilder.Top(System.Double)">
+            <summary>
+            Gets and sets the top margin value of the gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeNeedleTailBuilder.Border(Syncfusion.EJ2.CircularGauge.CircularGaugeBorder)">
+            <summary>
+            Sets and gets options to customize the style properties of the border for the pointer needle in the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeNeedleTailBuilder.Color(System.String)">
+            <summary>
+            Sets and gets the color for the needle pointer in the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeNeedleTailBuilder.Length(System.String)">
+            <summary>
+            Sets and gets the length of the needle in pixels or in percentage in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeNeedleTailBuilder.LinearGradient(Syncfusion.EJ2.CircularGauge.CircularGaugeLinearGradient)">
+            <summary>
+            Sets and gets the properties to render a linear gradient for the tail of the needle pointer.
+            If both linear and radial gradient is set, then the linear gradient will be rendered in the needle tail.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeNeedleTailBuilder.RadialGradient(Syncfusion.EJ2.CircularGauge.CircularGaugeRadialGradient)">
+            <summary>
+            Sets and gets the properties to render a radial gradient for tail of the needle pointer.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugePointerBuilder.Animation(Syncfusion.EJ2.CircularGauge.CircularGaugeAnimation)">
+            <summary>
+            Sets and gets the options for the animation of the pointers that propagate while rendering the axis and updating the pointer value in the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugePointerBuilder.Border(Syncfusion.EJ2.CircularGauge.CircularGaugeBorder)">
+            <summary>
+            Sets and gets the options to customize the style properties of the border for the needle pointer in an axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugePointerBuilder.Cap(Syncfusion.EJ2.CircularGauge.CircularGaugeCap)">
+            <summary>
+            Sets and gets the options to customize the cap element of the needle pointer in an axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugePointerBuilder.Color(System.String)">
+            <summary>
+            Sets and gets the color of the pointer in an axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugePointerBuilder.Description(System.String)">
+            <summary>
+            Sets and gets the information about pointer for assistive technology.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugePointerBuilder.EnableDrag(System.Boolean)">
+            <summary>
+            Enables and disables drag movement of the pointer in the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugePointerBuilder.ImageUrl(System.String)">
+            <summary>
+            Sets and gets the URL for the image that is to be displayed as pointer.
+            It requires marker shape value to be `Image`.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugePointerBuilder.LinearGradient(Syncfusion.EJ2.CircularGauge.CircularGaugeLinearGradient)">
+            <summary>
+            Sets and gets the properties to render a linear gradient for the pointer.
+            If both linear and radial gradient is set, then the linear gradient will be rendered in the pointer.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugePointerBuilder.MarkerHeight(System.Double)">
+            <summary>
+            Sets and gets the height of the marker pointer in an axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugePointerBuilder.MarkerShape(Syncfusion.EJ2.CircularGauge.GaugeShape)">
+            <summary>
+            Sets and gets the shape of the marker pointer in an axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugePointerBuilder.MarkerWidth(System.Double)">
+            <summary>
+            Sets and gets the width of the marker pointer in an axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugePointerBuilder.NeedleEndWidth(System.Double)">
+            <summary>
+            Sets or gets the width at the ending edge of the needle pointer in an axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugePointerBuilder.NeedleStartWidth(System.Double)">
+            <summary>
+            Sets or gets the width at the starting edge of the needle pointer in an axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugePointerBuilder.NeedleTail(Syncfusion.EJ2.CircularGauge.CircularGaugeNeedleTail)">
+            <summary>
+            Sets and gets the options to customize the tail element of the needle pointer in an axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugePointerBuilder.Offset(System.String)">
+            <summary>
+            Sets and gets the offset value of pointer from scale.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugePointerBuilder.Offset(System.Double)">
+            <summary>
+            Sets and gets the offset value of pointer from scale.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugePointerBuilder.PointerWidth(System.Double)">
+            <summary>
+            Sets and gets the width of the pointer in axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugePointerBuilder.Position(Syncfusion.EJ2.CircularGauge.PointerRangePosition)">
+            <summary>
+            Sets and gets the position of pointer for an axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugePointerBuilder.RadialGradient(Syncfusion.EJ2.CircularGauge.CircularGaugeRadialGradient)">
+            <summary>
+            Sets and gets the properties to render a radial gradient for pointer.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugePointerBuilder.Radius(System.String)">
+            <summary>
+            Sets and gets the radius of pointer for marker and range type pointer and fix length of pointer for needle pointer.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugePointerBuilder.RoundedCornerRadius(System.Double)">
+            <summary>
+            Sets and gets the corner radius for pointer in axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugePointerBuilder.Text(System.String)">
+            <summary>
+            Sets and gets the text for the marker pointer. To render the text in the marker pointer, the marker shape must be set as `Text`.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugePointerBuilder.TextStyle(System.Object)">
+            <summary>
+            Sets and gets the style of text in marker pointer of an axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugePointerBuilder.Type(Syncfusion.EJ2.CircularGauge.PointerType)">
+            <summary>
+            Sets and gets the type of pointer for an axis in Circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugePointerBuilder.Value(System.Double)">
+            <summary>
+            Sets and gets the value of the pointer in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeRadialGradientBuilder.ColorStop(System.Collections.Generic.List{Syncfusion.EJ2.CircularGauge.CircularGaugeColorStop})">
+            <summary>
+            Defines the color range properties for the gradient.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeRadialGradientBuilder.InnerPosition(Syncfusion.EJ2.CircularGauge.CircularGaugeGradientPosition)">
+            <summary>
+            Defines the inner circle of the radial gradient.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeRadialGradientBuilder.OuterPosition(Syncfusion.EJ2.CircularGauge.CircularGaugeGradientPosition)">
+            <summary>
+            Defines the outer circle of the radial gradient.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeRadialGradientBuilder.Radius(System.String)">
+            <summary>
+            Defines the radius of the radial gradient in percentage.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeBuilder.Color(System.String)">
+            <summary>
+            Sets and gets the color of the ranges in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeBuilder.End(System.Double)">
+            <summary>
+            Sets and gets the end value of the range in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeBuilder.EndWidth(System.String)">
+            <summary>
+            Sets and gets the width for the end of the range in the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeBuilder.EndWidth(System.Double)">
+            <summary>
+            Sets and gets the width for the end of the range in the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeBuilder.LegendText(System.String)">
+            <summary>
+            Sets and gets the text to be displayed for the corresponding legend item in the legend of the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeBuilder.LinearGradient(Syncfusion.EJ2.CircularGauge.CircularGaugeLinearGradient)">
+            <summary>
+            Sets and gets the properties to render a linear gradient for the range.
+            If both linear and radial gradient is set, then the linear gradient will be rendered in the range.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeBuilder.Offset(System.String)">
+            <summary>
+            Sets and gets the offset value for the range from which it is to be placed from the axis in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeBuilder.Offset(System.Double)">
+            <summary>
+            Sets and gets the offset value for the range from which it is to be placed from the axis in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeBuilder.Opacity(System.Double)">
+            <summary>
+            Sets and gets the opacity for the ranges in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeBuilder.Position(Syncfusion.EJ2.CircularGauge.PointerRangePosition)">
+            <summary>
+            Sets and gets the position of the range in the axis in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeBuilder.RadialGradient(Syncfusion.EJ2.CircularGauge.CircularGaugeRadialGradient)">
+            <summary>
+            Sets and gets the properties to render a radial gradient for the range.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeBuilder.Radius(System.String)">
+            <summary>
+            Sets and gets the radius of the range for circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeBuilder.RoundedCornerRadius(System.Double)">
+            <summary>
+            Sets and gets the corner radius for ranges in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeBuilder.Start(System.Double)">
+            <summary>
+            Sets and gets the start value of the range in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeBuilder.StartWidth(System.String)">
+            <summary>
+            Sets and gets the width for the start of the range in the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeBuilder.StartWidth(System.Double)">
+            <summary>
+            Sets and gets the width for the start of the range in the circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeTooltipBuilder.Border(Syncfusion.EJ2.CircularGauge.CircularGaugeBorder)">
+            <summary>
+            Sets and gets the options to customize the style properties of the border for range tooltip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeTooltipBuilder.EnableAnimation(System.Boolean)">
+            <summary>
+            Enables and disables the animation for the range tooltip. The animation is set as true by default.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeTooltipBuilder.Fill(System.String)">
+            <summary>
+            Gets and sets the fill color of the range tooltip. This property accepts value in hex code, rgba string as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeTooltipBuilder.Format(System.String)">
+            <summary>
+            Sets and gets the format of the range tooltip in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeTooltipBuilder.ShowAtMousePosition(System.Boolean)">
+            <summary>
+            Enables and disables the range tooltip to be shown at mouse position. By default, it set as false.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeTooltipBuilder.Template(System.String)">
+            <summary>
+            Sets and gets the custom template to format the tooltip content. Use ${x} and ${y}
+            as a placeholder text to display the corresponding data point.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeTooltipBuilder.TextStyle(Syncfusion.EJ2.CircularGauge.CircularGaugeFont)">
+            <summary>
+            Sets and gets the options for the text style of the tooltip text for ranges in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeTickBuilder.Color(System.String)">
+            <summary>
+            Sets and gets the color of the tick line. This property accepts value in hex code, rgba string as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeTickBuilder.DashArray(System.String)">
+            <summary>
+            Sets and gets the dash-array for the ticks in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeTickBuilder.Height(System.Double)">
+            <summary>
+            Sets and gets the height of the ticks in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeTickBuilder.Interval(System.Double)">
+            <summary>
+            Sets and gets the interval between the tick lines in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeTickBuilder.Offset(System.Double)">
+            <summary>
+            Sets and gets the distance of the ticks from axis in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeTickBuilder.Position(Syncfusion.EJ2.CircularGauge.Position)">
+            <summary>
+            Sets and gets the position of the ticks in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeTickBuilder.UseRangeColor(System.Boolean)">
+            <summary>
+            Enables and disables the tick lines to take the color from the range element that overlaps with the ticks.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeTickBuilder.Width(System.Double)">
+            <summary>
+            Sets and gets the width of the ticks in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeTooltipSettingsBuilder.AnnotationSettings(Syncfusion.EJ2.CircularGauge.CircularGaugeAnnotationTooltip)">
+            <summary>
+            Gets and sets the tooltip settings for the annotation in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeTooltipSettingsBuilder.Border(Syncfusion.EJ2.CircularGauge.CircularGaugeBorder)">
+            <summary>
+            Sets and gets the options to customize the style properties of the border for pointer tooltip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeTooltipSettingsBuilder.Enable(System.Boolean)">
+            <summary>
+            Enables or disables the visibility of tooltip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeTooltipSettingsBuilder.EnableAnimation(System.Boolean)">
+            <summary>
+            Enables and disables the animation of the pointer tooltip in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeTooltipSettingsBuilder.Fill(System.String)">
+            <summary>
+            Sets and gets the fill color of the pointer tooltip. This property accepts value in hex code, rgba string as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeTooltipSettingsBuilder.Format(System.String)">
+            <summary>
+            Sets and gets the format for the pointer tooltip content in circular gauge. Use ${value} as a placeholder text to display corresponding pointer value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeTooltipSettingsBuilder.RangeSettings(Syncfusion.EJ2.CircularGauge.CircularGaugeRangeTooltip)">
+            <summary>
+            Sets and gets the tooltip settings of the range in circular gauge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeTooltipSettingsBuilder.ShowAtMousePosition(System.Boolean)">
+            <summary>
+            Enables and disables to show the tooltip of the pointer at mouse position. When set as false which is the default value, the tooltip will be displayed over the axis line.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeTooltipSettingsBuilder.Template(System.String)">
+            <summary>
+            Sets and gets the custom template to format the tooltip content. Use ${x} and ${y}
+            as a placeholder text to display the corresponding data point.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeTooltipSettingsBuilder.TextStyle(Syncfusion.EJ2.CircularGauge.CircularGaugeFont)">
+            <summary>
+            Gets and sets the text style of the pointer tooltip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeTooltipSettingsBuilder.Type(System.String[])">
+            <summary>
+            Sets and gets the elements such as range, annotation and pointer to which the tooltip must be displayed.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeColorStop.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeColorStop.Color">
+            <summary>
+            Defines the color to be used in the gradient.
+            </summary>
+            <value>
+            The default value is "#000000"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeColorStop.Offset">
+            <summary>
+            Defines the gradient color begin and end in percentage.
+            </summary>
+            <value>
+            The default value is "0%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeColorStop.Opacity">
+            <summary>
+            Defines the opacity to be used in the gradient.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeColorStop.Style">
+            <summary>
+            Defines the style of the color stop in the gradient element.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeColorStops.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeColorStops.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeColorStops.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeFont.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeFont.Color">
+            <summary>
+            Gets and sets the font color of the text in annotation, label, tooltip, and so on.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeFont.FontFamily">
+            <summary>
+            Gets and sets the font family for the text in annotation, label, tooltip, and so on.
+            </summary>
+            <value>
+            The default value is "segoe UI"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeFont.FontStyle">
+            <summary>
+            Gets and sets the font style for the text in annotation, label, tooltip, and so on.
+            </summary>
+            <value>
+            The default value is "Normal"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeFont.FontWeight">
+            <summary>
+            Gets and sets the font weight for the text in annotation, label, tooltip, and so on.
+            </summary>
+            <value>
+            The default value is "Normal"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeFont.Opacity">
+            <summary>
+            Sets and gets the font opacity for the text in annotation, label, tooltip, and so on.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeFont.Size">
+            <summary>
+            Gets and sets the text font size in an annotation, label, tooltip, and so on. The default of the size is '16px'.
+            </summary>
+            <value>
+            The default value is "16px"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeFont.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeFont.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeGradientPosition.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeGradientPosition.X">
+            <summary>
+            Defines the horizontal position in percentage.
+            </summary>
+            <value>
+            The default value is "0%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeGradientPosition.Y">
+            <summary>
+            Defines the vertical position in percentage.
+            </summary>
+            <value>
+            The default value is "0%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeGradientPosition.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeGradientPosition.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLabel.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLabel.AutoAngle">
+            <summary>
+            Enables and disables the rotation of the labels along the axis in the circular gauge.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLabel.Font">
+            <summary>
+            Sets and gets the options to customize the style of the text in axis labels in circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLabel.Format">
+            <summary>
+            Sets and gets the format for the axis label. This property accepts any global string format like 'C', 'n1', 'P' etc.
+            Also accepts placeholder like '{value}°C' in which value represent the axis label e.g. 20°C.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLabel.HiddenLabel">
+            <summary>
+            Sets and gets the label of an axis, which gets hidden when an axis makes a complete circle.
+            </summary>
+            <value>
+            The default value is HiddenLabel.None
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLabel.Offset">
+            <summary>
+            Sets and gets the offset value from where the labels must be placed from the axis in circular gauge.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLabel.Position">
+            <summary>
+            Sets and gets the position type to place the labels in the axis in the circular gauge.
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.CircularGauge.Position.Inside
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLabel.ShouldMaintainPadding">
+            <summary>
+            Enables and disables the default padding value of axis labels in circular gauge.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLabel.UseRangeColor">
+            <summary>
+            Enables and disables the applying of the range color to the labels in the axis.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLabel.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLabel.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettings.Alignment">
+            <summary>
+            Sets and gets the alignment of the legend in the circular gauge.
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.CircularGauge.Alignment.Center
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettings.Background">
+            <summary>
+            Sets and gets the background color of the legend in circular gauge.
+            </summary>
+            <value>
+            The default value is "transparent"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettings.Border">
+            <summary>
+            Sets and gets the options to customize the style properties of the border of the legend.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettings.Height">
+            <summary>
+            Sets and gets the height of the legend in the circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettings.Location">
+            <summary>
+            Sets and gets the location of the legend, relative to the circular gauge.
+            If x is 20, legend moves by 20 pixels to the right of the gauge. It requires the `position` to be `Custom`.
+            
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettings.Margin">
+            <summary>
+            Sets and gets the options to customize the legend margin.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettings.Opacity">
+            <summary>
+            Sets and gets the opacity of the legend.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettings.Padding">
+            <summary>
+            Sets and gets the options to customize the padding between legend items.
+            </summary>
+            <value>
+            The default value is 8
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettings.Position">
+            <summary>
+            Sets and gets the position of the legend in the circular gauge.
+            </summary>
+            <value>
+            The default value is LegendPosition.Auto
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettings.Shape">
+            <summary>
+            Sets and gets the shape of the legend in circular gauge.
+            </summary>
+            <value>
+            The default value is GaugeShape.Circle
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettings.ShapeBorder">
+            <summary>
+            Sets and gets the options to customize the style properties of the border for the shape of the legend in the circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettings.ShapeHeight">
+            <summary>
+            Sets and gets the height of the legend shape in circular gauge.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettings.ShapePadding">
+            <summary>
+            Sets and gets the padding for the legend shape in circular gauge.
+            </summary>
+            <value>
+            The default value is 5
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettings.ShapeWidth">
+            <summary>
+            Sets and gets the width of the legend shape in circular gauge.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettings.TextStyle">
+            <summary>
+            Sets and gets the options to customize the text of the legend item.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettings.ToggleVisibility">
+            <summary>
+            Enables and disables the visibility of the ranges. When the legend is clicked, the visibility of the legend will be toggled.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettings.Visible">
+            <summary>
+            Enable and disables the visibility of the legend in circular gauge.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettings.Width">
+            <summary>
+            Sets and gets the width of the legend in the circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLegendSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLine.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLine.Color">
+            <summary>
+            Sets and gets the color of the axis line in the circular gauge. This property accepts the value in hex code,
+            rgba string as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLine.DashArray">
+            <summary>
+            Sets and gets the dash-array of the axis line in circular gauge.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLine.Width">
+            <summary>
+            Sets and gets the width of the line in circular gauge.
+            </summary>
+            <value>
+            The default value is 2
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLine.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLine.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLinearGradient.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLinearGradient.ColorStop">
+            <summary>
+            Defines the color range properties for the gradient.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLinearGradient.EndValue">
+            <summary>
+            Defines the end value of the linear gradient.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLinearGradient.StartValue">
+            <summary>
+            Defines the start value of the linear gradient.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLinearGradient.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeLinearGradient.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeMargin.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeMargin.Bottom">
+            <summary>
+            Gets and sets the bottom margin value of the gauge.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeMargin.Left">
+            <summary>
+            Gets and sets the left margin value of the gauge.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeMargin.Right">
+            <summary>
+            Gets and sets the right margin value of the gauge.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeMargin.Top">
+            <summary>
+            Gets and sets the top margin value of the gauge.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeMargin.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeMargin.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeNeedleTail.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeNeedleTail.Border">
+            <summary>
+            Sets and gets options to customize the style properties of the border for the pointer needle in the circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeNeedleTail.Color">
+            <summary>
+            Sets and gets the color for the needle pointer in the circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeNeedleTail.Length">
+            <summary>
+            Sets and gets the length of the needle in pixels or in percentage in circular gauge.
+            </summary>
+            <value>
+            The default value is "0%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeNeedleTail.LinearGradient">
+            <summary>
+            Sets and gets the properties to render a linear gradient for the tail of the needle pointer.
+            If both linear and radial gradient is set, then the linear gradient will be rendered in the needle tail.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeNeedleTail.RadialGradient">
+            <summary>
+            Sets and gets the properties to render a radial gradient for tail of the needle pointer.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeNeedleTail.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeNeedleTail.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugePointer.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugePointer.Animation">
+            <summary>
+            Sets and gets the options for the animation of the pointers that propagate while rendering the axis and updating the pointer value in the circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugePointer.Border">
+            <summary>
+            Sets and gets the options to customize the style properties of the border for the needle pointer in an axis.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugePointer.Cap">
+            <summary>
+            Sets and gets the options to customize the cap element of the needle pointer in an axis.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugePointer.Color">
+            <summary>
+            Sets and gets the color of the pointer in an axis.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugePointer.Description">
+            <summary>
+            Sets and gets the information about pointer for assistive technology.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugePointer.EnableDrag">
+            <summary>
+            Enables and disables drag movement of the pointer in the circular gauge.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugePointer.ImageUrl">
+            <summary>
+            Sets and gets the URL for the image that is to be displayed as pointer.
+            It requires marker shape value to be `Image`.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugePointer.LinearGradient">
+            <summary>
+            Sets and gets the properties to render a linear gradient for the pointer.
+            If both linear and radial gradient is set, then the linear gradient will be rendered in the pointer.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugePointer.MarkerHeight">
+            <summary>
+            Sets and gets the height of the marker pointer in an axis.
+            </summary>
+            <value>
+            The default value is 5
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugePointer.MarkerShape">
+            <summary>
+            Sets and gets the shape of the marker pointer in an axis.
+            </summary>
+            <value>
+            The default value is GaugeShape.Circle
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugePointer.MarkerWidth">
+            <summary>
+            Sets and gets the width of the marker pointer in an axis.
+            </summary>
+            <value>
+            The default value is 5
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugePointer.NeedleEndWidth">
+            <summary>
+            Sets or gets the width at the ending edge of the needle pointer in an axis.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugePointer.NeedleStartWidth">
+            <summary>
+            Sets or gets the width at the starting edge of the needle pointer in an axis.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugePointer.NeedleTail">
+            <summary>
+            Sets and gets the options to customize the tail element of the needle pointer in an axis.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugePointer.Offset">
+            <summary>
+            Sets and gets the offset value of pointer from scale.
+            </summary>
+            <value>
+            The default value is "0"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugePointer.PointerWidth">
+            <summary>
+            Sets and gets the width of the pointer in axis.
+            </summary>
+            <value>
+            The default value is 20
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugePointer.Position">
+            <summary>
+            Sets and gets the position of pointer for an axis.
+            </summary>
+            <value>
+            The default value is PointerRangePosition.Auto
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugePointer.RadialGradient">
+            <summary>
+            Sets and gets the properties to render a radial gradient for pointer.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugePointer.Radius">
+            <summary>
+            Sets and gets the radius of pointer for marker and range type pointer and fix length of pointer for needle pointer.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugePointer.RoundedCornerRadius">
+            <summary>
+            Sets and gets the corner radius for pointer in axis.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugePointer.Text">
+            <summary>
+            Sets and gets the text for the marker pointer. To render the text in the marker pointer, the marker shape must be set as `Text`.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugePointer.TextStyle">
+            <summary>
+            Sets and gets the style of text in marker pointer of an axis.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugePointer.Type">
+            <summary>
+            Sets and gets the type of pointer for an axis in Circular gauge.
+            </summary>
+            <value>
+            The default value is PointerType.Needle
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugePointer.Value">
+            <summary>
+            Sets and gets the value of the pointer in circular gauge.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugePointers.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugePointers.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugePointers.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRadialGradient.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRadialGradient.ColorStop">
+            <summary>
+            Defines the color range properties for the gradient.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRadialGradient.InnerPosition">
+            <summary>
+            Defines the inner circle of the radial gradient.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRadialGradient.OuterPosition">
+            <summary>
+            Defines the outer circle of the radial gradient.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRadialGradient.Radius">
+            <summary>
+            Defines the radius of the radial gradient in percentage.
+            </summary>
+            <value>
+            The default value is "0%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRadialGradient.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRadialGradient.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRange.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRange.Color">
+            <summary>
+            Sets and gets the color of the ranges in circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRange.End">
+            <summary>
+            Sets and gets the end value of the range in circular gauge.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRange.EndWidth">
+            <summary>
+            Sets and gets the width for the end of the range in the circular gauge.
+            </summary>
+            <value>
+            The default value is "10"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRange.LegendText">
+            <summary>
+            Sets and gets the text to be displayed for the corresponding legend item in the legend of the circular gauge.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRange.LinearGradient">
+            <summary>
+            Sets and gets the properties to render a linear gradient for the range.
+            If both linear and radial gradient is set, then the linear gradient will be rendered in the range.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRange.Offset">
+            <summary>
+            Sets and gets the offset value for the range from which it is to be placed from the axis in circular gauge.
+            </summary>
+            <value>
+            The default value is "0"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRange.Opacity">
+            <summary>
+            Sets and gets the opacity for the ranges in circular gauge.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRange.Position">
+            <summary>
+            Sets and gets the position of the range in the axis in circular gauge.
+            </summary>
+            <value>
+            The default value is PointerRangePosition.Auto
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRange.RadialGradient">
+            <summary>
+            Sets and gets the properties to render a radial gradient for the range.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRange.Radius">
+            <summary>
+            Sets and gets the radius of the range for circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRange.RoundedCornerRadius">
+            <summary>
+            Sets and gets the corner radius for ranges in circular gauge.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRange.Start">
+            <summary>
+            Sets and gets the start value of the range in circular gauge.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRange.StartWidth">
+            <summary>
+            Sets and gets the width for the start of the range in the circular gauge.
+            </summary>
+            <value>
+            The default value is "10"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRanges.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGauge.CircularGaugeRanges.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRanges.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeTooltip.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeTooltip.Border">
+            <summary>
+            Sets and gets the options to customize the style properties of the border for range tooltip.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeTooltip.EnableAnimation">
+            <summary>
+            Enables and disables the animation for the range tooltip. The animation is set as true by default.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeTooltip.Fill">
+            <summary>
+            Gets and sets the fill color of the range tooltip. This property accepts value in hex code, rgba string as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeTooltip.Format">
+            <summary>
+            Sets and gets the format of the range tooltip in circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeTooltip.ShowAtMousePosition">
+            <summary>
+            Enables and disables the range tooltip to be shown at mouse position. By default, it set as false.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeTooltip.Template">
+            <summary>
+            Sets and gets the custom template to format the tooltip content. Use ${x} and ${y}
+            as a placeholder text to display the corresponding data point.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeTooltip.TextStyle">
+            <summary>
+            Sets and gets the options for the text style of the tooltip text for ranges in circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeTooltip.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeRangeTooltip.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeTick.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeTick.Color">
+            <summary>
+            Sets and gets the color of the tick line. This property accepts value in hex code, rgba string as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeTick.DashArray">
+            <summary>
+            Sets and gets the dash-array for the ticks in circular gauge.
+            </summary>
+            <value>
+            The default value is "0"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeTick.Height">
+            <summary>
+            Sets and gets the height of the ticks in circular gauge.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeTick.Interval">
+            <summary>
+            Sets and gets the interval between the tick lines in circular gauge.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeTick.Offset">
+            <summary>
+            Sets and gets the distance of the ticks from axis in circular gauge.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeTick.Position">
+            <summary>
+            Sets and gets the position of the ticks in circular gauge.
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.CircularGauge.Position.Inside
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeTick.UseRangeColor">
+            <summary>
+            Enables and disables the tick lines to take the color from the range element that overlaps with the ticks.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeTick.Width">
+            <summary>
+            Sets and gets the width of the ticks in circular gauge.
+            </summary>
+            <value>
+            The default value is 2
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeTick.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeTick.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeTooltipSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeTooltipSettings.AnnotationSettings">
+            <summary>
+            Gets and sets the tooltip settings for the annotation in circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeTooltipSettings.Border">
+            <summary>
+            Sets and gets the options to customize the style properties of the border for pointer tooltip.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeTooltipSettings.Enable">
+            <summary>
+            Enables or disables the visibility of tooltip.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeTooltipSettings.EnableAnimation">
+            <summary>
+            Enables and disables the animation of the pointer tooltip in circular gauge.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeTooltipSettings.Fill">
+            <summary>
+            Sets and gets the fill color of the pointer tooltip. This property accepts value in hex code, rgba string as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeTooltipSettings.Format">
+            <summary>
+            Sets and gets the format for the pointer tooltip content in circular gauge. Use ${value} as a placeholder text to display corresponding pointer value.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeTooltipSettings.RangeSettings">
+            <summary>
+            Sets and gets the tooltip settings of the range in circular gauge.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeTooltipSettings.ShowAtMousePosition">
+            <summary>
+            Enables and disables to show the tooltip of the pointer at mouse position. When set as false which is the default value, the tooltip will be displayed over the axis line.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeTooltipSettings.Template">
+            <summary>
+            Sets and gets the custom template to format the tooltip content. Use ${x} and ${y}
+            as a placeholder text to display the corresponding data point.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeTooltipSettings.TextStyle">
+            <summary>
+            Gets and sets the text style of the pointer tooltip.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeTooltipSettings.Type">
+            <summary>
+            Sets and gets the elements such as range, annotation and pointer to which the tooltip must be displayed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeTooltipSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.CircularGauge.CircularGaugeTooltipSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="T:Syncfusion.EJ2.EJ2">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.CircularGauge(System.String)">
+            <summary>
+             Represents the Angular Circular Gauge component. This tag is used to customize the properties of the circular gauge to visualize the data in circular scale. 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.CircularGauge(System.String,Syncfusion.EJ2.CircularGauge.CircularGauge)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.CircularGauge(System.String,Syncfusion.EJ2.CircularGauge.CircularGauge,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.CircularGaugeExtensions.CircularGauge(Syncfusion.EJ2.EJ2Base,System.String)">
+            <summary>
+            Represents the Angular Circular Gauge component. This tag is used to customize the properties of the circular gauge to visualize the data in circular scale.
+            </summary>
+        </member>
+    </members>
+</doc>

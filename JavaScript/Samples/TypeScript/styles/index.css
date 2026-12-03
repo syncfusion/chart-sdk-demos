@@ -1,0 +1,10 @@
+@import './common.css';
+@import './min/material3.css';
+@import './min/material3-dark.css';
+@import './min/bootstrap5.3.css';
+@import './min/bootstrap5.3-dark.css';
+@import './min/tailwind3.css';
+@import './min/tailwind3-dark.css';
+@import './min/fluent2.css';
+@import './min/fluent2-dark.css';
+@import './min/fluent2-highcontrast.css';

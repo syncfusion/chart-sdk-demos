@@ -1,0 +1,1710 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+    <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/arc-gauge/customer-satisfaction-score/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/arc-gauge/default/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/arc-gauge/key-performance-indicator/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/arc-gauge/patterns/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/barcode/codabar/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/barcode/code128/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/barcode/code128A/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/barcode/code128B/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/barcode/code128C/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/barcode/code32/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/barcode/code39/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/barcode/code39Extd/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/barcode/code93/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/barcode/datamatrix/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/barcode/ean13/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/barcode/ean8/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/barcode/qrcode/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/barcode/upca/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/barcode/upce/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/bullet-chart/bar-customization/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/bullet-chart/bullet-legend/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/bullet-chart/customization/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/bullet-chart/default/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/bullet-chart/multiple-data/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/bullet-chart/orientation/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/bullet-chart/right-to-left/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/bullet-chart/tooltip/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/accumulation-distribution-indicator/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/accumulation-legend-template/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/animated-time-line-pie-chart/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/area-empty/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/area-negative-point/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/area-segments/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/area/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/average-true-range-indicator/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/axes-crossing/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/axis-label-template/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/bar-with-gradient/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/bar/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/bollinger/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/box-and-whisker/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/bubble/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/candle-stick/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/candle/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/category/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/chart-legend-template/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/chart-performance/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/click-add-point/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/column-drilldown/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/column-placement/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/column/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/combination-series/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/cross-hair/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/custom-animation/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/cylindrical-column/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/dashed-line/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/data-editing/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/data-label-template/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/date-time-category/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/date-time/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/default-pie/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/donut-with-gradient/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/donut/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/doughnut/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/drill-down-pie/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/empty-point/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/error-bar/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/exponential-moving-average-indicator/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/export/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/funnel/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/grouped-column/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/grouping/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/hilo-open-close/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/hilo/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/histogram/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/horizontal-waterfall/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/indexed-axis/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/inversed/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/keyboard/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/lazy-loading/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/line-multi-color/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/line-segments/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/line/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/live-data-sorting/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/live-stock-data/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/live-update/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/live/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/local-data/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/logarithmic-scale/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/logarithmic/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/marker-chart/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/momentum/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/moving-average-convergence-divergence-indicator/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/multi-level-label/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/multi-series-chart/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/multiple-axes/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/multiple-axis/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/negative-stack/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/nested-donut/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/no-data-template/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/numeric/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/overview/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/pagination/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/pare-to/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/pareto/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/performance/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/pie-annotation/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/pie-empty-point/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/pie-legend/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/pie-radius/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/pie-with-patterns/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/polar-area/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/polar-column/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/polar-line/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/polar-range-column/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/polar-scatter/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/polar-spline/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/polar-stacking-area/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/polar-stacking-column/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/print/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/pyramid/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/range-area/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/range-bar/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/range-color-mapping/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/range-column/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/range-selection/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/range-step-area/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/relative-strength-index-indicator/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/remote-data/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/right-to-left/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/rounded-column/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/rounded-corner/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/scatter-plot/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/scatter/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/selection/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/semi-pie/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/series-animation/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/simple-moving-average-indicator/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/smart-axis-labels/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/smart-labels/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/sorting/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/spline-area/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/spline-inversed/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/spline-range-area/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/spline/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/stacked-area-100/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/stacked-area/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/stacked-bar-100/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/stacked-bar/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/stacked-column-100/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/stacked-column/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/stacked-line-100/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/stacked-line/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/stacked-step-area/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/step-area/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/step-line/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/step-without-riser/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/stochastic/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/strip-line-recurrence/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/strip-line/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/symbols/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/synchronized-chart/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/tooltip-template/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/trackball/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/trend-lines/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/triangular-moving-average-indicator/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/update-data-source/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/update-spline/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/vertical/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/waterfall/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/chart/zooming/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/circular-3d-chart/donut/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/circular-3d-chart/pie-legend/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/circular-3d-chart/pie-radius/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/circular-3d-chart/pie/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/circular-3d-chart/selection/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/circular-gauge/apple-watch-rings/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/circular-gauge/arc-gauge/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/circular-gauge/axis-background/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/circular-gauge/clock/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/circular-gauge/custom-labels/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/circular-gauge/data-sample/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/circular-gauge/default-functionalities/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/circular-gauge/direction-compass/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/circular-gauge/image-pointer/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/circular-gauge/legend/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/circular-gauge/multiple-axes/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/circular-gauge/multiple-ranges/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/circular-gauge/pointer-ranges-drag/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/circular-gauge/pointer-types/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/circular-gauge/print-export/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/circular-gauge/radial-slider/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/circular-gauge/range-color-for-axis/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/circular-gauge/range-customization/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/circular-gauge/semi-circular-gauge/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/circular-gauge/sleep-tracker/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/circular-gauge/speedometer/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/circular-gauge/text-pointer/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/circular-gauge/ticks-and-labels/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/circular-gauge/tooltip/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/dashboard-layout/analytics-dashboard/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/dashboard-layout/default/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/dashboard-layout/dynamic-widget/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/dashboard-layout/predefined-layouts/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/dashboard-layout/properties/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/heatmap-chart/bubble-types/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/heatmap-chart/calendar-heatmap/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/heatmap-chart/cell-selection/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/heatmap-chart/cell/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/heatmap-chart/color-and-size-attributes/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/heatmap-chart/color-range/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/heatmap-chart/default-functionalities/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/heatmap-chart/empty-points/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/heatmap-chart/inversed-axis/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/heatmap-chart/json-cell/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/heatmap-chart/json-row/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/heatmap-chart/label-template/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/heatmap-chart/large-data/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/heatmap-chart/legend-placement/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/heatmap-chart/multi-level-labels/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/heatmap-chart/opposed-axis/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/heatmap-chart/palette-mode/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/heatmap-chart/render-mode/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/heatmap-chart/row/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/heatmap-chart/tooltip-template/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/linear-gauge/bar-pointer/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/linear-gauge/battery-indicator/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/linear-gauge/container/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/linear-gauge/custom-pointer/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/linear-gauge/default-functionalities/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/linear-gauge/labels/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/linear-gauge/marker-pointer/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/linear-gauge/print-export/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/linear-gauge/progress-bar/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/linear-gauge/range/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/linear-gauge/slider/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/linear-gauge/step-progress-bar/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/linear-gauge/steps-counter/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/linear-gauge/thermometer/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/linear-gauge/ticks/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/linear-gauge/tooltip/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/linear-gauge/track/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/linear-gauge/volume-settings/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/annotation/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/bubble/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/color-mapping/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/curved-lines/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/cyber-attack-map/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/data-label/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/default/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/drilldown/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/dynamic-marker/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/earthquake/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/export/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/heat-map/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/highlighted-region/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/legend/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/map-with-slider/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/marker-cluster/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/marker-template/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/marker/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/multilayer/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/navigation-line/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/osm-with-legend/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/osm-with-marker-clustering/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/osm-with-navigation-lines/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/osm-with-sublayers/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/osm/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/pie/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/polygon/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/print/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/projection/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/sales-map/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/seat-selection/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/selection/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/tooltip/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/zoom-marker/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/maps/zooming/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/range-navigator/date-time/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/range-navigator/default/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/range-navigator/double/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/range-navigator/empty-data/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/range-navigator/export/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/range-navigator/filter/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/range-navigator/light-weight/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/range-navigator/logarithmic/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/range-navigator/multilevel/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/range-navigator/period-selector-default/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/range-navigator/period-selector/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/range-navigator/right-to-left/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/sankey/default/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/sankey/orientation/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/sankey/print-export/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/smith-chart/custom/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/smith-chart/default/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/smith-chart/print-export/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/sparkline/axis-types/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/sparkline/customization/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/sparkline/default/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/sparkline/live-update/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/sparkline/range-band/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/sparkline/series-types/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/sparkline/spark-grid/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/stock-chart/area/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/stock-chart/binance-live/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/stock-chart/datetime-category/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/stock-chart/default/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/stock-chart/disabled-navigator/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/stock-chart/disabled-period/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/stock-chart/inversed-area/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/stock-chart/local-stock-data/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/stock-chart/multi-pane/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/stock-chart/multiple-series/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/stock-chart/ohlc/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/stock-chart/period-customization/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/stock-chart/plot-line/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/stock-chart/spline-area/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/stock-chart/spline/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/stock-chart/stock-events/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/stock-chart/strip-line/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/three-dimension-chart/back-to-back-column/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/three-dimension-chart/bar/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/three-dimension-chart/column/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/three-dimension-chart/cylinder/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/three-dimension-chart/empty-point/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/three-dimension-chart/stacked-bar/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/three-dimension-chart/stacked-column-100/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/three-dimension-chart/stacked-column/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/three-dimension-chart/staked-bar-100/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/treemap/color-mapping/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/treemap/customization/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/treemap/default/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/treemap/drilldown/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/treemap/election/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/treemap/label/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/treemap/layout/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/treemap/pie/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/treemap/print/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/treemap/rtl/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/treemap/selection/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/demos/treemap/tooltip/</loc>
+    <lastmod>2026-08-31</lastmod>
+    </url>
+    
+    </urlset>

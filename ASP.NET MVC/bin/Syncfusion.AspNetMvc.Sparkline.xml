@@ -1,0 +1,1504 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.AspNetMvc.Sparkline</name>
+    </assembly>
+    <members>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineAxisSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineAxisSettings.LineSettings">
+            <summary>
+            To configure Sparkline axis line settings.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineAxisSettings.MaxX">
+            <summary>
+            To configure Sparkline x axis max value.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineAxisSettings.MaxY">
+            <summary>
+            To configure Sparkline y axis max value.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineAxisSettings.MinX">
+            <summary>
+            To configure Sparkline x axis min value.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineAxisSettings.MinY">
+            <summary>
+            To configure Sparkline y axis min value.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineAxisSettings.Value">
+            <summary>
+            To configure Sparkline horizontal axis line position.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineAxisSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineAxisSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineContainerArea.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineContainerArea.Background">
+            <summary>
+            To configure Sparkline background color.
+            </summary>
+            <value>
+            The default value is "transparent"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineContainerArea.Border">
+            <summary>
+            To configure Sparkline border color and width.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineContainerArea.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineContainerArea.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineLabelOffset.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineLabelOffset.X">
+            <summary>
+            To move the datalabel horizontally.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineLabelOffset.Y">
+            <summary>
+            To move the datalabel vertically.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineLabelOffset.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineLabelOffset.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineLineSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineLineSettings.Color">
+            <summary>
+            To configure the sparkline axis line color.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineLineSettings.DashArray">
+            <summary>
+            To configure the sparkline axis line dashArray.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineLineSettings.Opacity">
+            <summary>
+            To configure the sparkline axis line opacity.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineLineSettings.Visible">
+            <summary>
+            To toggle the axis line visibility.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineLineSettings.Width">
+            <summary>
+            To configure the sparkline axis line width.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineLineSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineLineSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklinePadding.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklinePadding.Bottom">
+            <summary>
+            To configure Sparkline bottom padding.
+            </summary>
+            <value>
+            The default value is 5
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklinePadding.Left">
+            <summary>
+            To configure Sparkline left padding.
+            </summary>
+            <value>
+            The default value is 5
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklinePadding.Right">
+            <summary>
+            To configure Sparkline right padding.
+            </summary>
+            <value>
+            The default value is 5
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklinePadding.Top">
+            <summary>
+            To configure Sparkline top padding.
+            </summary>
+            <value>
+            The default value is 5
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklinePadding.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklinePadding.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineRangeBandSetting.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineRangeBandSetting.Color">
+            <summary>
+            To configure sparkline rangeband color.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineRangeBandSetting.EndRange">
+            <summary>
+            To configure sparkline end range.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineRangeBandSetting.Opacity">
+            <summary>
+            To configure sparkline rangeband opacity.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineRangeBandSetting.StartRange">
+            <summary>
+            To configure sparkline start range.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineRangeBandSettings.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineRangeBandSettings.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineRangeBandSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.AxisSettings">
+            <summary>
+            To configure Sparkline container area customization.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.Border">
+            <summary>
+            To configure Sparkline points border color and width.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.ContainerArea">
+            <summary>
+            To configure Sparkline container area customization.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.DataLabelSettings">
+            <summary>
+            To configure Sparkline dataLabel configuration.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.DataSource">
+            <summary>
+            To configure sparkline data source.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.EndPointColor">
+            <summary>
+            To configure sparkline series last x value point color.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.Fill">
+            <summary>
+            To configure sparkline series fill.
+            </summary>
+            <value>
+            The default value is "#00bdae"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.Format">
+            <summary>
+            To apply internationalization for sparkline.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.Height">
+            <summary>
+            To configure Sparkline height.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.HighPointColor">
+            <summary>
+            To configure sparkline series highest y value point color.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.LineWidth">
+            <summary>
+            To configure sparkline line series width.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.LowPointColor">
+            <summary>
+            To configure sparkline series lowest y value point color.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.MarkerSettings">
+            <summary>
+            To configure Sparkline marker configuration.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.NegativePointColor">
+            <summary>
+            To configure sparkline series negative y value point color.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.Opacity">
+            <summary>
+            To configure sparkline line series opacity.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.Padding">
+            <summary>
+            To configure Sparkline container area customization.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.Palette">
+            <summary>
+            To configure sparkline series color palette. It applicable to column and pie type series.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.Query">
+            <summary>
+            Specifies the query for filter the data.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.RangeBandSettings">
+            <summary>
+            To configure Sparkline axis line customization.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.RangePadding">
+            <summary>
+            To configure Sparkline series type.
+            </summary>
+            <value>
+            The default value is SparklineRangePadding.None
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.StartPointColor">
+            <summary>
+            To configure sparkline series first x value point color.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.Theme">
+            <summary>
+            To configure sparkline theme.
+            </summary>
+            <value>
+            The default value is SparklineTheme.Material
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.TiePointColor">
+            <summary>
+            To configure sparkline winloss series tie y value point color.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.TooltipSettings">
+            <summary>
+            To configure Sparkline tooltip settings.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.Type">
+            <summary>
+            To configure Sparkline series type.
+            </summary>
+            <value>
+            The default value is SparklineType.Line
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.UseGroupingSeparator">
+            <summary>
+            To enable the separator.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.ValueType">
+            <summary>
+            To configure sparkline series value type.
+            </summary>
+            <value>
+            The default value is SparklineValueType.Numeric
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.Width">
+            <summary>
+            To configure Sparkline width.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.XName">
+            <summary>
+            To configure sparkline series xName.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.YName">
+            <summary>
+            To configure sparkline series yName.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.AxisRendering">
+            <summary>
+            Triggers before sparkline axis render.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.DataLabelRendering">
+            <summary>
+            Triggers before the sparkline datalabel render.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.Load">
+            <summary>
+            Triggers before sparkline render.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.Loaded">
+            <summary>
+            Triggers after sparkline rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.MarkerRendering">
+            <summary>
+            Triggers before the sparkline marker render.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.PointRegionMouseClick">
+            <summary>
+            Triggers while mouse click on the sparkline point region.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.PointRegionMouseMove">
+            <summary>
+            Triggers while mouse move on the sparkline point region.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.PointRendering">
+            <summary>
+            Triggers before sparkline points render.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.Resize">
+            <summary>
+            Triggers on resizing the sparkline.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.SeriesRendering">
+            <summary>
+            Triggers before sparkline series render.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.SparklineMouseClick">
+            <summary>
+            Triggers while mouse click on the sparkline container.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.SparklineMouseMove">
+            <summary>
+            Triggers while mouse move on the sparkline container.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.Sparkline.TooltipInitialize">
+            <summary>
+            Triggers before sparkline tooltip render.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineAxisSettingsBuilder.LineSettings(Syncfusion.EJ2.Charts.SparklineLineSettings)">
+            <summary>
+            To configure Sparkline axis line settings.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineAxisSettingsBuilder.MaxX(System.Double)">
+            <summary>
+            To configure Sparkline x axis max value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineAxisSettingsBuilder.MaxY(System.Double)">
+            <summary>
+            To configure Sparkline y axis max value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineAxisSettingsBuilder.MinX(System.Double)">
+            <summary>
+            To configure Sparkline x axis min value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineAxisSettingsBuilder.MinY(System.Double)">
+            <summary>
+            To configure Sparkline y axis min value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineAxisSettingsBuilder.Value(System.Double)">
+            <summary>
+            To configure Sparkline horizontal axis line position.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineBorder.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineBorder.Color">
+            <summary>
+            The color of the border that accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineBorder.Width">
+            <summary>
+            The width of the border in pixels.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineBorder.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineBorder.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="T:Syncfusion.EJ2.Charts.SparklineBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.AxisSettings(Syncfusion.EJ2.Charts.SparklineAxisSettings)">
+            <summary>
+            To configure Sparkline container area customization.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.Border(Syncfusion.EJ2.Charts.SparklineSparklineBorder)">
+            <summary>
+            To configure Sparkline points border color and width.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.ContainerArea(Syncfusion.EJ2.Charts.SparklineContainerArea)">
+            <summary>
+            To configure Sparkline container area customization.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.DataLabelSettings(Syncfusion.EJ2.Charts.SparklineSparklineDataLabelSettings)">
+            <summary>
+            To configure Sparkline dataLabel configuration.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.DataSource(System.Object)">
+            <summary>
+            To configure sparkline data source.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.EndPointColor(System.String)">
+            <summary>
+            To configure sparkline series last x value point color.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.Fill(System.String)">
+            <summary>
+            To configure sparkline series fill.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.Format(System.String)">
+            <summary>
+            To apply internationalization for sparkline.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.Height(System.String)">
+            <summary>
+            To configure Sparkline height.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.HighPointColor(System.String)">
+            <summary>
+            To configure sparkline series highest y value point color.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.LineWidth(System.Double)">
+            <summary>
+            To configure sparkline line series width.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.LowPointColor(System.String)">
+            <summary>
+            To configure sparkline series lowest y value point color.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.MarkerSettings(Syncfusion.EJ2.Charts.SparklineSparklineMarkerSettings)">
+            <summary>
+            To configure Sparkline marker configuration.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.NegativePointColor(System.String)">
+            <summary>
+            To configure sparkline series negative y value point color.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.Opacity(System.Double)">
+            <summary>
+            To configure sparkline line series opacity.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.Padding(Syncfusion.EJ2.Charts.SparklinePadding)">
+            <summary>
+            To configure Sparkline container area customization.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.Palette(System.String[])">
+            <summary>
+            To configure sparkline series color palette. It applicable to column and pie type series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.Query(System.String)">
+            <summary>
+            Specifies the query for filter the data.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.RangeBandSettings(System.Collections.Generic.List{Syncfusion.EJ2.Charts.SparklineRangeBandSetting})">
+            <summary>
+            To configure Sparkline axis line customization.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.RangePadding(Syncfusion.EJ2.Charts.SparklineRangePadding)">
+            <summary>
+            To configure Sparkline series type.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.StartPointColor(System.String)">
+            <summary>
+            To configure sparkline series first x value point color.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.Theme(Syncfusion.EJ2.Charts.SparklineTheme)">
+            <summary>
+            To configure sparkline theme.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.TiePointColor(System.String)">
+            <summary>
+            To configure sparkline winloss series tie y value point color.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.TooltipSettings(Syncfusion.EJ2.Charts.SparklineSparklineTooltipSettings)">
+            <summary>
+            To configure Sparkline tooltip settings.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.Type(Syncfusion.EJ2.Charts.SparklineType)">
+            <summary>
+            To configure Sparkline series type.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.UseGroupingSeparator(System.Boolean)">
+            <summary>
+            To enable the separator.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.ValueType(Syncfusion.EJ2.Charts.SparklineValueType)">
+            <summary>
+            To configure sparkline series value type.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.Width(System.String)">
+            <summary>
+            To configure Sparkline width.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.XName(System.String)">
+            <summary>
+            To configure sparkline series xName.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.YName(System.String)">
+            <summary>
+            To configure sparkline series yName.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.AxisRendering(System.String)">
+            <summary>
+            Triggers before sparkline axis render.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.DataLabelRendering(System.String)">
+            <summary>
+            Triggers before the sparkline datalabel render.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.Load(System.String)">
+            <summary>
+            Triggers before sparkline render.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.Loaded(System.String)">
+            <summary>
+            Triggers after sparkline rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.MarkerRendering(System.String)">
+            <summary>
+            Triggers before the sparkline marker render.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.PointRegionMouseClick(System.String)">
+            <summary>
+            Triggers while mouse click on the sparkline point region.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.PointRegionMouseMove(System.String)">
+            <summary>
+            Triggers while mouse move on the sparkline point region.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.PointRendering(System.String)">
+            <summary>
+            Triggers before sparkline points render.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.Resize(System.String)">
+            <summary>
+            Triggers on resizing the sparkline.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.SeriesRendering(System.String)">
+            <summary>
+            Triggers before sparkline series render.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.SparklineMouseClick(System.String)">
+            <summary>
+            Triggers while mouse click on the sparkline container.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.SparklineMouseMove(System.String)">
+            <summary>
+            Triggers while mouse move on the sparkline container.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineBuilder.TooltipInitialize(System.String)">
+            <summary>
+            Triggers before sparkline tooltip render.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineContainerAreaBuilder.Background(System.String)">
+            <summary>
+            To configure Sparkline background color.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineContainerAreaBuilder.Border(System.Object)">
+            <summary>
+            To configure Sparkline border color and width.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineDataLabelSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineDataLabelSettings.Border">
+            <summary>
+            To configure Sparkline dataLabel border color and width.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineDataLabelSettings.EdgeLabelMode">
+            <summary>
+            To change the edge dataLabel placement.
+            </summary>
+            <value>
+            The default value is EdgeLabelMode.None
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineDataLabelSettings.Fill">
+            <summary>
+            To configure the dataLabel fill color.
+            </summary>
+            <value>
+            The default value is "transparent"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineDataLabelSettings.Format">
+            <summary>
+            To configure the dataLabel format the value.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineDataLabelSettings.Offset">
+            <summary>
+            To configure Sparkline dataLabel offset.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineDataLabelSettings.Opacity">
+            <summary>
+            To configure the dataLabel opacity.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineDataLabelSettings.TextStyle">
+            <summary>
+            To configure Sparkline dataLabel text styles.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineDataLabelSettings.Visible">
+            <summary>
+            To toggle the dataLabel visibility.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineDataLabelSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineDataLabelSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineFont.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineFont.Color">
+            <summary>
+            Color for the text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineFont.FontFamily">
+            <summary>
+            FontFamily for the text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineFont.FontStyle">
+            <summary>
+            FontStyle for the text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineFont.FontWeight">
+            <summary>
+            FontWeight for the text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineFont.Opacity">
+            <summary>
+            Opacity for the text.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineFont.Size">
+            <summary>
+            Font size for the text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineFont.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineFont.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineLabelOffsetBuilder.X(System.Double)">
+            <summary>
+            To move the datalabel horizontally.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineLabelOffsetBuilder.Y(System.Double)">
+            <summary>
+            To move the datalabel vertically.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineLineSettingsBuilder.Color(System.String)">
+            <summary>
+            To configure the sparkline axis line color.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineLineSettingsBuilder.DashArray(System.String)">
+            <summary>
+            To configure the sparkline axis line dashArray.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineLineSettingsBuilder.Opacity(System.Double)">
+            <summary>
+            To configure the sparkline axis line opacity.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineLineSettingsBuilder.Visible(System.Boolean)">
+            <summary>
+            To toggle the axis line visibility.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineLineSettingsBuilder.Width(System.Double)">
+            <summary>
+            To configure the sparkline axis line width.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineMarkerSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineMarkerSettings.Border">
+            <summary>
+            To configure Sparkline marker border color and width.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineMarkerSettings.Fill">
+            <summary>
+            To configure the marker fill color.
+            </summary>
+            <value>
+            The default value is "#00bdae"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineMarkerSettings.Opacity">
+            <summary>
+            To configure the marker opacity.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineMarkerSettings.Size">
+            <summary>
+            To configure the marker size.
+            </summary>
+            <value>
+            The default value is 8
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineMarkerSettings.Visible">
+            <summary>
+            To toggle the marker visibility.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineMarkerSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineMarkerSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklinePaddingBuilder.Bottom(System.Double)">
+            <summary>
+            To configure Sparkline bottom padding.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklinePaddingBuilder.Left(System.Double)">
+            <summary>
+            To configure Sparkline left padding.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklinePaddingBuilder.Right(System.Double)">
+            <summary>
+            To configure Sparkline right padding.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklinePaddingBuilder.Top(System.Double)">
+            <summary>
+            To configure Sparkline top padding.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineRangeBandSettingBuilder.Color(System.String)">
+            <summary>
+            To configure sparkline rangeband color.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineRangeBandSettingBuilder.EndRange(System.Double)">
+            <summary>
+            To configure sparkline end range.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineRangeBandSettingBuilder.Opacity(System.Double)">
+            <summary>
+            To configure sparkline rangeband opacity.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineRangeBandSettingBuilder.StartRange(System.Double)">
+            <summary>
+            To configure sparkline start range.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineSparklineBorderBuilder.Color(System.String)">
+            <summary>
+            The color of the border that accepts value in hex and rgba as a valid CSS color string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineSparklineBorderBuilder.Width(System.Double)">
+            <summary>
+            The width of the border in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineSparklineDataLabelSettingsBuilder.Border(Syncfusion.EJ2.Charts.SparklineSparklineBorder)">
+            <summary>
+            To configure Sparkline dataLabel border color and width.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineSparklineDataLabelSettingsBuilder.EdgeLabelMode(Syncfusion.EJ2.Charts.EdgeLabelMode)">
+            <summary>
+            To change the edge dataLabel placement.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineSparklineDataLabelSettingsBuilder.Fill(System.String)">
+            <summary>
+            To configure the dataLabel fill color.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineSparklineDataLabelSettingsBuilder.Format(System.String)">
+            <summary>
+            To configure the dataLabel format the value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineSparklineDataLabelSettingsBuilder.Offset(Syncfusion.EJ2.Charts.SparklineLabelOffset)">
+            <summary>
+            To configure Sparkline dataLabel offset.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineSparklineDataLabelSettingsBuilder.Opacity(System.Double)">
+            <summary>
+            To configure the dataLabel opacity.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineSparklineDataLabelSettingsBuilder.TextStyle(Syncfusion.EJ2.Charts.SparklineSparklineFont)">
+            <summary>
+            To configure Sparkline dataLabel text styles.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineSparklineDataLabelSettingsBuilder.Visible(System.Object)">
+            <summary>
+            To toggle the dataLabel visibility.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineSparklineFontBuilder.Color(System.String)">
+            <summary>
+            Color for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineSparklineFontBuilder.FontFamily(System.String)">
+            <summary>
+            FontFamily for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineSparklineFontBuilder.FontStyle(System.String)">
+            <summary>
+            FontStyle for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineSparklineFontBuilder.FontWeight(System.String)">
+            <summary>
+            FontWeight for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineSparklineFontBuilder.Opacity(System.Double)">
+            <summary>
+            Opacity for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineSparklineFontBuilder.Size(System.String)">
+            <summary>
+            Font size for the text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineSparklineMarkerSettingsBuilder.Border(Syncfusion.EJ2.Charts.SparklineSparklineBorder)">
+            <summary>
+            To configure Sparkline marker border color and width.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineSparklineMarkerSettingsBuilder.Fill(System.String)">
+            <summary>
+            To configure the marker fill color.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineSparklineMarkerSettingsBuilder.Opacity(System.Double)">
+            <summary>
+            To configure the marker opacity.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineSparklineMarkerSettingsBuilder.Size(System.Double)">
+            <summary>
+            To configure the marker size.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineSparklineMarkerSettingsBuilder.Visible(System.Object)">
+            <summary>
+            To toggle the marker visibility.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineSparklineTooltipSettingsBuilder.Border(Syncfusion.EJ2.Charts.SparklineSparklineBorder)">
+            <summary>
+            To configure tooltip border color and width.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineSparklineTooltipSettingsBuilder.Fill(System.String)">
+            <summary>
+            To customize the tooltip fill color.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineSparklineTooltipSettingsBuilder.Format(System.String)">
+            <summary>
+            To customize the tooltip format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineSparklineTooltipSettingsBuilder.Template(System.String)">
+            <summary>
+            To customize the tooltip template.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineSparklineTooltipSettingsBuilder.TextStyle(Syncfusion.EJ2.Charts.SparklineSparklineFont)">
+            <summary>
+            To configure tooltip text styles.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineSparklineTooltipSettingsBuilder.TrackLineSettings(Syncfusion.EJ2.Charts.SparklineTrackLineSettings)">
+            <summary>
+            To configure the tracker line options.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineSparklineTooltipSettingsBuilder.Visible(System.Boolean)">
+            <summary>
+            Toggle the tooltip visibility.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineTooltipSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineTooltipSettings.Border">
+            <summary>
+            To configure tooltip border color and width.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineTooltipSettings.Fill">
+            <summary>
+            To customize the tooltip fill color.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineTooltipSettings.Format">
+            <summary>
+            To customize the tooltip format.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineTooltipSettings.Template">
+            <summary>
+            To customize the tooltip template.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineTooltipSettings.TextStyle">
+            <summary>
+            To configure tooltip text styles.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineTooltipSettings.TrackLineSettings">
+            <summary>
+            To configure the tracker line options.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineTooltipSettings.Visible">
+            <summary>
+            Toggle the tooltip visibility.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineTooltipSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineSparklineTooltipSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineTrackLineSettingsBuilder.Color(System.String)">
+            <summary>
+            To config the tracker line color.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineTrackLineSettingsBuilder.Visible(System.Boolean)">
+            <summary>
+            Toggle the tracker line visibility.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Charts.SparklineTrackLineSettingsBuilder.Width(System.Double)">
+            <summary>
+            To config the tracker line width.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineTrackLineSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineTrackLineSettings.Color">
+            <summary>
+            To config the tracker line color.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineTrackLineSettings.Visible">
+            <summary>
+            Toggle the tracker line visibility.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineTrackLineSettings.Width">
+            <summary>
+            To config the tracker line width.
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineTrackLineSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Charts.SparklineTrackLineSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="T:Syncfusion.EJ2.Sparkline.SparklineTheme">
+            <summary>
+            Defines Theme of the sparkline. They are
+             Material - Render a sparkline with Material theme.
+             Fabric - Render a sparkline with Fabric theme
+             Bootstrap - Render a sparkline with Bootstrap theme
+             HighContrast - Render a sparkline with HighContrast theme
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Sparkline.SparklineType">
+            <summary>
+            Specifies the sparkline types.
+            `Line`, `Column`, `WinLoss`, `Pie` and `Area`.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Sparkline.ValueType">
+            <summary>
+            Specifies the sparkline data value types.
+            `Numeric`, `Category` and `DateTime`.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.EJ2">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Sparkline(System.String)">
+            <summary>
+             Sparkline Component 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Sparkline(System.String,Syncfusion.EJ2.Charts.Sparkline)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Sparkline(System.String,Syncfusion.EJ2.Charts.Sparkline,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+    </members>
+</doc>
