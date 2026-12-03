@@ -1,0 +1,26 @@
+{
+  "Smart AI Solutions": [
+   "Maps"
+  ],
+  "Data Visualization": [
+    "Chart",
+    "Chart 3D",
+    "Circular 3D",
+    "Stock Chart",
+    "Arc Gauge",
+    "Circular Gauge",
+    "HeatMap Chart",
+    "Linear Gauge",
+    "Maps",
+    "Range Selector",
+    "Smith Chart",
+    "Barcode",
+    "Sparkline Charts",
+    "TreeMap",
+    "Bullet Chart",
+    "Sankey"
+  ],
+  "Layout": [
+    "Dashboard Layout"
+  ]
+}

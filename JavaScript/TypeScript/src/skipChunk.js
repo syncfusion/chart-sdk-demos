@@ -1,0 +1,1 @@
+window.sampleSkip = ["ai-maps","arc-gauge","barcode","bullet-chart","chart","circular-3d-chart","circular-gauge","dashboard-layout","heatmap-chart","images","linear-gauge","maps","range-navigator","sankey","smith-chart","sparkline","stock-chart","three-dimension-chart","treemap"]

@@ -1,0 +1,95 @@
+import { createRoot } from 'react-dom/client';
+/**
+ * Sample for RangeColumn series
+ */
+import * as React from "react";
+import * as ReactDOM from "react-dom";
+import {
+    ChartComponent, SeriesCollectionDirective, SeriesDirective, Inject,
+    ColumnSeries, Category, Highlight, DataLabel, Tooltip, ILoadedEventArgs, Legend, ChartTheme, RangeColorSettingsDirective, RangeColorSettingDirective
+} from '@syncfusion/ej2-react-charts';
+import { SampleBase } from './sample-base';
+import { Browser, EmitType } from '@syncfusion/ej2-base';
+
+export let data: any[] = [
+    { x: "Jan", y: 6.96 },
+    { x: "Feb", y: 8.9 },
+    { x: "Mar", y: 12 },
+    { x: "Apr", y: 17.5 },
+    { x: "May", y: 22.1 },
+    { x: "June", y: 25 },
+    { x: "July", y: 29.4 },
+    { x: "Aug", y: 29.6 },
+    { x: "Sep", y: 25.8 },
+    { x: "Oct", y: 21.1 },
+    { x: "Nov", y: 15.5 },
+    { x: "Dec", y: 9.9 }
+];
+
+export const color1 = ['#F9D422'];
+export const color2 = ['#F28F3F'];
+export const color3 = ['#E94F53'];
+
+const SAMPLE_CSS = `
+    .control-fluid {
+		padding: 0px !important;
+	}`;
+export class RangeColorMapping extends SampleBase<{}, {}> {
+
+    render() {
+        return (
+            <div className='control-pane'>
+                <style>
+                    {SAMPLE_CSS}
+                </style>
+                <div className='control-section'>
+                    <ChartComponent id='charts' style={{ textAlign: "center" }}
+                        highlightMode='Point'
+                        highlightPattern='DiagonalForward'
+                        primaryXAxis={{ valueType: 'Category', majorGridLines: { width: 0 } }}
+
+                        primaryYAxis={{ lineStyle: { width: 0 },
+                        majorTickLines: { width: 0 },
+                        minorTickLines: { width: 0 },
+                        labelFormat: '{value}°C'}}
+
+                        title= "USA CLIMATE - WEATHER BY MONTH" loaded={this.onChartLoad.bind(this)}
+                        load={this.load.bind(this)}
+                        chartArea={{ border: { width: 0 } }}
+                        width={Browser.isDevice ? '100%' : '75%'}
+                        legendSettings= {{
+                            mode: 'Range',
+							visible: true,
+							toggleVisibility: false
+                        }}>
+                        <Inject services={[ColumnSeries, Highlight, DataLabel, Tooltip, Category, Legend]} />
+                        <SeriesCollectionDirective>
+                            <SeriesDirective dataSource={data} name='USA' xName='x' yName='y' type= 'Column' 
+                                animation= {{ enable: false }} cornerRadius={ {
+                                    topLeft: 10, topRight: 10}} marker={{ dataLabel: { visible: true, position: "Outer" }}}>
+                            </SeriesDirective>
+                        </SeriesCollectionDirective>
+                        <RangeColorSettingsDirective>
+                            <RangeColorSettingDirective label="1°C to 10°C" start={1} end={10} colors={color1}></RangeColorSettingDirective>
+                            <RangeColorSettingDirective label="11°C to 20°C" start={11} end={20} colors={color2}></RangeColorSettingDirective>
+                            <RangeColorSettingDirective label="21°C to 30°C" start={21} end={30} colors={color3}></RangeColorSettingDirective>
+                        </RangeColorSettingsDirective>
+                    </ChartComponent>
+                </div>
+            </div>
+        )
+    }
+    public onChartLoad(args: ILoadedEventArgs): void {
+        let chart: Element = document.getElementById('charts');
+        chart.setAttribute('title', '');
+    };
+        
+    public load(args: ILoadedEventArgs): void {
+        let selectedTheme: string = location.hash.split('/')[1];
+        selectedTheme = selectedTheme ? selectedTheme : 'Fluent2';
+        args.chart.theme = (selectedTheme.charAt(0).toUpperCase() + selectedTheme.slice(1)).replace(/-dark/i, "Dark").replace(/contrast/i,'Contrast').replace(/-highContrast/i, 'HighContrast') as ChartTheme;
+    };
+     
+}
+const root = createRoot(document.getElementById('sample') as Element);
+root.render(<RangeColorMapping />);

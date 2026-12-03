@@ -1,0 +1,1835 @@
+<?xml version="1.0" encoding="UTF-8"?>
+ 
+  <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/arc-gauge/customer-satisfaction-score/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/arc-gauge/default/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/arc-gauge/key-performance-indicator/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/arc-gauge/patterns/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/barcode/codabar/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/barcode/code128/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/barcode/code128A/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/barcode/code128B/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/barcode/code128C/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/barcode/code32/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/barcode/code39/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/barcode/code39Extd/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/barcode/code93/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/barcode/codedatamatrix/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/barcode/datamatrix/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/barcode/default-functionality/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/barcode/ean13/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/barcode/ean8/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/barcode/qrcode/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/barcode/upca/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/barcode/upce/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/bullet-chart/bar-customization/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/bullet-chart/bullet-legend/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/bullet-chart/customization/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/bullet-chart/default/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/bullet-chart/multiple-data/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/bullet-chart/orientation/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/bullet-chart/right-to-left/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/bullet-chart/tooltip/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/accumulation-distribution-indicator/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/accumulation-legend-template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/area-empty/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/area-negative/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/area-segments/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/area/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/average-true-range-indicator/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/axes-crossing/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/axis-label-template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/bar-with-gradient/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/bar/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/bollinger/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/box-and-whisker/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/bubble/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/candle-stick/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/category/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/chart-legend-template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/chart-performance/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/click-add-point/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/column-drilldown/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/column-placement/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/column/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/cross-hair/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/custom-animation/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/cylindrical-column/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/dashed-line/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/data-editing/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/data-label-template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/date-time-category/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/date-time/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/default-pie/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/donut-with-gradient/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/donut/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/drill-down-pie/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/empty-point/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/error-bar/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/exponential-moving-average-indicator/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/export/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/funnel/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/grouped-column/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/grouping/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/hilo-open-close/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/hilo/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/histogram/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/horizontal-waterfall/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/indexed/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/inversed/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/keyboard/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/lazy-loading/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/line-multi-color/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/line-segments/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/line/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/live-data-sorting/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/live-stock-data/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/live-update/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/local-data/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/logarithmic-scale/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/marker-chart/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/momentum/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/moving-average-convergence-divergence-indicator/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/multi-axis-combination/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/multi-level-label/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/multi-series-chart/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/multiple-axis/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/negative-stack/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/nested-donut/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/no-data-template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/numeric/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/over-view-columntemplate/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/over-view-pietemplate/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/over-view-splinetemplate/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/over-view/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/pagination/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/pareto/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/pie-annotation/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/pie-empty-point/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/pie-legend/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/pie-radius/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/pie-with-patterns/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/polar-area/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/polar-column/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/polar-line/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/polar-range-column/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/polar-scatter/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/polar-spline/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/polar-stacking-area/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/polar-stacking-column/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/print/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/pyramid/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/range-area/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/range-bar/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/range-color-mapping/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/range-column/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/range-selection/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/range-step-area/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/relative-strength-index-indicator/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/remote-data/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/rounded-column/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/rounded-corner/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/rtl/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/scatter-plot/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/selection/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/semi-pie/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/series-animation/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/simple-moving-average-indicator/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/smart-axis-labels/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/smart-labels/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/sorting/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/spline-area/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/spline-inversed/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/spline-range-area/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/spline/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/stacked-area-100/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/stacked-area/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/stacked-bar-100/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/stacked-bar/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/stacked-column-100/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/stacked-column/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/stacked-line-100/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/stacked-line/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/stacked-smart-labels/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/stacked-step-area/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/step-area/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/step-line/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/step-without-riser/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/stochastic/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/strip-line-recurrence/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/strip-line/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/synchronized-chart/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/tooltip-temp/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/tooltip-template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/trackball/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/trend-lines/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/triangular-moving-average-indicator/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/update-data-source/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/update-spline/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/vertical/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/waterfall/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/chart/zooming/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-3d-chart/donut/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-3d-chart/pie-legend/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-3d-chart/pie-radius/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-3d-chart/pie/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-3d-chart/selection/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-gauge/apple-watch-rings/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-gauge/arc-gauge/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-gauge/axis-background/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-gauge/clock/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-gauge/compass/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-gauge/custom-labels/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-gauge/data-sample/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-gauge/default-functionalities/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-gauge/direction-compass/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-gauge/image-pointer/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-gauge/legend/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-gauge/multiple-axes/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-gauge/multiple-ranges/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-gauge/pointer-ranges-drag/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-gauge/pointer-types/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-gauge/pointer/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-gauge/print-export/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-gauge/radial-slider/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-gauge/range-color-for-axis/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-gauge/range-customization/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-gauge/semi-circular-gauge/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-gauge/sleep-tracker/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-gauge/speedometer/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-gauge/text-pointer/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-gauge/ticks-and-labels/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-gauge/tooltip/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/circular-gauge/user-interaction/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/dashboard-layout/activeVisitors/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/dashboard-layout/api/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/dashboard-layout/default/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/dashboard-layout/dynamic/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/dashboard-layout/linetemplate/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/dashboard-layout/map/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/dashboard-layout/pietemplate/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/dashboard-layout/predefinedlayouts/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/dashboard-layout/seodashboard/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/dashboard-layout/splinetemplate/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/dashboard-layout/useage/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/heatmap/bubble-types/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/heatmap/calendar-heatmap/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/heatmap/cell-selection/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/heatmap/cell/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/heatmap/color-and-size-attributes/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/heatmap/color-range/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/heatmap/default-functionalities/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/heatmap/empty-points/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/heatmap/inversed-axis/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/heatmap/json-cell/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/heatmap/json-row/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/heatmap/label-template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/heatmap/large-data/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/heatmap/legend-placement/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/heatmap/multi-level-labels/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/heatmap/opposed-axis/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/heatmap/palette-mode/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/heatmap/rendering-mode/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/heatmap/row/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/heatmap/tooltip-template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/linear-gauge/bar-pointer/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/linear-gauge/battery-indicator/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/linear-gauge/container/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/linear-gauge/custom-pointer/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/linear-gauge/default-functionalities/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/linear-gauge/labels/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/linear-gauge/marker-pointer/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/linear-gauge/print-export/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/linear-gauge/progress-bar/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/linear-gauge/range/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/linear-gauge/slider/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/linear-gauge/step-progress-bar/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/linear-gauge/steps-counter/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/linear-gauge/thermometer/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/linear-gauge/ticks/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/linear-gauge/tooltip/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/linear-gauge/track/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/linear-gauge/volume-settings/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/annotation-temp1/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/annotation-temp2/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/annotation/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/bubble/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/color-mapping/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/curved-lines/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/cyber-attack-map/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/data-label/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/default/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/drilldown/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/dynamic-marker/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/earthquake-temp/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/earthquake/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/export/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/heatmap/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/highlighted-region/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/legend/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/map-with-slider/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/marker-cluster/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/marker-template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/marker/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/multilayer/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/navigation-line/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/osm-with-legend/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/osm-with-marker-clustering/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/osm-with-navigation-lines/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/osm-with-sublayers/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/osm/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/pie/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/polygon/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/print/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/programmatic-zoom/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/projection/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/sales-map/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/seat-selection/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/selection/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/tooltip/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/maps/zooming/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/range-navigator/date-time/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/range-navigator/default/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/range-navigator/double/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/range-navigator/empty-data/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/range-navigator/export/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/range-navigator/filter/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/range-navigator/light-weight/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/range-navigator/logarithmic/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/range-navigator/multilevel/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/range-navigator/period-selector/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/range-navigator/right-to-left/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/sankey/default/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/sankey/orientation/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/sankey/print-export/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/smith-chart/custom/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/smith-chart/default/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/smith-chart/print-export/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/sparkline/axis-types/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/sparkline/column-template-one/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/sparkline/column-template-two/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/sparkline/customization/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/sparkline/default/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/sparkline/live-update/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/sparkline/range-band/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/sparkline/series-types/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/sparkline/spark-grid-one/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/sparkline/spark-grid-three/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/sparkline/spark-grid-two/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/sparkline/spark-grid/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/stock-chart/area/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/stock-chart/binance-live-market-chart/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/stock-chart/datetime-category/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/stock-chart/default/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/stock-chart/disabled-navigator/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/stock-chart/disabled-period/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/stock-chart/inversed-area/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/stock-chart/live-candlestick-chart/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/stock-chart/live/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/stock-chart/multi-pane/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/stock-chart/multiple-series/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/stock-chart/ohlc/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/stock-chart/period-customization/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/stock-chart/plot-line/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/stock-chart/spline-area/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/stock-chart/spline/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/stock-chart/stock-events/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/stock-chart/strip-line/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/three-dimension-chart/back-to-back-column/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/three-dimension-chart/bar/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/three-dimension-chart/column/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/three-dimension-chart/cylinder/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/three-dimension-chart/empty-point/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/three-dimension-chart/stacked-bar-100/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/three-dimension-chart/stacked-bar/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/three-dimension-chart/stacked-column-100/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/three-dimension-chart/stacked-column/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/ThreeDimensionChart/back-to-back-column/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/ThreeDimensionChart/bar/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/ThreeDimensionChart/column/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/ThreeDimensionChart/cylinder/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/ThreeDimensionChart/empty-point/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/ThreeDimensionChart/stacked-bar-100/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/ThreeDimensionChart/stacked-bar/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/ThreeDimensionChart/stacked-column-100/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/ThreeDimensionChart/stacked-column/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/treemap/color-mapping/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/treemap/customization-temp/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/treemap/customization/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/treemap/default/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/treemap/drilldown/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/treemap/election/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/treemap/label/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/treemap/layout/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/treemap/pie-temp/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/treemap/pie/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/treemap/print/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/treemap/rtl/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/treemap/selection/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/treemap/tooltip/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+  </urlset>

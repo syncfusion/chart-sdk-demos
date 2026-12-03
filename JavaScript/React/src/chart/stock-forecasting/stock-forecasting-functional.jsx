@@ -1,0 +1,293 @@
+import * as React from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { ChartComponent, SeriesCollectionDirective, SeriesDirective, Inject, DateTime, LineSeries, CandleSeries, HiloOpenCloseSeries, Legend, Tooltip, StripLine } from '@syncfusion/ej2-react-charts';
+import { ButtonComponent } from '@syncfusion/ej2-react-buttons';
+import { DropDownListComponent } from '@syncfusion/ej2-react-dropdowns';
+import { DropDownButtonComponent } from '@syncfusion/ej2-react-splitbuttons';
+import { fetchAI } from './model/ai-input';
+import { executeChartAction } from './model/chartAction';
+import './stock-forecasting.css';
+const titleVal = 'Stock Forecasting';
+const subTitleVal = 'AI-powered candlestick/OHLC forecasting (35 days)';
+const defaultInfo = {
+    MSFT: { text: 'Microsoft Crp', close: 138.35, change: -2.0, percentChange: -0.22 },
+    GOOG: { text: 'Alphabet Inc', close: 152.83, change: -2.0, percentChange: -0.22 },
+    AMZN: { text: 'Amazon Inc', close: 222.27, change: -2.0, percentChange: -0.22 },
+    TSLA: { text: 'Tesla Inc', close: 201.73, change: -2.0, percentChange: -0.22 }
+};
+const seriesOptions = ['Candle', 'Line', 'HiloOpenClose'];
+const AiStockChart = () => {
+    const chartRef = useRef(null);
+    const baseDataLengthRef = useRef(0);
+    const [chartData, setChartData] = useState([]);
+    const [isLoading, setIsLoading] = useState(false);
+    const [selectedSymbol, setSelectedSymbol] = useState('MSFT');
+    const [selectedRange, setSelectedRange] = useState(3);
+    const [selectedSeriesType, setSelectedSeriesType] = useState('Candle');
+    const [primaryXAxis, setPrimaryXAxis] = useState({
+        valueType: 'DateTime',
+        edgeLabelPlacement: 'Shift',
+        labelFormat: 'MMM d',
+        majorGridLines: { width: 0 },
+        stripLines: []
+    });
+    const primaryYAxis = useMemo(() => ({ title: 'Price (USD)', labelFormat: 'n0', rangePadding: 'None' }), []);
+    const legendSettings = useMemo(() => ({ visible: false }), []);
+    const chartArea = useMemo(() => ({ border: { width: 0 } }), []);
+    const tooltip = useMemo(() => ({ enable: true, shared: true, header: '' }), []);
+    const symbols = [
+        { text: 'MSFT', iconCss: 'e-logo-msft', id: 'MSFT' },
+        { text: 'GOOG', iconCss: 'e-logo-goog', id: 'GOOG' },
+        { text: 'AMZN', iconCss: 'e-logo-amzn', id: 'AMZN' },
+        { text: 'TSLA', iconCss: 'e-logo-tsla', id: 'TSLA' }
+    ];
+    useEffect(() => {
+        // ngOnInit equivalent
+        loadChartData(selectedSymbol, selectedRange);
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, []);
+    const getSelectedIconClass = () => {
+        switch (selectedSymbol) {
+            case 'MSFT': return 'e-logo-msft';
+            case 'GOOG': return 'e-logo-goog';
+            case 'AMZN': return 'e-logo-amzn';
+            case 'TSLA': return 'e-logo-tsla';
+            default: return 'default-icon';
+        }
+    };
+    const onStockItemSelected = (args) => {
+        const id = args.item.id || args.item.text || 'MSFT';
+        setSelectedSymbol(id);
+        loadChartData(id, selectedRange);
+    };
+    const onSeriesChanged = (e) => {
+        setSelectedSeriesType((e?.value || e?.itemData));
+    };
+    const filterDataByMonths = (months) => {
+        setSelectedRange(months);
+        loadChartData(selectedSymbol, months);
+    };
+    const showSpinnerById = (id) => {
+        const el = document.getElementById(id);
+        if (el)
+            el.classList.add('visible');
+    };
+    const hideSpinnerById = (id) => {
+        const el = document.getElementById(id);
+        if (el)
+            el.classList.remove('visible');
+    };
+    const filterByMonths = (all, months) => {
+        if (!all.length)
+            return [];
+        const latest = all.reduce((a, b) => (new Date(a.date) > new Date(b.date) ? a : b));
+        const cutoff = new Date(latest.date);
+        cutoff.setMonth(cutoff.getMonth() - months + 1);
+        return all
+            .filter((p) => new Date(p.date) >= cutoff)
+            .sort((a, b) => +new Date(a.date) - +new Date(b.date));
+    };
+    const loadChartData = async (symbol, months) => {
+        setIsLoading(true);
+        try {
+            const url = `https://cdn.syncfusion.com/blazor/data/chart/${symbol.toLowerCase()}-data.json`;
+            const res = await fetch(url);
+            const raw = await res.json();
+            const all = (raw ?? []).map((r) => ({
+                date: new Date(r.Date ?? r.date),
+                high: +(r.High ?? r.high),
+                low: +(r.Low ?? r.low),
+                open: +(r.Open ?? r.open),
+                close: +(r.Close ?? r.close)
+            }));
+            const filtered = filterByMonths(all, months);
+            setChartData(filtered);
+            baseDataLengthRef.current = filtered.length;
+            setPrimaryXAxis((prev) => ({ ...prev, stripLines: [] }));
+        }
+        catch (err) {
+            console.error('Failed to load chart data', err);
+            setChartData([]);
+            baseDataLengthRef.current = 0;
+            setPrimaryXAxis((prev) => ({ ...prev, stripLines: [] }));
+        }
+        finally {
+            setIsLoading(false);
+        }
+    };
+    const showForecastStripLine = (current) => {
+        const baseLen = baseDataLengthRef.current;
+        if (!current?.length || current.length <= baseLen) {
+            setPrimaryXAxis((prev) => ({ ...prev, stripLines: [] }));
+            return;
+        }
+        const start = current[baseLen].date;
+        const end = current[current.length - 1].date;
+        setPrimaryXAxis((prev) => ({
+            ...prev,
+            stripLines: [
+                {
+                    start,
+                    end,
+                    visible: true,
+                    color: '#E0E0E0',
+                    opacity: 0.5,
+                    zIndex: 'Behind'
+                }
+            ]
+        }));
+    };
+    const generatePrompt = (lastN) => {
+        const lastDate = lastN[lastN.length - 1]?.date || new Date();
+        const startDate = new Date(lastDate);
+        startDate.setDate(startDate.getDate() + 1);
+        let prompt = `Generate 35 realistic financial data points suitable for candlestick, OHLC, and line charts in ':' format.
+Use the following format: yyyy-MM-dd: High: Low: Open: Close
+Start from ${startDate.toISOString().slice(0, 10)} and increment by 1 day for each row.
+`;
+        for (const d of lastN) {
+            const iso = new Date(d.date).toISOString().slice(0, 10);
+            prompt += `${iso}: ${d.high}, ${d.low}, ${d.open}, ${d.close}\n`;
+        }
+        prompt += `
+### STRICT OUTPUT REQUIREMENTS ###
+- Generate EXACTLY 35 rows.
+- Format: yyyy-MM-dd:High:Low:Open:Close
+- Mix upward/downward trends; no missing/duplicate dates; no extra text.
+- Values must be realistic and follow stock behavior.
+`;
+        return prompt;
+    };
+    const getChartStateSnapshot = () => ({
+        primaryXAxis,
+        primaryYAxis,
+        legendSettings,
+        chartArea,
+        series: [
+            {
+                type: selectedSeriesType,
+                xName: 'date',
+                yName: 'close',
+                high: 'high',
+                low: 'low',
+                open: 'open',
+                close: 'close'
+            }
+        ],
+        title: titleVal,
+        subTitle: subTitleVal,
+        selectedSymbol,
+        selectedRange
+    });
+    const processForecast = async () => {
+        if (!chartRef.current)
+            return;
+        showSpinnerById('chartSpinner');
+        try {
+            const beforeLen = chartData.length;
+            const last10 = chartData.slice(Math.max(0, chartData.length - 10));
+            const prompt = generatePrompt(last10);
+            const chartHandle = chartRef.current;
+            const proxiedChart = (chartHandle && typeof chartHandle.setProperties === 'function')
+                ? chartHandle
+                : (chartHandle?.chart ?? chartHandle);
+            const aiDelta = await fetchAI(prompt, proxiedChart, getChartStateSnapshot(), chartData);
+            executeChartAction(aiDelta, proxiedChart);
+            const newData = aiDelta?.props?.series?.[0]?.dataSource;
+            if (newData && newData.length > 0) {
+                setChartData(newData);
+                if (newData.length >= beforeLen) {
+                    baseDataLengthRef.current = beforeLen;
+                }
+                showForecastStripLine(newData);
+            }
+        }
+        finally {
+            hideSpinnerById('chartSpinner');
+        }
+    };
+    // For parity with Angular getDefaultInfo lookup (silently used; Angular template doesn't render info panel)
+    void defaultInfo[selectedSymbol];
+    return (<div className='control-pane'>
+        <div className='control-section'>
+          <div className="left-panel">
+            <div className="symbol-row">
+              <DropDownButtonComponent content={selectedSymbol} items={symbols} iconCss={getSelectedIconClass()} select={(e) => onStockItemSelected(e)} cssClass="e-primary"/>
+            </div>
+
+            <div className="button-and-chart-controls">
+              <div className="left-buttons">
+                <div className="e-btn-group">
+                  <ButtonComponent onClick={() => filterDataByMonths(3)}>3 Month</ButtonComponent>
+                  <ButtonComponent onClick={() => filterDataByMonths(6)}>6 Month</ButtonComponent>
+                  <ButtonComponent onClick={() => filterDataByMonths(12)}>1 Year</ButtonComponent>
+                </div>
+              </div>
+
+              <div className="chart-controls">
+                <DropDownListComponent dataSource={seriesOptions} placeholder="Select Chart Type" value={selectedSeriesType} change={(e) => onSeriesChanged(e)} width="150px" cssClass="ddl-range"/>
+                <ButtonComponent isPrimary={true} cssClass="chart-action-button" onClick={() => processForecast()} iconCss="e-icons e-ai-chat"/>
+              </div>
+            </div>
+
+            <div style={{ position: 'relative' }}>
+              <ChartComponent ref={chartRef} id="stock-chart" title={titleVal} subTitle={subTitleVal} primaryXAxis={primaryXAxis} primaryYAxis={primaryYAxis} legendSettings={legendSettings} tooltip={tooltip} height="520" chartArea={chartArea}>
+                <Inject services={[
+            DateTime,
+            LineSeries,
+            CandleSeries,
+            HiloOpenCloseSeries,
+            Legend,
+            Tooltip,
+            StripLine
+        ]}/>
+                <SeriesCollectionDirective>
+                  <SeriesDirective dataSource={chartData} type={selectedSeriesType} xName="date" yName="close" high="high" low="low" open="open" close="close" name="Price"/>
+                </SeriesCollectionDirective>
+              </ChartComponent>
+
+              <div id="chartSpinner" className={`chart-spinner-overlay${isLoading ? ' visible' : ''}`}>
+                <div className="loader"/>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+        <div id="action-description">
+            <p>
+              This sample demonstrates AI-powered stock price forecasting for a
+              configurable symbol (MSFT, GOOG, AMZN, or TSLA) and time range
+              (3 / 6 / 9 / 12 months). Pick a symbol and series type, then click
+              <strong>AI Forecast</strong> to ask the AI service to project the
+              next 35 trading days of OHLC data.
+            </p>
+          </div>
+          <div id="description">
+            <p>
+              The chart visualises daily OHLC (open / high / low / close) data
+              fetched from the Syncfusion CDN. The <strong>AI Forecast</strong>
+              action sends the most recent 10 trading days to the AI service,
+              which returns a delta payload describing the projected candlesticks
+              and the strip line that separates observed data from the forecast.
+            </p>
+            <p>
+              The series can be toggled between
+              <strong>Candle</strong>, <strong>Line</strong>, and
+              <strong>HiloOpenClose</strong> rendering, and the chart re-renders
+              in place without losing its scroll / zoom state.
+            </p>
+            <p>
+              <strong>Injecting Module</strong>
+            </p>
+            <p>
+              To render OHLC / candlestick series, inject
+              <code>CandleSeries</code> and <code>HiloOpenCloseSeries</code>
+              alongside <code>LineSeries</code>, <code>DateTime</code>,
+              <code>Legend</code>, <code>Tooltip</code>, and
+              <code>StripLine</code> into <code>services</code>.
+            </p>
+          </div>
+    </div>);
+};
+export default AiStockChart;
+export { AiStockChart, titleVal, subTitleVal, defaultInfo, seriesOptions };
