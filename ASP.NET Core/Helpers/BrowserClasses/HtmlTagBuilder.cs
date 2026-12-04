@@ -1,5 +1,4 @@
-﻿// Copyright (c) Microsoft Open Technologies, Inc. All rights reserved.
-#if !(SyncfusionDNX5_0)
+﻿#if !(SyncfusionDNX5_0)
 using System.Web;
 #else
 using Microsoft.AspNetCore.Html;
