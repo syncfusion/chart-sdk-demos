@@ -55,8 +55,8 @@ This repository contains demo projects for the Syncfusion Chart SDK. The demos c
 |---|---|---|
 | React | [`JavaScript/React/chart`](JavaScript/React/chart) | [Getting started](https://help.syncfusion.com/chart-sdk/react/chart/getting-started) |
 | Angular | [`JavaScript/Angular/chart`](JavaScript/Angular/chart) | [Getting started](https://help.syncfusion.com/chart-sdk/angular/chart/getting-started) |
-| Blazor | [`Blazor/Common/Pages/Charts/Chart`](Blazor/Common/Pages/Charts/Chart) | [Getting started](https://help.syncfusion.com/chart-sdk/blazor/chart/getting-started) |
-| JavaScript | [`JavaScript/JavaScript/chart`](JavaScript/JavaScript/chart) | [Getting started](https://help.syncfusion.com/chart-sdk/javascript/chart/getting-started) |
+| Blazor | [`Blazor/Common/Pages/Charts/Chart`](Blazor/Common/Pages/Charts/Chart) | [Getting started](https://help.syncfusion.com/chart-sdk/blazor/charts/getting-started-with-web-app) |
+| JavaScript | [`JavaScript/JavaScript/chart`](JavaScript/JavaScript/chart) | [Getting started](https://help.syncfusion.com/chart-sdk/javascript/charts/es5-getting-started) |
 | TypeScript | [`JavaScript/TypeScript/chart`](JavaScript/TypeScript/chart) | [Getting started](https://help.syncfusion.com/chart-sdk/typescript/chart/getting-started) |
 | Vue | [`JavaScript/Vue/chart`](JavaScript/Vue/chart) | [Getting started](https://help.syncfusion.com/chart-sdk/vue/chart/getting-started) |
 | ASP.NET Core | [`ASP.NET Core/Pages/Chart`](ASP.NET%20Core/Pages/Chart) | [Getting started](https://help.syncfusion.com/chart-sdk/asp-net-core/chart/getting-started) |
@@ -71,9 +71,9 @@ This repository contains demo projects for the Syncfusion Chart SDK. The demos c
 
 | Platform | Sample folder | User guide |
 |---|---|---|
-| React | [`JavaScript/React/circular-3d-chart`](JavaScript/React/circular-3d-chart), [`JavaScript/React/three-dimension-circular-chart`](JavaScript/React/three-dimension-circular-chart) | [Getting started](https://help.syncfusion.com/chart-sdk/react/circular-3d-chart/getting-started) |
-| Angular | [`JavaScript/Angular/three-dimension-circular-chart`](JavaScript/Angular/three-dimension-circular-chart) | [Getting started](https://help.syncfusion.com/chart-sdk/angular/circular-3d-chart/getting-started) |
-| JavaScript | [`JavaScript/JavaScript/circular-3d-chart`](JavaScript/JavaScript/circular-3d-chart) | [Getting started](https://help.syncfusion.com/chart-sdk/javascript/circular-3d-chart/getting-started) |
+| React | [`JavaScript/React/circular-3d-chart`](JavaScript/React/circular-3d-chart), [`JavaScript/React/three-dimension-circular-chart`](JavaScript/React/three-dimension-circular-chart) | [Getting started](https://help.syncfusion.com/chart-sdk/react/3d-circular-charts/getting-started) |
+| Angular | [`JavaScript/Angular/three-dimension-circular-chart`](JavaScript/Angular/three-dimension-circular-chart) | [Getting started](https://help.syncfusion.com/chart-sdk/angular/3d-circular-charts/getting-started) |
+| JavaScript | [`JavaScript/JavaScript/circular-3d-chart`](JavaScript/JavaScript/circular-3d-chart) | [Getting started](https://help.syncfusion.com/chart-sdk/javascript/3d-circular-charts/es5-getting-started) |
 | TypeScript | [`JavaScript/TypeScript/circular-3d-chart`](JavaScript/TypeScript/circular-3d-chart) | [Getting started](https://help.syncfusion.com/chart-sdk/typescript/circular-3d-chart/getting-started) |
 | Vue | [`JavaScript/Vue/circular-3d-chart`](JavaScript/Vue/circular-3d-chart) | [Getting started](https://help.syncfusion.com/chart-sdk/vue/circular-3d-chart/getting-started) |
 | ASP.NET Core | [`ASP.NET Core/Pages/CircularChart3D`](ASP.NET%20Core/Pages/CircularChart3D) | [Getting started](https://help.syncfusion.com/chart-sdk/asp-net-core/circular-3d-chart/getting-started) |
