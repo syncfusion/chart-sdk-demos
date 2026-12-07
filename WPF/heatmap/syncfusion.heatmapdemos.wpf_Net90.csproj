@@ -56,9 +56,7 @@
     <ProjectReference Include="syncfusion.heatmapdemos.wpf_lib_Net90.csproj">
       <Name>syncfusion.heatmapdemos.wpf_lib</Name>
     </ProjectReference>
-    <Reference Include="Syncfusion.SfHeatMap.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfHeatMap.WPF.dll</HintPath>
-    </Reference>
+    <PackageReference Include="Syncfusion.SfHeatMap.WPF" Version="*" />
   </ItemGroup>
   <Import Project="..\common\demos.common.props"></Import>
   <Import Project="..\targets\MultiTargeting_Net90.targets" />

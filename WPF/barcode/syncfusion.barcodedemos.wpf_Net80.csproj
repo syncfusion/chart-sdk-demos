@@ -23,9 +23,7 @@
     <Reference Include="PresentationFramework" />
   </ItemGroup>
   <ItemGroup>
-    <Reference Include="Syncfusion.SfBarcode.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfBarcode.WPF.dll</HintPath>
-    </Reference>
+    <PackageReference Include="Syncfusion.SfBarcode.WPF" Version="*" />
     <PackageReference Include="Microsoft.Xaml.Behaviors.Wpf" Version="1.1.19" />
   </ItemGroup>
   <ItemGroup>

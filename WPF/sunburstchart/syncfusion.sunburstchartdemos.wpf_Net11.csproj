@@ -22,9 +22,7 @@
     </ProjectReference>
   </ItemGroup>
   <ItemGroup>
-    <Reference Include="Syncfusion.SfSunburstChart.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfSunburstChart.WPF.dll</HintPath>
-    </Reference>
+    <PackageReference Include="Syncfusion.SfSunburstChart.WPF" Version="*" />
   </ItemGroup>
   <ItemGroup>
     <Compile Remove="Converter\ToolTipConverter.cs" />

@@ -14,101 +14,44 @@
     <Reference Include="Microsoft.CSharp" />
     <Reference Include="System.Data.DataSetExtensions" />
     <Reference Include="System.Net.Http" />
-    <Reference Include="Syncfusion.Chart.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Chart.WPF.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Olap.Base">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Olap.Base.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.OlapChart.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.OlapChart.WPF.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.OlapChartConverter.Wpf">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.OlapChartConverter.Wpf.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.OlapSampleUtils">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.OlapSampleUtils.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.OlapShared.Wpf">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.OlapShared.Wpf.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.OlapTools.Wpf">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.OlapTools.Wpf.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Gauge.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Gauge.WPF.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.OlapGauge.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.OlapGauge.WPF.dll</HintPath>
-    </Reference>
-  </ItemGroup>
-  <ItemGroup>
-    <Reference Include="Syncfusion.Data.Wpf">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Data.Wpf.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.SfGrid.Wpf">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfGrid.Wpf.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.SfGauge.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfGauge.WPF.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.SfTreeMap.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfTreeMap.WPF.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Chart.Base">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Chart.Base.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Compression.Base">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Compression.Base.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.DocIO.Base">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.DocIO.Base.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Linq.Base">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Linq.Base.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.XlsIO.Base">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.XlsIO.Base.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Markdown">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Markdown.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.SfMaps.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfMaps.WPF.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.SfBulletGraph.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfBulletGraph.WPF.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.SfSmithChart.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfSmithChart.WPF.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.SfChart.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfChart.WPF.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.OfficeChart.Base">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.OfficeChart.Base.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Pdf.Base">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Pdf.Base.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Tools.Wpf">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Tools.Wpf.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Shared.Wpf.Classic">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Shared.Wpf.Classic.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Tools.Wpf.Classic">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Tools.Wpf.Classic.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.SfSunburstChart.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfSunburstChart.WPF.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.SfBarcode.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfBarcode.WPF.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.SfHeatMap.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfHeatMap.WPF.dll</HintPath>
-    </Reference>
+    <PackageReference Include="Syncfusion.Olap.Base" Version="*" />
+    <PackageReference Include="Syncfusion.OlapChart.WPF" Version="*" />
+    <PackageReference Include="Syncfusion.ExportOlapChart.Wpf" Version="*" />
+    <PackageReference Include="Syncfusion.OlapSampleUtils" Version="*" />
+    <PackageReference Include="Syncfusion.OlapShared.Wpf" Version="*" />
+    <PackageReference Include="Syncfusion.OlapTools.Wpf" Version="*" />
+    <PackageReference Include="Syncfusion.Gauge.WPF" Version="*" />
+    <PackageReference Include="Syncfusion.OlapGauge.WPF" Version="*" />
+    <PackageReference Include="Syncfusion.Data.Wpf" Version="*" />
+    <PackageReference Include="Syncfusion.SfGrid.Wpf" Version="*" />
+    <PackageReference Include="Syncfusion.SfGridCommon.WPF" Version="*" />
+    <PackageReference Include="Syncfusion.DataGridExcelExport.Wpf" Version="*" />    
+    <PackageReference Include="Syncfusion.Grid.WPF" Version="*" />
+    <PackageReference Include="Syncfusion.GridCommon.WPF" Version="*" />
+    <PackageReference Include="Syncfusion.GridExcelExport.Wpf" Version="*" />
+    <PackageReference Include="Syncfusion.SfGauge.WPF" Version="*" /> 
+    <PackageReference Include="Syncfusion.SfTreeMap.WPF" Version="*" />
+    <PackageReference Include="Syncfusion.Compression.Base" Version="*" />
+    <PackageReference Include="Syncfusion.DocIO.Wpf" Version="*" />
+    <PackageReference Include="Syncfusion.Linq.Base" Version="*" />
+    <PackageReference Include="Syncfusion.XlsIO.Wpf" Version="*" />
+    <PackageReference Include="Syncfusion.Markdown" Version="*" />
+    <PackageReference Include="Syncfusion.SfMaps.WPF" Version="*" />
+    <PackageReference Include="Syncfusion.SfBulletGraph.WPF" Version="*" />
+    <PackageReference Include="Syncfusion.SfSmithChart.WPF" Version="*" />
+    <PackageReference Include="Syncfusion.SfChart.WPF" Version="*" />
+    <PackageReference Include="Syncfusion.OfficeChart.Base" Version="*" />
+    <PackageReference Include="Syncfusion.Pdf.Wpf" Version="*" />
+    <PackageReference Include="Syncfusion.Tools.WPF.Classic" Version="*" />
+    <PackageReference Include="Syncfusion.Shared.WPF.Classic" Version="*" />
+    <PackageReference Include="Syncfusion.Tools.WPF" Version="*" />
+    <PackageReference Include="Syncfusion.SfSunburstChart.WPF" Version="*" />
+    <PackageReference Include="Syncfusion.SfBarcode.WPF" Version="*" />
+    <PackageReference Include="Syncfusion.SfHeatMap.WPF" Version="*" />
+    <PackageReference Include="Syncfusion.SfChat.Wpf" Version="*" />
+    <PackageReference Include="Syncfusion.Telemetry" Version="*" />
+    <PackageReference Include="Syncfusion.Calculate.Base" Version="*" />    
+    <PackageReference Include="Syncfusion.PdfViewer.WPF" Version="*" />
     <PackageReference Include="MdXaml" Version="1.27.0" />
     <PackageReference Include="Azure.AI.OpenAI" Version="2.1.0" />
     <PackageReference Include="Microsoft.Extensions.AI.OpenAI" Version="10.3.0" />

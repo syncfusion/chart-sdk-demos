@@ -11,9 +11,7 @@
   <ItemGroup>
     <ProjectReference Include="../common/syncfusion.demoscommon.wpf_lib_Net10.csproj" />
     <ProjectReference Include="syncfusion.gaugedemos.wpf_lib_Net10.csproj" />
-    <Reference Include="Syncfusion.SfGauge.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfGauge.WPF.dll</HintPath>
-    </Reference>
+    <PackageReference Include="Syncfusion.SfGauge.WPF" Version="*" />
   </ItemGroup>
   <ItemGroup Condition=" '$(TargetFrameworkIdentifier)' == '.NETFRAMEWORK' ">
     <Reference Include="Microsoft.CSharp" />

@@ -10,9 +10,7 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="syncfusion.salesanalysis.wpf_lib_Net80.csproj" />
-    <Reference Include="Syncfusion.Telemetry">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Telemetry.dll</HintPath>
-    </Reference>
+    <PackageReference Include="Syncfusion.Telemetry" Version="*" />
   </ItemGroup>
   <ItemGroup>
     <Compile Remove="Views\*" />

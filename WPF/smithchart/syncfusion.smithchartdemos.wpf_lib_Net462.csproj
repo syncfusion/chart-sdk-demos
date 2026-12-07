@@ -10,9 +10,7 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="../common/syncfusion.demoscommon.wpf_lib_Net462.csproj" />
-    <Reference Include="Syncfusion.SfSmithChart.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfSmithChart.WPF.dll</HintPath>
-    </Reference>
+    <PackageReference Include="Syncfusion.SfSmithChart.WPF" Version="*" />
     <PackageReference Include="Microsoft.Xaml.Behaviors.Wpf" Version="1.1.19" />
   </ItemGroup>
   <ItemGroup Condition=" '$(TargetFrameworkIdentifier)' == '.NETFRAMEWORK' ">

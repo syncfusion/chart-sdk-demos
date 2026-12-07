@@ -26,9 +26,7 @@
     <ProjectReference Include="syncfusion.stockanalysisdemo.wpf_lib_Net11.csproj">
       <Name>syncfusion.stockanalysisdemo.wpf_lib</Name>
     </ProjectReference>
-    <Reference Include="Syncfusion.Telemetry">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Telemetry.dll</HintPath>
-    </Reference>
+    <PackageReference Include="Syncfusion.Telemetry" Version="*" />
     <Resource Include="App.ico" />
   </ItemGroup>
   <ItemGroup>

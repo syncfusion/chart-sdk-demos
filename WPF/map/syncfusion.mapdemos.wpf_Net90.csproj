@@ -11,9 +11,7 @@
   <ItemGroup>
     <ProjectReference Include="../common/syncfusion.demoscommon.wpf_lib_Net90.csproj" />
     <ProjectReference Include="syncfusion.mapdemos.wpf_lib_Net90.csproj" />
-    <Reference Include="Syncfusion.SfMaps.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfMaps.WPF.dll</HintPath>
-    </Reference>
+    <PackageReference Include="Syncfusion.SfMaps.WPF" Version="*" />
   </ItemGroup>
   <ItemGroup Condition=" '$(TargetFrameworkIdentifier)' == '.NETFRAMEWORK' ">
     <Reference Include="Microsoft.CSharp" />
