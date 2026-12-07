@@ -24,30 +24,14 @@
     <Reference Include="PresentationFramework" />
   </ItemGroup>
   <ItemGroup>
-    <Reference Include="Syncfusion.Data.Wpf">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Data.Wpf.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.SfChart.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfChart.WPF.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.SfGrid.Wpf">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfGrid.Wpf.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.SfShared.Wpf">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfShared.Wpf.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Shared.Wpf">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Shared.Wpf.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.SfSkinManager.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfSkinManager.WPF.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Themes.MaterialLight.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Themes.MaterialLight.WPF.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Telemetry">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Telemetry.dll</HintPath>
-    </Reference>
+    <PackageReference Include="Syncfusion.Data.Wpf" Version="*" />
+    <PackageReference Include="Syncfusion.SfChart.WPF" Version="*" />
+    <PackageReference Include="Syncfusion.SfGrid.Wpf" Version="*" />
+    <PackageReference Include="Syncfusion.SfShared.Wpf" Version="*" />
+    <PackageReference Include="Syncfusion.Shared.Wpf" Version="*" />
+    <PackageReference Include="Syncfusion.SfSkinManager.WPF" Version="*" />
+    <PackageReference Include="Syncfusion.Themes.MaterialLight.WPF" Version="*" />
+    <PackageReference Include="Syncfusion.Telemetry" Version="*" />
     <PackageReference Include="Microsoft.Xaml.Behaviors.Wpf" Version="1.1.19" />
   </ItemGroup>
   <ItemGroup>

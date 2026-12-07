@@ -18,15 +18,9 @@
     <ProjectReference Include="syncfusion.chartdemos.wpf_lib_Net11.csproj" />
   </ItemGroup>
   <ItemGroup>
-    <Reference Include="Syncfusion.SfGrid.Wpf">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfGrid.Wpf.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Data.Wpf">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Data.Wpf.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.SfChart.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfChart.WPF.dll</HintPath>
-    </Reference>
+    <PackageReference Include="Syncfusion.SfGrid.Wpf" Version="*" />
+    <PackageReference Include="Syncfusion.Data.Wpf" Version="*" />
+    <PackageReference Include="Syncfusion.SfChart.WPF" Version="*" />
   </ItemGroup>
   <ItemGroup>
     <None Remove="Assets\**" />

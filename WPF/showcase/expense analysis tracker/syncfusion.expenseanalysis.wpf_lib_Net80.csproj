@@ -21,54 +21,22 @@
     <ApplicationDefinition Remove="App.xaml" />
   </ItemGroup>
   <ItemGroup>
-    <Reference Include="Syncfusion.Data.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Data.WPF.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.SfChart.Wpf">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfChart.Wpf.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.SfGauge.Wpf">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfGauge.Wpf.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.SfGridConverter.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfGridConverter.WPF.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Shared.Wpf">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Shared.Wpf.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Linq.Base">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Linq.Base.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.SfGrid.Wpf">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfGrid.Wpf.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.GridCommon.Wpf">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.GridCommon.Wpf.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Pdf.Base">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Pdf.Base.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Compression.Base">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Compression.Base.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Tools.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Tools.WPF.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.XlsIO.Base">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.XlsIO.Base.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Markdown">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Markdown.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.SfSkinManager.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfSkinManager.WPF.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Themes.FluentLight.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Themes.FluentLight.WPF.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Themes.Windows11Light.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Themes.Windows11Light.WPF.dll</HintPath>
-    </Reference>
+    <PackageReference Include="Syncfusion.Data.WPF" Version="*" />
+    <PackageReference Include="Syncfusion.SfChart.Wpf" Version="*" />
+    <PackageReference Include="Syncfusion.SfGauge.Wpf" Version="*" />
+    <PackageReference Include="Syncfusion.DataGridExcelExport.Wpf" Version="*" />
+    <PackageReference Include="Syncfusion.Shared.Wpf" Version="*" />
+    <PackageReference Include="Syncfusion.Linq.Base" Version="*" />
+    <PackageReference Include="Syncfusion.SfGrid.Wpf" Version="*" />
+    <PackageReference Include="Syncfusion.GridCommon.Wpf" Version="*" />
+    <PackageReference Include="Syncfusion.Pdf.Wpf" Version="*" />
+    <PackageReference Include="Syncfusion.Compression.Base" Version="*" />
+    <PackageReference Include="Syncfusion.Tools.WPF" Version="*" />
+    <PackageReference Include="Syncfusion.XlsIO.Wpf" Version="*" />
+    <PackageReference Include="Syncfusion.Markdown" Version="*" />
+    <PackageReference Include="Syncfusion.SfSkinManager.WPF" Version="*" />
+    <PackageReference Include="Syncfusion.Themes.FluentLight.WPF" Version="*" />
+    <PackageReference Include="Syncfusion.Themes.Windows11Light.WPF" Version="*" />
     <PackageReference Include="Microsoft.Xaml.Behaviors.Wpf" Version="1.1.19" />
   </ItemGroup>
   <Import Project="..\..\targets\MultiTargeting_Net80.targets" />

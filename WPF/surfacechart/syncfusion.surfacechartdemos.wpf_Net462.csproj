@@ -11,12 +11,8 @@
   <ItemGroup>
     <ProjectReference Include="../common/syncfusion.demoscommon.wpf_lib_Net462.csproj" />
     <ProjectReference Include="syncfusion.surfacechartdemos.wpf_lib_Net462.csproj" />
-    <Reference Include="Syncfusion.SfChart.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfChart.WPF.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.SfGrid.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfGrid.WPF.dll</HintPath>
-    </Reference>
+    <PackageReference Include="Syncfusion.SfChart.WPF" Version="*" />
+    <PackageReference Include="Syncfusion.SfGrid.WPF" Version="*" />
   </ItemGroup>
   <ItemGroup Condition=" '$(TargetFrameworkIdentifier)' == '.NETFRAMEWORK' ">
     <Reference Include="Microsoft.CSharp" />

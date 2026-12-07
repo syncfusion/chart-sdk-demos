@@ -56,9 +56,7 @@
     <ApplicationDefinition Remove="App.xaml" />
     <Compile Remove="App.xaml.cs" />
     <None Remove="App.config" />
-    <Reference Include="Syncfusion.SfHeatMap.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfHeatMap.WPF.dll</HintPath>
-    </Reference>
+    <PackageReference Include="Syncfusion.SfHeatMap.WPF" Version="*" />
     <PackageReference Include="Microsoft.Xaml.Behaviors.Wpf" Version="1.1.19" />
   </ItemGroup>
   <Import Project="..\common\demos.common.props" />

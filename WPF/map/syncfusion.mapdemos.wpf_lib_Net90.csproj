@@ -10,9 +10,7 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="../common/syncfusion.demoscommon.wpf_lib_Net90.csproj" />
-    <Reference Include="Syncfusion.SfMaps.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfMaps.WPF.dll</HintPath>
-    </Reference>
+    <PackageReference Include="Syncfusion.SfMaps.WPF" Version="*" />
     <PackageReference Include="Azure.AI.OpenAI">
       <Version>2.1.0</Version>
     </PackageReference>

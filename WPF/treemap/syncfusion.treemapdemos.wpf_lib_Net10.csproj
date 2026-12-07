@@ -15,9 +15,7 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="../common/syncfusion.demoscommon.wpf_lib_Net10.csproj" />
-    <Reference Include="Syncfusion.SfTreeMap.WPF">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfTreeMap.WPF.dll</HintPath>
-    </Reference>
+    <PackageReference Include="Syncfusion.SfTreeMap.WPF" Version="*" />
     <PackageReference Include="Microsoft.Xaml.Behaviors.Wpf" Version="1.1.19" />
   </ItemGroup>
   <ItemGroup>
