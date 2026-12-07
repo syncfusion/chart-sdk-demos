@@ -1,4 +1,9 @@
-ummary>
+using syncfusion.demoscommon.wpf;
+using Syncfusion.UI.Xaml.Charts;
+
+namespace syncfusion.chartdemos.wpf
+{
+    /// <summary>
     /// Interaction logic for FastColumnChartDemo.xaml
     /// </summary>
     public partial class FastColumnChartDemo : DemoControl

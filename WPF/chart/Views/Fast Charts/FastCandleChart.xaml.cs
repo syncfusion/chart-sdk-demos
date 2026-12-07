@@ -1,4 +1,9 @@
-teraction logic for FastCandleChartDemo.xaml
+using syncfusion.demoscommon.wpf;
+
+namespace syncfusion.chartdemos.wpf
+{
+    /// <summary>
+    /// Interaction logic for FastCandleChartDemo.xaml
     /// </summary>
     public partial class FastCandleChartDemo : DemoControl
     {

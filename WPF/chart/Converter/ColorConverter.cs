@@ -1,4 +1,5 @@
-em.Threading.Tasks;
+using Syncfusion.UI.Xaml.Charts;
+using System;
 using System.Windows.Data;
 using System.Windows.Media;
 

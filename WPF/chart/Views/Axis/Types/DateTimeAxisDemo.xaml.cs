@@ -1,4 +1,8 @@
-syncfusion.chartdemos.wpf
+using System.Windows;
+using syncfusion.demoscommon.wpf;
+using System.Diagnostics;
+
+namespace syncfusion.chartdemos.wpf
 {
     /// <summary>
     /// Interaction logic for DateTimeAxisDemo.xaml

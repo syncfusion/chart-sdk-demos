@@ -1,4 +1,9 @@
-ummary>Provides sample data for area chart demonstrations.</summary>
+using System;
+using System.Collections.ObjectModel;
+
+namespace syncfusion.chartdemos.wpf
+{
+    /// <summary>Provides sample data for area chart demonstrations.</summary>
     public class AreaChartViewModel : IDisposable
     {
         /// <summary>Gets the area chart data collection.</summary>

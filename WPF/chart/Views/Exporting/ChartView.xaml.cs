@@ -1,4 +1,9 @@
-teraction logic for ChartView.xaml
+using System.Windows.Controls;
+
+namespace syncfusion.chartdemos.wpf
+{
+    /// <summary>
+    /// Interaction logic for ChartView.xaml
     /// </summary>
     public partial class ChartView : UserControl
     {

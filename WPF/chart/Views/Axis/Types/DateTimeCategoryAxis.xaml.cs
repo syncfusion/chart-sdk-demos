@@ -1,4 +1,8 @@
-ummary>
+using syncfusion.demoscommon.wpf;
+
+namespace syncfusion.chartdemos.wpf
+{
+    /// <summary>
     /// Interaction logic for DateTimeCategoryAxis.xaml
     /// </summary>
     public partial class DateTimeCategoryAxis : DemoControl
@@ -9,7 +13,6 @@ ummary>
         public DateTimeCategoryAxis()
         {
             InitializeComponent();
-
         }
 
         /// <inheritdoc/>
