@@ -88,10 +88,10 @@ This repository contains demo projects for the Syncfusion Chart SDK. The demos c
 | Blazor | [`Blazor/Common/Pages/Charts/Chart3D`](Blazor/Common/Pages/Charts/Chart3D) | [Getting started](https://help.syncfusion.com/chart-sdk/blazor/chart-3d/getting-started) |
 | JavaScript | [`JavaScript/JavaScript/three-dimension-chart`](JavaScript/JavaScript/three-dimension-chart) | [Getting started](https://help.syncfusion.com/chart-sdk/javascript/chart-3d/getting-started) |
 | TypeScript | [`JavaScript/TypeScript/three-dimension-chart`](JavaScript/TypeScript/three-dimension-chart) | [Getting started](https://help.syncfusion.com/chart-sdk/typescript/chart-3d/getting-started) |
-| Vue | [`JavaScript/Vue/three-dimension-chart`](JavaScript/Vue/three-dimension-chart) | [Getting started](https://help.syncfusion.com/chart-sdk/vue/chart-3d/getting-started) |
-| ASP.NET Core | [`ASP.NET Core/Pages/ThreeDimensionsChart`](ASP.NET%20Core/Pages/ThreeDimensionsChart) | [Getting started](https://help.syncfusion.com/chart-sdk/asp-net-core/chart-3d/getting-started) |
-| ASP.NET MVC | [`ASP.NET MVC/Views/ThreeDimensionalChart`](ASP.NET%20MVC/Views/ThreeDimensionalChart) | [Getting started](https://help.syncfusion.com/chart-sdk/asp-net-mvc/chart-3d/getting-started) |
-| UWP | [`UWP/SfChart3D`](UWP/SfChart3D) | [Getting started](https://help.syncfusion.com/chart-sdk/uwp/sfchart3d/getting-started) |
+| Vue | [`JavaScript/Vue/three-dimension-chart`](JavaScript/Vue/three-dimension-chart) | [Getting started](https://help.syncfusion.com/chart-sdk/vue/3d-circular-charts/getting-started) |
+| ASP.NET Core | [`ASP.NET Core/Pages/ThreeDimensionsChart`](ASP.NET%20Core/Pages/ThreeDimensionsChart) | [Getting started](https://help.syncfusion.com/chart-sdk/asp-net-core/3d-circular-charts/getting-started) |
+| ASP.NET MVC | [`ASP.NET MVC/Views/ThreeDimensionalChart`](ASP.NET%20MVC/Views/ThreeDimensionalChart) | [Getting started](https://help.syncfusion.com/chart-sdk/asp-net-mvc/3d-circular-charts/getting-started) |
+| UWP | [`UWP/SfChart3D`](UWP/SfChart3D) | [Getting started](https://help.syncfusion.com/chart-sdk/uwp/charts/3d-charts) |
 
 ## <a name="stock-chart"></a>Stock Chart
 
