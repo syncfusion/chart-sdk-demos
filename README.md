@@ -1,4 +1,4 @@
-# chart-sdk-demos
+# Chart-sdk-demos
 
 This repository contains demo projects for the Syncfusion Chart SDK. The demos cover charts, gauges, maps, barcodes, treemaps, and other data visualization components. Each platform has its own folder. This page lists the sample folder for each component on each platform, and the user guide for that component. Select a sample folder name to open it.
 
