@@ -46,54 +46,6 @@
     <Reference Include="EnvDTE, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
       <EmbedInteropTypes>True</EmbedInteropTypes>
     </Reference>
-    <Reference Include="Syncfusion.Chart.Base">
-      <SpecificVersion>False</SpecificVersion>
-    </Reference>
-    <Reference Include="Syncfusion.Chart.Windows">
-      <SpecificVersion>False</SpecificVersion>
-    </Reference>
-    <Reference Include="Syncfusion.Core.WinForms">
-      <SpecificVersion>False</SpecificVersion>
-    </Reference>
-    <Reference Include="Syncfusion.Data.WinForms">
-      <SpecificVersion>False</SpecificVersion>
-    </Reference>
-    <Reference Include="Syncfusion.GridCommon.WinForms">
-      <SpecificVersion>False</SpecificVersion>
-    </Reference>
-    <Reference Include="Syncfusion.SfDataGrid.WinForms">
-      <SpecificVersion>False</SpecificVersion>
-    </Reference>
-    <Reference Include="Syncfusion.SfInput.WinForms">
-      <SpecificVersion>False</SpecificVersion>
-    </Reference>
-    <Reference Include="Syncfusion.SfListView.WinForms">
-      <SpecificVersion>False</SpecificVersion>
-    </Reference>
-    <Reference Include="Syncfusion.Shared.Base">
-      <SpecificVersion>False</SpecificVersion>
-    </Reference>
-    <Reference Include="Syncfusion.Shared.Windows">
-      <SpecificVersion>False</SpecificVersion>
-    </Reference>
-    <Reference Include="Syncfusion.Tools.Base">
-      <SpecificVersion>False</SpecificVersion>
-    </Reference>
-    <Reference Include="Syncfusion.Tools.Windows">
-      <SpecificVersion>False</SpecificVersion>
-    </Reference>
-    <Reference Include="Syncfusion.DataSource.WinForms">
-      <SpecificVersion>False</SpecificVersion>
-    </Reference>
-    <Reference Include="Syncfusion.Grid.Base">
-      <SpecificVersion>False</SpecificVersion>
-    </Reference>
-    <Reference Include="Syncfusion.Grid.Windows">
-      <SpecificVersion>False</SpecificVersion>
-    </Reference>
-    <Reference Include="Syncfusion.SpellChecker.Base">
-      <SpecificVersion>False</SpecificVersion>
-    </Reference>
     <Reference Include="System" />
     <Reference Include="System.Core" />
     <Reference Include="System.Design" />
@@ -108,6 +60,23 @@
     <Reference Include="UIAutomationProvider" />
     <Reference Include="UIAutomationTypes" />
     <Reference Include="WindowsBase" />
+    <PackageReference Include="Syncfusion.Chart.Base" Version="*" />
+    <PackageReference Include="Syncfusion.Chart.Windows" Version="*" />
+    <PackageReference Include="Syncfusion.Core.WinForms" Version="*" />
+    <PackageReference Include="Syncfusion.Data.WinForms" Version="*" />
+    <PackageReference Include="Syncfusion.GridCommon.WinForms" Version="*" />
+    <PackageReference Include="Syncfusion.SfDataGrid.WinForms" Version="*" />
+    <PackageReference Include="Syncfusion.SfInput.WinForms" Version="*" />
+    <PackageReference Include="Syncfusion.SfListView.WinForms" Version="*" />
+    <PackageReference Include="Syncfusion.Shared.Base" Version="*" />
+    <PackageReference Include="Syncfusion.Shared.Windows" Version="*" />
+    <PackageReference Include="Syncfusion.Tools.Base" Version="*" />
+    <PackageReference Include="Syncfusion.Tools.Windows" Version="*" />
+    <PackageReference Include="Syncfusion.DataSource.WinForms" Version="*" />
+    <PackageReference Include="Syncfusion.Grid.Base" Version="*" />
+    <PackageReference Include="Syncfusion.Grid.Windows" Version="*" />
+    <PackageReference Include="Syncfusion.SpellChecker.Base" Version="*" />
+    <PackageReference Include="Syncfusion.Licensing" Version="*" />
   </ItemGroup>
   <ItemGroup>
     <Compile Include="MainForm.cs">
@@ -163,9 +132,7 @@
     <None Include="Resources\img1.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
-  <ItemGroup>
-    <Reference Include="Syncfusion.Licensing" />
-  </ItemGroup>
+
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
        Other similar extension points exist, see Microsoft.Common.targets.
   <Target Name="BeforeBuild">

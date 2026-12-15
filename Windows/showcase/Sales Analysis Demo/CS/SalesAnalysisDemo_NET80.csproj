@@ -87,93 +87,35 @@
     <EmbeddedResource Include="Resources\Selected_Map.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </EmbeddedResource>
-    <Reference Include="Syncfusion.Chart.Base">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net8.0-windows\Syncfusion.Chart.Base.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Chart.Windows">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net8.0-windows\Syncfusion.Chart.Windows.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Compression.Base">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net8.0-windows\Syncfusion.Compression.Base.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Core.WinForms">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net8.0-windows\Syncfusion.Core.WinForms.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Data.WinForms">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net8.0-windows\Syncfusion.Data.WinForms.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.DocIO.Base">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net8.0-windows\Syncfusion.DocIO.Base.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Gauge.Windows">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net8.0-windows\Syncfusion.Gauge.Windows.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.GridCommon.WinForms">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net8.0-windows\Syncfusion.GridCommon.WinForms.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.GridConverter.Windows">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net8.0-windows\Syncfusion.GridConverter.Windows.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.GridHelperClasses.Windows">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net8.0-windows\Syncfusion.GridHelperClasses.Windows.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Licensing">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net8.0-windows\Syncfusion.Licensing.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Linq.Base">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net8.0-windows\Syncfusion.Linq.Base.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Maps.Windows">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net8.0-windows\Syncfusion.Maps.Windows.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Office2016Theme.WinForms">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net8.0-windows\Syncfusion.Office2016Theme.WinForms.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.OfficeChart.Base">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net8.0-windows\Syncfusion.OfficeChart.Base.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Pdf.Base">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net8.0-windows\Syncfusion.Pdf.Base.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.PivotAnalysis.Base">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net8.0-windows\Syncfusion.PivotAnalysis.Base.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.PivotAnalysis.Windows">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net8.0-windows\Syncfusion.PivotAnalysis.Windows.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.SfDataGrid.WinForms">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net8.0-windows\Syncfusion.SfDataGrid.WinForms.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.SfDataGridConverter.WinForms">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net8.0-windows\Syncfusion.SfDataGridConverter.WinForms.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.SfInput.WinForms">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net8.0-windows\Syncfusion.SfInput.WinForms.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.SfListView.WinForms">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net8.0-windows\Syncfusion.SfListView.WinForms.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Shared.Base">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net8.0-windows\Syncfusion.Shared.Base.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Shared.Windows">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net8.0-windows\Syncfusion.Shared.Windows.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.SpellChecker.Base">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net8.0-windows\Syncfusion.SpellChecker.Base.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Tools.Base">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net8.0-windows\Syncfusion.Tools.Base.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.Tools.Windows">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net8.0-windows\Syncfusion.Tools.Windows.dll</HintPath>
-    </Reference>
-    <Reference Include="Syncfusion.XlsIO.Base">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net8.0-windows\Syncfusion.XlsIO.Base.dll</HintPath>
-    </Reference>
-	<Reference Include="Syncfusion.Markdown">
-      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net8.0-windows\Syncfusion.Markdown.dll</HintPath>
-    </Reference>
+    <PackageReference Include="Syncfusion.Chart.Base" Version="*" />
+    <PackageReference Include="Syncfusion.Chart.Windows" Version="*" />
+    <PackageReference Include="Syncfusion.Compression.Base" Version="*" />
+    <PackageReference Include="Syncfusion.Core.WinForms" Version="*" />
+    <PackageReference Include="Syncfusion.Data.WinForms" Version="*" />
+    <PackageReference Include="Syncfusion.DocIO.Base" Version="*" />
+    <PackageReference Include="Syncfusion.Gauge.Windows" Version="*" />
+    <PackageReference Include="Syncfusion.GridCommon.WinForms" Version="*" />
+    <PackageReference Include="Syncfusion.GridConverter.Windows" Version="*" />
+    <PackageReference Include="Syncfusion.GridHelperClasses.Windows" Version="*" />
+    <PackageReference Include="Syncfusion.Licensing" Version="*" />
+    <PackageReference Include="Syncfusion.Linq.Base" Version="*" />
+    <PackageReference Include="Syncfusion.Maps.Windows" Version="*" />
+    <PackageReference Include="Syncfusion.Office2016Theme.WinForms" Version="*" />
+    <PackageReference Include="Syncfusion.OfficeChart.Base" Version="*" />
+    <PackageReference Include="Syncfusion.Pdf.Base" Version="*" />
+    <PackageReference Include="Syncfusion.PivotAnalysis.Base" Version="*" />
+    <PackageReference Include="Syncfusion.PivotAnalysis.Windows" Version="*" />
+    <PackageReference Include="Syncfusion.SfDataGrid.WinForms" Version="*" />
+    <PackageReference Include="Syncfusion.SfDataGridConverter.WinForms" Version="*" />
+    <PackageReference Include="Syncfusion.SfInput.WinForms" Version="*" />
+    <PackageReference Include="Syncfusion.SfListView.WinForms" Version="*" />
+    <PackageReference Include="Syncfusion.Shared.Base" Version="*" />
+    <PackageReference Include="Syncfusion.Shared.Windows" Version="*" />
+    <PackageReference Include="Syncfusion.SpellChecker.Base" Version="*" />
+    <PackageReference Include="Syncfusion.Tools.Base" Version="*" />
+    <PackageReference Include="Syncfusion.Tools.Windows" Version="*" />
+    <PackageReference Include="Syncfusion.XlsIO.Base" Version="*" />
+    <PackageReference Include="Syncfusion.Markdown" Version="*" />
   </ItemGroup>
   <ItemGroup>
     <EmbeddedResource Include="world1.dbf">

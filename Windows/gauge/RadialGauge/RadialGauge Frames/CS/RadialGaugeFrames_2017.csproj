@@ -58,16 +58,16 @@
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="EnvDTE, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
-    <Reference Include="Syncfusion.Gauge.Windows" />
-    <Reference Include="Syncfusion.SpellChecker.Base">
-    </Reference>
-    <Reference Include="Syncfusion.Grid.Base" />
-    <Reference Include="Syncfusion.Grid.Windows" />
-    <Reference Include="Syncfusion.Shared.Base" />
-    <Reference Include="Syncfusion.Shared.Windows" />
-    <Reference Include="Syncfusion.Tools.Base" />
-    <Reference Include="Syncfusion.Tools.Windows" />
-    <Reference Include="Syncfusion.HighContrastTheme.WinForms" />
+    <PackageReference Include="Syncfusion.Gauge.Windows" Version="*"/>
+    <PackageReference Include="Syncfusion.SpellChecker.Base" Version="*"/>
+    <PackageReference Include="Syncfusion.Shared.Base" Version="*"/>
+    <PackageReference Include="Syncfusion.Shared.Windows" Version="*"/>
+    <PackageReference Include="Syncfusion.Grid.Base" Version="*"/>
+    <PackageReference Include="Syncfusion.Grid.Windows" Version="*"/>
+    <PackageReference Include="Syncfusion.Tools.Base" Version="*"/>
+    <PackageReference Include="Syncfusion.Tools.Windows" Version="*"/>
+    <PackageReference Include="Syncfusion.HighContrastTheme.WinForms" Version="*"/>
+    <PackageReference Include="Syncfusion.Licensing" Version="*"/>
     <Reference Include="System" />
     <Reference Include="System.Core">
       <RequiredTargetFramework>3.5</RequiredTargetFramework>
@@ -133,9 +133,7 @@
     </BootstrapperPackage>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
-  <ItemGroup>
-    <Reference Include="Syncfusion.Licensing" />
-  </ItemGroup>
+
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
        Other similar extension points exist, see Microsoft.Common.targets.
   <Target Name="BeforeBuild">

@@ -38,16 +38,17 @@
     <ApplicationManifest>app.manifest</ApplicationManifest>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="Syncfusion.Core.WinForms" />
-    <Reference Include="Syncfusion.Chart.Base" />
-    <Reference Include="Syncfusion.Chart.Windows" />
-    <Reference Include="Syncfusion.Grid.Base" />
-    <Reference Include="Syncfusion.Grid.Grouping.Base" />
-    <Reference Include="Syncfusion.Grid.Grouping.Windows" />
-    <Reference Include="Syncfusion.Grid.Windows" />
-    <Reference Include="Syncfusion.Grouping.Base" />
-    <Reference Include="Syncfusion.Shared.Base" />
-    <Reference Include="Syncfusion.Shared.Windows" />
+    <PackageReference Include="Syncfusion.Licensing" Version="*" />
+    <PackageReference Include="Syncfusion.Core.WinForms" Version="*" />
+    <PackageReference Include="Syncfusion.Chart.Base" Version="*" />
+    <PackageReference Include="Syncfusion.Chart.Windows" Version="*" />
+    <PackageReference Include="Syncfusion.Grid.Base" Version="*" />
+    <PackageReference Include="Syncfusion.Grid.Grouping.Base" Version="*" />
+    <PackageReference Include="Syncfusion.Grid.Grouping.Windows" Version="*" />
+    <PackageReference Include="Syncfusion.Grid.Windows" Version="*" />
+    <PackageReference Include="Syncfusion.Grouping.Base" Version="*" />
+    <PackageReference Include="Syncfusion.Shared.Base" Version="*" />
+    <PackageReference Include="Syncfusion.Shared.Windows" Version="*" />
     <Reference Include="System" />
     <Reference Include="System.Core" />
     <Reference Include="System.Design" />
@@ -179,9 +180,7 @@
     </EmbeddedResource>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
-  <ItemGroup>
-    <Reference Include="Syncfusion.Licensing" />
-  </ItemGroup>
+
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
        Other similar extension points exist, see Microsoft.Common.targets.
   <Target Name="BeforeBuild">

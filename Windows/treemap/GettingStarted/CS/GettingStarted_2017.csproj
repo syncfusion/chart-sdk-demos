@@ -46,9 +46,10 @@
     <Reference Include="System.Drawing" />
     <Reference Include="System.Windows.Forms" />
     <Reference Include="System.Xml" />
-    <Reference Include="Syncfusion.TreeMap.Windows" />
-    <Reference Include="Syncfusion.Shared.Base" />
-    <Reference Include="Syncfusion.Shared.Windows" />
+    <PackageReference Include="Syncfusion.Shared.Base" Version="*"/>
+		<PackageReference Include="Syncfusion.Shared.Windows" Version="*"/>
+		<PackageReference Include="Syncfusion.TreeMap.Windows" Version="*"/>
+		<PackageReference Include="Syncfusion.Licensing" Version="*"/>
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Form1.cs">
@@ -87,9 +88,7 @@
     <None Include="App.config" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
-  <ItemGroup>
-    <Reference Include="Syncfusion.Licensing" />
-  </ItemGroup>
+
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
        Other similar extension points exist, see Microsoft.Common.targets.
   <Target Name="BeforeBuild">

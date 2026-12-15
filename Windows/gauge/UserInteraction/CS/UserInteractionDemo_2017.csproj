@@ -39,32 +39,16 @@
     <ApplicationManifest>app.manifest</ApplicationManifest>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="Syncfusion.Gauge.Windows, Version=14.1450.0.41, Culture=neutral, PublicKeyToken=3d67ed1f87d44c89, processorArchitecture=MSIL">
-      <SpecificVersion>False</SpecificVersion>
-      <Private>True</Private>
-    </Reference>
-    <Reference Include="Syncfusion.Grid.Base">
-      <Private>True</Private>
-    </Reference>
-    <Reference Include="Syncfusion.SpellChecker.Base">
-      <Private>True</Private>
-    </Reference>
-    <Reference Include="Syncfusion.Grid.Windows">
-      <Private>True</Private>
-    </Reference>
-    <Reference Include="Syncfusion.Shared.Base, Version=14.1451.0.41, Culture=neutral, PublicKeyToken=3d67ed1f87d44c89, processorArchitecture=MSIL">
-      <SpecificVersion>False</SpecificVersion>
-      <Private>True</Private>
-    </Reference>
-    <Reference Include="Syncfusion.Shared.Windows">
-      <Private>True</Private>
-    </Reference>
-    <Reference Include="Syncfusion.Tools.Base">
-      <Private>True</Private>
-    </Reference>
-    <Reference Include="Syncfusion.Tools.Windows, Version=14.1451.0.41, Culture=neutral, PublicKeyToken=3d67ed1f87d44c89, processorArchitecture=MSIL">
-      <SpecificVersion>False</SpecificVersion>
-    </Reference>
+    <PackageReference Include="Syncfusion.Gauge.Windows" Version="*"/>
+    <PackageReference Include="Syncfusion.Gauge.Base" Version="*"/>
+    <PackageReference Include="Syncfusion.SpellChecker.Base" Version="*"/>
+    <PackageReference Include="Syncfusion.Grid.Base" Version="*"/>
+    <PackageReference Include="Syncfusion.Grid.Windows" Version="*"/>
+    <PackageReference Include="Syncfusion.Shared.Base" Version="*"/>
+    <PackageReference Include="Syncfusion.Shared.Windows" Version="*"/>
+    <PackageReference Include="Syncfusion.Tools.Base" Version="*"/>
+    <PackageReference Include="Syncfusion.Tools.Windows" Version="*"/>
+    <PackageReference Include="Syncfusion.Licensing" Version="*"/>
     <Reference Include="System" />
     <Reference Include="System.Core" />
     <Reference Include="System.Design" />
@@ -111,9 +95,7 @@
     <None Include="app.manifest" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
-  <ItemGroup>
-    <Reference Include="Syncfusion.Licensing" />
-  </ItemGroup>
+
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
        Other similar extension points exist, see Microsoft.Common.targets.
   <Target Name="BeforeBuild">

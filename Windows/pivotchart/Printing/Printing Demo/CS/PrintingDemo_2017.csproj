@@ -69,18 +69,19 @@
     <Reference Include="System.Drawing" />
     <Reference Include="System.Windows.Forms" />
     <Reference Include="System.Xml" />
-    <Reference Include="Syncfusion.Grid.Windows" />
-    <Reference Include="Syncfusion.Shared.Base" />
-    <Reference Include="Syncfusion.Shared.Windows" />
-    <Reference Include="Syncfusion.Chart.Base" />
-    <Reference Include="Syncfusion.Chart.Windows" />
-    <Reference Include="Syncfusion.PivotAnalysis.Base" />
-    <Reference Include="Syncfusion.PivotAnalysis.Windows" />
-    <Reference Include="Syncfusion.Linq.Base" />
-    <Reference Include="Syncfusion.PivotChart.Windows" />
-    <Reference Include="Syncfusion.Tools.Windows" />
-    <Reference Include="Syncfusion.Tools.Base" />
-    <Reference Include="Syncfusion.SpellChecker.Base" />
+    <PackageReference Include="Syncfusion.Grid.Windows" Version="*"/>
+		<PackageReference Include="Syncfusion.Shared.Base" Version="*"/>
+		<PackageReference Include="Syncfusion.Shared.Windows" Version="*"/>
+		<PackageReference Include="Syncfusion.Chart.Base" Version="*"/>
+		<PackageReference Include="Syncfusion.Chart.Windows" Version="*"/>
+		<PackageReference Include="Syncfusion.PivotAnalysis.Base" Version="*"/>
+		<PackageReference Include="Syncfusion.PivotAnalysis.Windows" Version="*"/>
+		<PackageReference Include="Syncfusion.Linq.Base" Version="*"/>
+		<PackageReference Include="Syncfusion.PivotChart.Windows" Version="*"/>
+		<PackageReference Include="Syncfusion.Tools.Base" Version="*"/>
+		<PackageReference Include="Syncfusion.Tools.Windows" Version="*"/>
+		<PackageReference Include="Syncfusion.SpellChecker.Base" Version="*"/>
+		<PackageReference Include="Syncfusion.Licensing" Version="*"/>
     <Reference Include="WindowsBase">
       <RequiredTargetFramework>3.0</RequiredTargetFramework>
     </Reference>
@@ -125,9 +126,7 @@
     <Content Include="App1.ico" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
-  <ItemGroup>
-    <Reference Include="Syncfusion.Licensing" />
-  </ItemGroup>
+
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
        Other similar extension points exist, see Microsoft.Common.targets.
   <Target Name="BeforeBuild">

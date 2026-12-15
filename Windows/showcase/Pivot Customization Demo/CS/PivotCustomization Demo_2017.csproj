@@ -40,7 +40,6 @@
     <ApplicationManifest>app.manifest</ApplicationManifest>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="Syncfusion.Core.WinForms" />
     <Reference Include="System" />
     <Reference Include="System.Core" />
     <Reference Include="System.Xml.Linq" />
@@ -51,19 +50,21 @@
     <Reference Include="System.Drawing" />
     <Reference Include="System.Windows.Forms" />
     <Reference Include="System.Xml" />
-    <Reference Include="Syncfusion.Grid.Base" />
-    <Reference Include="Syncfusion.Grid.Windows" />
-    <Reference Include="Syncfusion.Shared.Base" />
-    <Reference Include="Syncfusion.Shared.Windows" />
-    <Reference Include="Syncfusion.Chart.Base" />
-    <Reference Include="Syncfusion.Chart.Windows" />
-    <Reference Include="Syncfusion.PivotAnalysis.Base" />
-    <Reference Include="Syncfusion.PivotAnalysis.Windows" />
-    <Reference Include="Syncfusion.PivotChart.Windows" />
-    <Reference Include="Syncfusion.Linq.Base" />
-    <Reference Include="Syncfusion.Tools.Windows" />
-    <Reference Include="Syncfusion.SpellChecker.Base" />
-    <Reference Include="Syncfusion.Tools.Base" />
+    <PackageReference Include="Syncfusion.Grid.Base" Version="*" />
+    <PackageReference Include="Syncfusion.Grid.Windows" Version="*" />
+    <PackageReference Include="Syncfusion.Shared.Base" Version="*" />
+    <PackageReference Include="Syncfusion.Shared.Windows" Version="*" />
+    <PackageReference Include="Syncfusion.Chart.Base" Version="*" />
+    <PackageReference Include="Syncfusion.Chart.Windows" Version="*" />
+    <PackageReference Include="Syncfusion.PivotAnalysis.Base" Version="*" />
+    <PackageReference Include="Syncfusion.PivotAnalysis.Windows" Version="*" />
+    <PackageReference Include="Syncfusion.PivotChart.Windows" Version="*" />
+    <PackageReference Include="Syncfusion.Linq.Base" Version="*" />
+    <PackageReference Include="Syncfusion.Tools.Windows" Version="*" />
+    <PackageReference Include="Syncfusion.SpellChecker.Base" Version="*" />
+    <PackageReference Include="Syncfusion.Tools.Base" Version="*" />
+    <PackageReference Include="Syncfusion.Core.WinForms" Version="*" />
+    <PackageReference Include="Syncfusion.Licensing" Version="*" />
   </ItemGroup>
   <ItemGroup>
     <Compile Include="FieldList.cs">
@@ -99,9 +100,7 @@
     </Compile>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
-  <ItemGroup>
-    <Reference Include="Syncfusion.Licensing" />
-  </ItemGroup>
+
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
        Other similar extension points exist, see Microsoft.Common.targets.
   <Target Name="BeforeBuild">
