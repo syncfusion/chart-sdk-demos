@@ -20,7 +20,7 @@
     </EmbeddedResource>
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Syncfusion.Gauge.WinUI" Version="35.2.9" />
+    <PackageReference Include="Syncfusion.Gauge.WinUI" Version="*" />
     <Manifest Include="$(ApplicationManifest)" />
   </ItemGroup>
   <ItemGroup>
