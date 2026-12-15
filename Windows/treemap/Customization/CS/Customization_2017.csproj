@@ -35,9 +35,10 @@
     <ApplicationManifest>app.manifest</ApplicationManifest>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="Syncfusion.Shared.Base" />
-    <Reference Include="Syncfusion.Shared.Wpf" />
-    <Reference Include="Syncfusion.TreeMap.Windows" />
+    <PackageReference Include="Syncfusion.Shared.Base" Version="*"/>
+		<PackageReference Include="Syncfusion.Shared.Wpf" Version="*"/>
+		<PackageReference Include="Syncfusion.TreeMap.Windows" Version="*"/>
+		<PackageReference Include="Syncfusion.Licensing" Version="*"/>
     <Reference Include="System" />
     <Reference Include="System.Core" />
     <Reference Include="System.Xml.Linq" />
@@ -85,9 +86,7 @@
     <None Include="App.config" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
-  <ItemGroup>
-    <Reference Include="Syncfusion.Licensing" />
-  </ItemGroup>
+
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
        Other similar extension points exist, see Microsoft.Common.targets.
   <Target Name="BeforeBuild">

@@ -36,14 +36,10 @@
     <ApplicationManifest>app.manifest</ApplicationManifest>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="Syncfusion.Chart.Base">
-    </Reference>
-    <Reference Include="Syncfusion.Chart.Windows">
-    </Reference>
-    <Reference Include="Syncfusion.Shared.Base">
-    </Reference>
-    <Reference Include="Syncfusion.Shared.Windows">
-    </Reference>
+    <PackageReference Include="Syncfusion.Chart.Base" Version="*" />
+    <PackageReference Include="Syncfusion.Chart.Windows" Version="*" />
+    <PackageReference Include="Syncfusion.Shared.Base" Version="*" />
+    <PackageReference Include="Syncfusion.Shared.Windows" Version="*" />
     <Reference Include="System" />
     <Reference Include="System.Data" />
     <Reference Include="System.Deployment" />
@@ -93,7 +89,7 @@
   </ItemGroup>
   <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
   <ItemGroup>
-    <Reference Include="Syncfusion.Licensing" />
+    <PackageReference Include="Syncfusion.Licensing" Version="*" />
   </ItemGroup>
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
        Other similar extension points exist, see Microsoft.Common.targets.

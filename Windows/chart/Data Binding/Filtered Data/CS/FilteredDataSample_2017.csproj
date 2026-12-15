@@ -67,10 +67,10 @@
     <PlatformTarget>x86</PlatformTarget>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="Syncfusion.Chart.Base " />
-    <Reference Include="Syncfusion.Chart.Windows " />
-    <Reference Include="Syncfusion.Grouping.Base " />
-    <Reference Include="Syncfusion.Shared.Base " />
+    <PackageReference Include="Syncfusion.Chart.Base " Version="*" />
+    <PackageReference Include="Syncfusion.Chart.Windows " Version="*" />
+    <PackageReference Include="Syncfusion.Grouping.Base " Version="*" />
+    <PackageReference Include="Syncfusion.Shared.Base " Version="*" />
     <Reference Include="System">
       <Name>System</Name>
     </Reference>
@@ -124,6 +124,6 @@
     <ApplicationManifest>app.manifest</ApplicationManifest>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="Syncfusion.Licensing" />
+    <PackageReference Include="Syncfusion.Licensing" Version="*" />
   </ItemGroup>
 </Project>
