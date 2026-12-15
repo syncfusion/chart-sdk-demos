@@ -8,9 +8,9 @@
   <ItemGroup>
     <PackageReference Include="ColorCode.WinUI" Version="2.0.15" />
     <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
-    <PackageReference Include="Syncfusion.Barcode.WinUI" Version="35.2.9" />
-    <PackageReference Include="Syncfusion.Chart.WinUI" Version="35.2.9" />
-    <PackageReference Include="Syncfusion.Gauge.WinUI" Version="35.2.9" />
-	<PackageReference Include="Syncfusion.Telemetry" Version="35.2.9" />
+    <PackageReference Include="Syncfusion.Barcode.WinUI" Version="*" />
+    <PackageReference Include="Syncfusion.Chart.WinUI" Version="*" />
+    <PackageReference Include="Syncfusion.Gauge.WinUI" Version="*" />
+	<PackageReference Include="Syncfusion.Telemetry" Version="*" />
   </ItemGroup>
 </Project>
