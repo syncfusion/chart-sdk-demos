@@ -78,20 +78,16 @@
     <PlatformTarget>x86</PlatformTarget>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="Syncfusion.Chart.Base">
-    </Reference>
-    <Reference Include="Syncfusion.Chart.Windows">
-    </Reference>
-    <Reference Include="Syncfusion.Compression.Base">
-    </Reference>
-    <Reference Include="Syncfusion.DocIO.Base " />
-    <Reference Include="Syncfusion.Grid.Base " />
-    <Reference Include="Syncfusion.Grid.Windows " />
-    <Reference Include="Syncfusion.Pdf.Base " />
-    <Reference Include="Syncfusion.Shared.Base">
-    </Reference>
-    <Reference Include="Syncfusion.XlsIO.Base " />
-	<Reference Include="Syncfusion.Markdown" />
+    <PackageReference Include="Syncfusion.Chart.Base" Version="*" />
+    <PackageReference Include="Syncfusion.Chart.Windows" Version="*" />
+    <PackageReference Include="Syncfusion.Compression.Base" Version="*" />
+    <PackageReference Include="Syncfusion.DocIO.Base " Version="*" />
+    <PackageReference Include="Syncfusion.Grid.Base " Version="*" />
+    <PackageReference Include="Syncfusion.Grid.Windows " Version="*" />
+    <PackageReference Include="Syncfusion.Pdf.Base " Version="*" />
+    <PackageReference Include="Syncfusion.Shared.Base" Version="*" />
+    <PackageReference Include="Syncfusion.XlsIO.Base " Version="*" />
+	<PackageReference Include="Syncfusion.Markdown" Version="*" />
     <Reference Include="System">
       <Name>System</Name>
     </Reference>
@@ -152,6 +148,6 @@
     <ApplicationManifest>app.manifest</ApplicationManifest>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="Syncfusion.Licensing" />
+    <PackageReference Include="Syncfusion.Licensing" Version="*" />
   </ItemGroup>
 </Project>

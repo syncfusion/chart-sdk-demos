@@ -11,17 +11,9 @@
 	</PropertyGroup>
 	<ItemGroup>
 		<EmbeddedResource Include="Thermometer.png" />
-		<Reference Include="Syncfusion.Chart.Base">
-			<HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net11.0-windows\Syncfusion.Chart.Base.dll</HintPath>
-		</Reference>
-		<Reference Include="Syncfusion.Chart.Windows">
-			<HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net11.0-windows\Syncfusion.Chart.Windows.dll</HintPath>
-		</Reference>
-		<Reference Include="Syncfusion.Shared.Base">
-			<HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net11.0-windows\Syncfusion.Shared.Base.dll</HintPath>
-		</Reference>
-		<Reference Include="Syncfusion.Licensing">
-			<HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net11.0-windows\Syncfusion.Licensing.dll</HintPath>
-		</Reference>
+		<PackageReference Include="Syncfusion.Chart.Base" Version="*" />
+		<PackageReference Include="Syncfusion.Chart.Windows" Version="*" />
+		<PackageReference Include="Syncfusion.Shared.Base" Version="*" />
+		<PackageReference Include="Syncfusion.Licensing" Version="*" />
 	</ItemGroup>
 </Project>
