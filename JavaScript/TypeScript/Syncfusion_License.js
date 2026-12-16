@@ -1,1 +1,1 @@
-window.syncfusionLicenseKey = 'MBEvETIGNwJ0XXVqV1hpV1NEdFlfXGFUfFJmRWNTf156dFVNYlxTQnddQl5iS3tTdEdlXndee3dQ';
+window.syncfusionLicenseKey = '';

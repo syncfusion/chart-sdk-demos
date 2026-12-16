@@ -10,7 +10,7 @@ using System.Globalization;
 using System.Net.Http;
 using Syncfusion.Telemetry;
 
-var licenseKey = "MBEvETIGNwJ0XXVqV1hpV1NEdFlfXGFUfFJmRWNTf156dFVNYlxTQnddQl5iS3tTdEdlXndee3dQ";
+var licenseKey = "";
 SyncfusionLicenseProvider.RegisterLicense(licenseKey);
 Telemetry.Disable();
 var builder = WebAssemblyHostBuilder.CreateDefault(args);
